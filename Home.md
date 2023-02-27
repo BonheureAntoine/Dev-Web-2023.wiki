@@ -25,29 +25,11 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 [Accès au site du projet](https://url_to_fill)
 
 
-
 ## Liens vers les outils
 
 * [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://url_to_fill)
+* [Fichier de suivil](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ... 
+...
 
-# Organisation du groupe
-
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
-
-
-# Outils utilisés
-
-## Git 
-
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
-
-## Gestionnaire de tâches
-
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
-
-## Autres outils
-
-[Quels autres outils ont été utilisés?  Pourquoi?]
