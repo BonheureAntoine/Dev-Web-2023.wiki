@@ -6,6 +6,15 @@ _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été corre
 
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
 
+## Global 
+
+## Etudiant 1
+
+## Etudiant 2
+
+## Etudiant 3
+
+## Etudiant 4
 
 # Bilan de la Collaboration
 
