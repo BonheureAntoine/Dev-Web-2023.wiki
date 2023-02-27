@@ -57,7 +57,7 @@ _[La descriptions des différents types d'utilisateurs de l'application]_
 2. User Stories
 
 _[Toutes les User Stories utiles pour réaliser l'application._
-_Elles doivent être nommées comme demandées et triées par ordre de priorité._
+_Elles doivent être nommées comme demandées et triées par ordre de priorité, chacune avec un code/numéro unique._
 _Les plus prioritaire doivent être bien décrites comme demandée._
 _ATTENTION : si vous désirez décrire, voire même encoder les user story ailleurs dans un outil par exemple, il faut **mettre ici le lien** pour y accéder.]_
 
