@@ -30,5 +30,6 @@
    - [Analyse de la sécurité](https://github.com/EphecLLN/Dev-Web-2023/wiki/Déploiement-et-Sécurisation#Analyse-de-la-sécurité)
    - [Validation de la sécurité](https://github.com/EphecLLN/Dev-Web-2023/wiki/Déploiement-et-Sécurisation#Validation-de-la-sécurité)
    - [Cadre légal](https://github.com/EphecLLN/Dev-Web-2023/wiki/Déploiement-et-Sécurisation#Cadre-légal)
+   - [Bilan de la sécurisation](https://github.com/EphecLLN/Dev-Web-2023/wiki/Déploiement-et-Sécurisation#Bilan-de-la-sécurisation)
 10. [Bilan](https://github.com/EphecLLN/Dev-Web-2023/wiki/Bilan)
 11. [Bibliographie](https://github.com/EphecLLN/Dev-Web-2023/wiki/Bibliographie)
