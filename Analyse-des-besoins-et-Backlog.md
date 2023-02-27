@@ -22,27 +22,27 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 # Description du Projet
 
-2. Contexte
+1. Contexte
 
-3. Description  du besoin 
+2. Description  du besoin 
 
 _[claire et complète + comment il se débrouille actuellement]_
 
-4. Solution imaginée avec le client 
+3. Solution imaginée avec le client 
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
-5. Objectif / valeur ajoutée du projet pour le client 
+4. Objectif / valeur ajoutée du projet pour le client 
 
-6. Contraintes 
+5. Contraintes 
 
 _[technologies, demandes du client, budgétaires, calendrier, etc...]_
 
-7. Alternatives existantes
+6. Alternatives existantes
  
 _[avec comparaisons + mise en valeur de ce projet-ci]_
 
-8. Objectifs long terme de ce projet 
+7. Objectifs long terme de ce projet 
 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
