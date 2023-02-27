@@ -32,6 +32,8 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
+[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?)
+
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
