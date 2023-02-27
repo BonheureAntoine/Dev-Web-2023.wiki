@@ -42,15 +42,3 @@ _[Explications de l'évolution éventuelle des choix de conception au cours du p
 ## Bugs résiduels / dette technique
 
 _[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]_
-
-# Bilan des implémentations individuelles d'US
-
-## Bilan [nom étud. 1]
-
-_[Lien vers la description de l'US implémentée]_
-
-_[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]_
-
-## Bilan [nom étud. 2]
-
-... 
