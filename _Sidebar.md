@@ -1,7 +1,6 @@
 # Table des matières
 
 1. [Sujet et Groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki/Home)
-   - [Infos du groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki)
 2. [Analyse des besoins et Backlog](https://github.com/EphecLLN/Dev-Web-2023/wiki/Analyse-des-besoins-et-Backlog)
    - [Description du client](https://github.com/EphecLLN/Dev-Web-2023/wiki/Analyse-des-besoins-et-Backlog#Description-du-client)
    - [Contacts avec le client](https://github.com/EphecLLN/Dev-Web-2023/wiki/Analyse-des-besoins-et-Backlog#Contacts-avec-le-client)
