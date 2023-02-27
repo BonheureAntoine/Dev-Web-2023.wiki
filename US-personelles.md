@@ -4,13 +4,19 @@
 
 ### 1. Analyse de la US individuelle
 
+* [lien vers la description de la US](https://url_to_fill)
+* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+
 _[Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]_
 
 [Pour chaque étudiant : 
 - mettre le lien vers sa US personnelle
 - mettre le lien vers le fichier de checklist déposé sur Teams, rempli par un autre étudiant qui a vérifié et validé la bonne rédaction complète de la US)]
 
+
 ### 2. Présentation de la US individuelle
+
+* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
 
 [Pour chaque étudiant, le lien vers sa vidéo déposée sur Teams qui présente sa US personnelle. L'étudiant dépose sur Teams une vidéo de présentation de sa US personnelle et fourni le lien dans le wiki. Ce peut être une vidéo très simple, enregistrée comme une réunion Teams par exemple. La vidéo ne doit pas dépasser 10 min.
 
@@ -33,7 +39,12 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 1. Analyse de la US individuelle
 
+* [lien vers la description de la US](https://url_to_fill)
+* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+
 ### 2. Présentation de la US individuelle
+
+* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
 
 ### 3. Bilan
 
@@ -41,7 +52,12 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 1. Analyse de la US individuelle
 
+* [lien vers la description de la US](https://url_to_fill)
+* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+
 ### 2. Présentation de la US individuelle
+
+* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
 
 ### 3. Bilan
 
@@ -49,7 +65,12 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 1. Analyse de la US individuelle
 
+* [lien vers la description de la US](https://url_to_fill)
+* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+
 ### 2. Présentation de la US individuelle
+
+* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
 
 ### 3. Bilan
 
