@@ -4,7 +4,7 @@
    - [Infos du groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki)
 2. [Analyse des besoins et Backlog](https://github.com/EphecLLN/Dev-Web-2023/wiki/Analyse-des-besoins-et-Backlog)
    - [Description](https://github.com/EphecLLN/Dev-Web-2023/wiki/Analyse-des-besoins-et-Backlog#description-générale-du-projet)
-   - [Contacts client](https://github.com/EphecLLN/Dev-Web-2023/wiki/Analyse-des-besoins-et-Backlogs#contacts-avec-le-client)
+   - [Contacts client](https://github.com/EphecLLN/Dev-Web-2023/wiki/Analyse-des-besoins-et-Backlog#contacts-avec-le-client)
    - [Backlog](https://github.com/EphecLLN/Dev-Web-2023/wiki/Backlog)
 3. [Analyse technique: Architecture et Backend](https://github.com/EphecLLN/Dev-Web-2023/wiki/Architecture-et-Backend)
 4. [Analyse technique: Frontend](https://github.com/EphecLLN/Dev-Web-2023/wiki/Frontend)
