@@ -1,6 +1,6 @@
 # Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple 👍 
+_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
 ]_
 * Administrateur : [Explication du métier]
 
