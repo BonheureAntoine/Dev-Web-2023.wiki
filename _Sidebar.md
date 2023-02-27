@@ -2,8 +2,6 @@
 
 1. [Sujet et Groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki)
    - [Infos du groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki)
-   - [Organisation du groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki#organisation-du-groupe)
-   - [Outils utilisés](https://github.com/EphecLLN/Dev-Web-2023/wiki#outils-utilisés)
 2a. [Analyse des besoins](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins)
 2b. [Analyse des besoins: Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
 3. [Analyse technique: Architecture et Backend](https://github.com/EphecLLN/Dev-Web-2023/wiki/Architecture-et-Backend)
