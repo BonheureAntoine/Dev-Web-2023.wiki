@@ -31,6 +31,7 @@
    - [Cadre légal](https://github.com/EphecLLN/Dev-Web-2023/wiki/Déploiement-et-Sécurisation#Cadre-légal)
    - [Bilan de la sécurisation](https://github.com/EphecLLN/Dev-Web-2023/wiki/Déploiement-et-Sécurisation#Bilan-de-la-sécurisation)
 10. [Bilan du projet](https://github.com/EphecLLN/Dev-Web-2023/wiki/Bilan-du-projet)
+   - [Bilan de la web app réalisée](https://github.com/EphecLLN/Dev-Web-2023/wiki/Bilan-du-projet#Bilan-de-la-web-app-réalisée)
    - [Points forts du projet](https://github.com/EphecLLN/Dev-Web-2023/wiki/Bilan-du-projet#Points-forts-du-projet)
    - [Bilan de la Collaboration](https://github.com/EphecLLN/Dev-Web-2023/wiki/Bilan-du-projet#Bilan-de-la-Collaboration)
    - [Temps consacré au projet](https://github.com/EphecLLN/Dev-Web-2023/wiki/Bilan-du-projet#Temps-consacré-au-projet)
