@@ -1,22 +1,29 @@
-# Description générale du projet
+# Description du Client
 
-1. Contexte
+1. Présentation du client et de son domaine d'activité, de son entreprise, etc...
 
-2. Présentation du client et de son domaine d'activité
+# Description du Projet
 
-3. Description du besoin
+2. Contexte
 
-4. Objectif / valeur ajoutée du projet pour le client
+3. Description claire du besoin + comment il se débrouille actuellement
 
-5. Contraintes
+4. Description de la solution imaginée avec le client (bien avec maquettes dès que possible pour visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...)
+
+4. Objectif / valeur ajoutée du projet pour le client 
+
+6. Contraintes (technologies, demandes du client, budgétaires, calendrier, etc...)
+
+5. Alternatives existantes avec comparaisons + mise en valeur de ce projet-ci
+
+7. Objectifs long terme de ce projet ? (Quid du suivi, de la maintenance, du coût ?) 
+
 
 # Contacts avec le client
 
-1. Organisation des interactions
+1. Organisation des interactions avec le client
 
-2. Compte-rendu des contacts avec le client
-
-3. Compte-rendu des contacts avec le client
+2. Compte-rendu de tous les contacts avec le client (prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit)
 
 
 | Date         | Eléments discutés     | Feedback du client |
@@ -27,7 +34,7 @@
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/EphecLLN/Dev-Web-2023/wiki/Backlog)
 
 # Conception de l'UI
 
