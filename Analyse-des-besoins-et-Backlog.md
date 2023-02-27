@@ -36,7 +36,7 @@ _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possibl
 
 5. Contraintes 
 
-_[technologies, demandes du client, budgétaires, calendrier, etc...]_
+_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
 6. Alternatives existantes
  
