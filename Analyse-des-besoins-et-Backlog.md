@@ -10,25 +10,25 @@
 
 3. Description  du besoin 
 
-[claire et complète + comment il se débrouille actuellement]
+_[claire et complète + comment il se débrouille actuellement]_
 
 4. Solution imaginée avec le client 
 
-[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]
+_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
-4. Objectif / valeur ajoutée du projet pour le client 
+5. Objectif / valeur ajoutée du projet pour le client 
 
 6. Contraintes 
 
-[technologies, demandes du client, budgétaires, calendrier, etc...]
+_[technologies, demandes du client, budgétaires, calendrier, etc...]_
 
-5. Alternatives existantes
+7. Alternatives existantes
  
-[avec comparaisons + mise en valeur de ce projet-ci]
+_[avec comparaisons + mise en valeur de ce projet-ci]_
 
-7. Objectifs long terme de ce projet 
+8. Objectifs long terme de ce projet 
 
-[S'il y en a, quid du suivi, de la maintenance, du coût ?]
+_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
 
 # Contacts avec le client
@@ -37,7 +37,7 @@
 
 2. Compte-rendu de tous les contacts avec le client
  
-[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]
+_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
 | Date         | Eléments discutés     | Feedback du client |
@@ -52,23 +52,23 @@
 
 1. Utilisateurs 
 
-[La descriptions des différents types d'utilisateurs de l'application]
+_[La descriptions des différents types d'utilisateurs de l'application]_
 
 2. User Stories
 
-[Toutes les User Stories utiles pour réaliser l'application.
-Elles doivent être nommées comme demandées et triées par ordre de priorité.
-Les plus prioritaire doivent être bien décrites comme demandée.
-ATTENTION : si vous désirez décrire, voire même encoder les user story ailleurs dans un outil par exemple, il faut mettre ici le lien pour y accéder.]
+_[Toutes les User Stories utiles pour réaliser l'application._
+_Elles doivent être nommées comme demandées et triées par ordre de priorité._
+_Les plus prioritaire doivent être bien décrites comme demandée._
+_ATTENTION : si vous désirez décrire, voire même encoder les user story ailleurs dans un outil par exemple, il faut **mettre ici le lien** pour y accéder.]_
 
 # Conception de l'UI
 
 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]_
 
 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+_[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] _
 
 
