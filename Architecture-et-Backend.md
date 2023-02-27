@@ -4,6 +4,8 @@
 
 [Explication textuelle du schéma]
 
+[ Toute information technique utile au projet.)
+
 # Backend
 
 **[Technologie choisie]**
