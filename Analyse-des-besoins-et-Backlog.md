@@ -49,26 +49,3 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 
 # [Backlog](https://github.com/EphecLLN/Dev-Web-2023/wiki/Backlog)
-
-1. Utilisateurs 
-
-_[La descriptions des différents types d'utilisateurs de l'application]_
-
-2. User Stories
-
-_[Toutes les User Stories utiles pour réaliser l'application._
-_Elles doivent être nommées comme demandées et triées par ordre de priorité, chacune avec un code/numéro unique._
-_Les plus prioritaire doivent être bien décrites comme demandée._
-_ATTENTION : si vous désirez décrire, voire même encoder les user story ailleurs dans un outil par exemple, il faut **mettre ici le lien** pour y accéder.]_
-
-# Conception de l'UI
-
-1. Présentation des principes de conception UI/UX 
-
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]_
-
-2. Design 
-
-_[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] _
-
-
