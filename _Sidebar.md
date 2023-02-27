@@ -1,6 +1,6 @@
 # Table des matières
 
-1. [Sujet et Groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki)
+1. [Sujet et Groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki/Sujet-et-Groupe)
    - [Infos du groupe](https://github.com/EphecLLN/Dev-Web-2023/wiki)
 2. [Analyse des besoins et Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Analyse-des-besoins)
 3. [Analyse technique: Architecture et Backend](https://github.com/EphecLLN/Dev-Web-2023/wiki/Architecture-et-Backend)
