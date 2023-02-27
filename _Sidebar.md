@@ -24,6 +24,6 @@
 8. [Testing](https://github.com/EphecLLN/Dev-Web-2023/wiki/Testing)
    - [Présentation globale des tests](https://github.com/EphecLLN/Dev-Web-2023/wiki/Testing#Présentation-globale-des-tests)
    - [Tests individuels](https://github.com/EphecLLN/Dev-Web-2023/wiki/Testing#Tests-individuels)
-9. [Déploiement et Sécurité](https://github.com/EphecLLN/Dev-Web-2023/wiki/Déploiement-et-Sécurité)
+9. [Déploiement et Sécurité](https://github.com/EphecLLN/Dev-Web-2023/wiki/Déploiement-et-Sécurisation)
 10. [Bilan](https://github.com/EphecLLN/Dev-Web-2023/wiki/Bilan)
 11. [Bibliographie](https://github.com/EphecLLN/Dev-Web-2023/wiki/Bibliographie)
