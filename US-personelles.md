@@ -2,7 +2,7 @@
 
 ## US perso étudiant 1 [nom étud. 1]
 
-### Analyse de la US individuelle
+### 1. Analyse de la US individuelle
 
 _[Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]_
 
@@ -10,7 +10,7 @@ _[Pour rappel : L'étudiant a individuellement analysé et rédigé une User sto
 - mettre le lien vers sa US personnelle
 - mettre le lien vers le fichier de checklist déposé sur Teams, rempli par un autre étudiant qui a vérifié et validé la bonne rédaction complète de la US)]
 
-### Présentation de la US individuelle
+### 2. Présentation de la US individuelle
 
 [Pour chaque étudiant, le lien vers sa vidéo déposée sur Teams qui présente sa US personnelle. L'étudiant dépose sur Teams une vidéo de présentation de sa US personnelle et fourni le lien dans le wiki. Ce peut être une vidéo très simple, enregistrée comme une réunion Teams par exemple. La vidéo ne doit pas dépasser 10 min.
 
@@ -25,32 +25,32 @@ Cette vidéo doit contenir :
 - 6) Expliquer ce que vous avez réalisé pour le testing de votre fonctionnalité.
 (test par un autre membre du groupe pour valider, mais surtout avec les outils pour automatiser les tests, ainsi que l'avis du client.) ]
 
-### Bilan
+### 3. Bilan
 
 _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]_
 
 ## US perso étudiant 2 [nom étud. 2]
 
-### Analyse de la US individuelle
+### 1. Analyse de la US individuelle
 
-### Présentation de la US individuelle
+### 2. Présentation de la US individuelle
 
-### Bilan
+### 3. Bilan
 
 ## US perso étudiant 3 [nom étud. 3]
 
-### Analyse de la US individuelle
+### 1. Analyse de la US individuelle
 
-### Présentation de la US individuelle
+### 2. Présentation de la US individuelle
 
-### Bilan
+### 3. Bilan
 
 ## US perso étudiant 4 [nom étud. 4]
 
-### Analyse de la US individuelle
+### 1. Analyse de la US individuelle
 
-### Présentation de la US individuelle
+### 2. Présentation de la US individuelle
 
-### Bilan
+### 3. Bilan
 
 
