@@ -20,9 +20,13 @@ _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si 
 
 ## Outils de communication et de partage
 
+## Outils de développement
+
+_[IDE, extensions, test, etc...]_
+
 ## Autres outils
 
-[Quels autres outils ont été utilisés?  Pourquoi?]
+_[Quels autres outils ont été utilisés?  Pourquoi?]_
 
 
 # Qualité du code
