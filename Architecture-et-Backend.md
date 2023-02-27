@@ -33,7 +33,9 @@ Exemples de ce qu'il ne faut pas faire :
 
 [Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
-# Base de données : [Technologie choisie]
+# Base de données 
+
+[Technologie choisie]
 
 1. Justification du choix 
 
