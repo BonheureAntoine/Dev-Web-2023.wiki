@@ -37,6 +37,20 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### Bilan
 
-[Etc...]
+## US perso étudiant 3 [nom étud. 3]
 
-... 
+### Analyse de la US individuelle
+
+### Présentation de la US individuelle
+
+### Bilan
+
+## US perso étudiant 4 [nom étud. 4]
+
+### Analyse de la US individuelle
+
+### Présentation de la US individuelle
+
+### Bilan
+
+
