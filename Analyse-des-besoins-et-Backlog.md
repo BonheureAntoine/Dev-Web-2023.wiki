@@ -40,7 +40,7 @@ _[technologies, demandes du client, performances, budgétaires, langues, documen
 
 6. Alternatives existantes
  
-_[avec comparaisons + mise en valeur de ce projet-ci]_
+_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
 7. Objectifs long terme de ce projet 
 
