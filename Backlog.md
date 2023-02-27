@@ -21,3 +21,17 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
 3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
 4. ... 
+
+
+_[- La page "Analyse des besoins" du wiki reprend la liste des User Stories, sous forme "en tant que …, je souhaite… afin de…_
+_- Chaque titre d'US est associée à un lien vers sa description complète (sur le wiki ou le gestionnaire de tâches)_
+_- Le nom de l'auteur de l'US est clairement indiqué dans le backlog_
+_- Les US sont estimées en terme de valeur pour le client._
+_- Les US sont numérotées et prioritisées dans le backlog. Il faut pouvoir voir toutes les US dans une liste ordonnées._
+_- Les US contienne un titre de forme : "en tant que …"_
+_-Un nombre significatif d'US parmi les plus prioritaires possèdent une description complète._
+_- Une US analysée comporte : un nom correct, une description textuelle claire et complète accompagnée de maquettes, les critères d'acceptation ( ainsi qu'une découpe en tâche technique avant de l'implémenter)._
+_- L'apparence de l'interface utilisateur de la US est précisée : emplacement/navigation, layout, maquettes, …_
+_- Les dépendances techniques de la US sont précisées : prérequis, endpoints API, tables de la DB, librairies utilisées, …_
+_- Les US sont estimées en terme de complexité (par exemple, durée estimée en heure)_
+_- Les US sont bien découpées. (Une US devrait porter sur un ajout fonctionnel utile au client. Idéalement une US devrait pouvoir être implémentée en une journée.)]_
