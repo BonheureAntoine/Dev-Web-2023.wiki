@@ -10,7 +10,7 @@ _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comme
 
 ## Git 
 
-_[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]_
+_[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
 ## Gestionnaire de tâches
 
