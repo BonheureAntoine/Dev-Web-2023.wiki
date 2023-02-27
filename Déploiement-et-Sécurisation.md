@@ -26,7 +26,7 @@
 
 Classez ces menaces en fonction du risque.]
 
-## Contre-mesures
+### Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
