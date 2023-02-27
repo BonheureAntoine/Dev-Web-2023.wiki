@@ -48,7 +48,7 @@ Classez ces menaces en fonction du risque.]
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
 
-## Bilan
+## Bilan de la sécurisation
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
 
