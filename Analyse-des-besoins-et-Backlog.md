@@ -2,7 +2,7 @@
 
 1. Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Le haras d’Hairiamont est un manège équestre privé. Il est situé dans la commune de Pont-à-Celles. Nicolas Bonheure est le propriétaire du manège. Il gère le manège seul depuis deux ans. 
 
 # Contacts avec le client
 
@@ -15,7 +15,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+| 26 février 23| Introduction du projet et prise de notes des besoins| A l'écoute et très bonne ambiance |
 |              |                       |                    |
 |              |                       |                    |
 
