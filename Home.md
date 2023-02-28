@@ -6,7 +6,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 --- | ------------- | ---------- | -------------- 
 Euan Cockburn | [pseudo] | [Lien US] | [Lien US] 
 Antoine Bonheure | [pseudo] | [Lien US] | [Lien US] 
-Justin Hespel-Louis | [pseudo] | [Lien US] | [Lien US] 
+Justin Hespel-Louis | JHespelLouis | [Lien US] | [Lien US] 
 Alassane Wone | [pseudo] | [Lien US] | [Lien US] 
 
 
