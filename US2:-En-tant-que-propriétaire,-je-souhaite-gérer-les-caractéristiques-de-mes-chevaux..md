@@ -92,7 +92,7 @@ Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bout
 [Librairies nécessaires pour l'implémentation de la US]
 
 ## Impact sur la DB
-[Utilisation de la DB en lecture? En écriture? Sur quelles tables?]
+Utilisation de la DB en lecture et en écriture sur la/les table(s) [Tables]
 
 # Découpage en tâches
 Tâche 1
