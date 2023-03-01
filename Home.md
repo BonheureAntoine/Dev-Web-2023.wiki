@@ -12,7 +12,7 @@ Alassane Wone | AlassaneWone | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Créer un site web ou application qui permettrait de gérer un manège et les cours qui se passe dans le manège. Cela permettra une réduction de temps pour l'organisation de celui-ci.
 
 ## Technologies choisies
 
