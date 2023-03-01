@@ -12,7 +12,7 @@ lorsqu'il cliquera sur le bouton pour sauvegarder les informations, cela devra c
 ## Validations génériques
 
 Nom | OK
---- | ------------- | ---------- | -------------- 
+--- | ------------- 
 La US est couverte par plusieurs tests unitaires, et tous les tests passent|  
 Le taux de couverture de test de la US est de min XX %|  
 Le client a testé lui-même la US et l'a validée|  
