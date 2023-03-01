@@ -33,18 +33,14 @@ Le bouton "modifier" sera placer sur chaque fiche de cheval
 - User storie n°....
 - User storie n°....
 
-
-## Utilisation de l'API
-[Liste des endpoints de l'API utilisés]
-
-## Librairies
-[Librairies nécessaires pour l'implémentation de la US]
-
 ## Impact sur la DB
 Impact de la DB en lecture et en écriture sur la table des chevaux
 Nom de la Table:?
 
 # Découpage en tâches
-Tâche 1
-Tâche 2 ...
-Estimation du temps de réalisation
+1. Le bouton modifier renvoie a un formulaire
+2. Avoir tous les choix et possibilités d'écrire et de modifier les informations
+Par écriture, choix déroulant
+3. Sauvegarder les informations
+4. modifier la DB
+5. Vérifier que les informations de modifie bien dans la fiche du cheval
