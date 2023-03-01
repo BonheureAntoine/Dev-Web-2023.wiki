@@ -8,6 +8,8 @@ Le haras d’Hairiamont est un manège équestre privé. Il est situé dans la c
 
 1. Organisation des interactions avec le client
 
+Il est fixé qu'on voit le client minimum 1 fois / 2 semaines.
+
 2. Compte-rendu de tous les contacts avec le client
  
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
@@ -24,38 +26,49 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 1. Contexte
 
+Le haras d’Hairiamont est un manège privé. Il est situé dans la commune de Pont-à-Celles. Nicolas Bonheure est le propriétaire du manège. Il gère le manège seul depuis trois ans. 
+Il a adopté une gestion papier de son manège et des cours qu’il donne. La problématique est qu’il passe beaucoup de temps à l’organisation des cours et des différents éléments qui tourne autour des pensions des chevaux. 
+Il ne veut plus cette perte de temps. Pour pouvoir passer plus de temps avec sa famille ou à monter à cheval. Et donc à décider d’améliorer sa gestion de son manège.
+
+
 2. Description  du besoin 
 
-_[claire et complète + comment il se débrouille actuellement]_
+C’est pourquoi, Nicolas nous a demandé de créer un site web ou application qui lui permettrait de gérer son manège plus facilement. Il souhaite qu’on se concentre sur la gestion du manège et de la gestion des cours. Et pourrait nous demander autres fonctionnalités dans plusieurs années quand il souhaitera faire une partie élevage dans son manège.
+Cela lui permettra que son temps dans la gestion du manège et pourra se concentrer sur d’autres problématiques ou d’autres éléments.
+
 
 3. Solution imaginée avec le client 
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+C’est pourquoi, Nicolas nous a demandé de créer un site web ou application qui lui permettrait de gérer son manège plus facilement. Il souhaite qu’on se concentre sur la gestion du manège et de la gestion des cours. 
+
 
 4. Objectif / valeur ajoutée du projet pour le client 
 
+Cela lui permettra que son temps dans la gestion du manège et pourra se concentrer sur d’autres problématiques ou d’autres éléments.
+
 5. Contraintes 
 
+Le site ne doit pas être trop lourd
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
 6. Alternatives existantes
- 
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+
+Il existe d'autres applications qui pour la gestion d'un manège et d'autres applications pour l'organisation des cours. Il n'y a pas un site qui permet de réunir les deux en un. Surtout pas dans le sens du client.
 
 7. Objectifs long terme de ce projet 
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
-
+Il pourrait nous demander autres fonctionnalités dans plusieurs années quand il souhaitera faire une partie élevage dans son manège.
+Il pourrait nous demander un design plus avancé de ce qu'il nous a demandé pour l'instant.
 
 # Conception de l'UI
 
 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+En terme ergonomie, le site doit être facile à comprendre et à prendre en main. Il ne faut pas que le temps perdu soit récupérer par la configuration d’éléments futile.
 
 2. Design
  
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+Nicolas voudrait un site basique en terme graphique. Il ne doit pas être dans le design car il fera rappel a nous pour améliorer l’aspect beauté et design.
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2023/wiki/Backlog)
+# [Backlog](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/Backlog)
 
