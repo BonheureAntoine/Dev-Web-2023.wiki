@@ -21,6 +21,7 @@ US3: Affichage de la page du cheval
 
 ## Impact sur la DB
 Ecriture sur la DB pour l'ajout d'un des antécédent médical
+
 Lecture et écriture sur la DB pour une modification d'un des antécédent médical
 
 # Découpage en tâches
