@@ -14,13 +14,11 @@ Lorsque l'utilisateur sélectionne un cheval dans la liste de chevaux (voir autr
 
 Grace à ces caractéristique le propriétaire peut avoir une bonne idée du profil du cheval.
 
-L'objectif est de permettre au propriétaire d'avoir un suivi de des éleveurs et caractéristiques d'un cheval au cours du temps.
+L'objectif est de permettre au propriétaire d'avoir un suivi de des éleveurs et des caractéristiques d'un cheval au cours du temps.
 
 # Critères d'acceptation
 * Une page se charge lors du click sur l'un des chevaux.
 * La page affiche chacune des caractéristique du cheval sélectionné.
-
-
 
 ## Validations fonctionnelles spécifiques à la US
 * La page s'affiche et indique "inconnu" lorsqu'une information pour ce cheval n'existe pas dans la base de données
@@ -49,19 +47,11 @@ Lorsqu'il clique sur l'un d'entre eux, il se retrouveras sur cette page de carac
 ### Maquettes
 ![Maquette Basique (paint)](https://user-images.githubusercontent.com/93406828/222238254-93ee13ec-2108-43d5-84a5-39a789bb0a98.png)
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
-
 
 # Dépendances techniques
 ## Prérequis
 * Liste de chevaux
 * Base de données
-
-## Utilisation de l'API
-[Liste des endpoints de l'API utilisés]
-
-## Librairies
-[Librairies nécessaires pour l'implémentation de la US]
 
 ## Impact sur la DB
 Impact sur la Database en lecture
@@ -69,6 +59,6 @@ Impact sur la Database en lecture
 # Découpage en tâches
 Tâche 1: Créer une requête à la base de données 
 
-Tâche 2: gérer l'affichage des informations reçue lors de la requête
+Tâche 2: Gérer l'affichage des informations reçue lors de la requête
 
-Estimation du temps de réalisation
+Estimation du temps de réalisation 3-4h
