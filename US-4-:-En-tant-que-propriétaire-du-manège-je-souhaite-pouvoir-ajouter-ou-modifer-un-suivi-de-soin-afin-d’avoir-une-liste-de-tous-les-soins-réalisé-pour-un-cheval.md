@@ -20,11 +20,12 @@ L'objectif est de permette au propriétaire d'avoir un suivi plus simple de la s
 US3: Affichage de la page du cheval
 
 ## Impact sur la DB
-Ecriture sur la DB
+Ecriture sur la DB pour l'ajout d'un des antécédent médical
+Lecture et écriture sur la DB pour une modification d'un des antécédent médical
 
 # Découpage en tâches
-Tâche 1 Créaction du formulaire
+Tâche 1 Création du formulaire
 
-Tâche 2 Requete vers la base de données
+Tâche 2 Requête vers la base de données
 
 Estimation du temps de réalisation 3-4h
