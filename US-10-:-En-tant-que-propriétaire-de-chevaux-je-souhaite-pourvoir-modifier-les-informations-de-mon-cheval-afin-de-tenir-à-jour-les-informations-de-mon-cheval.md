@@ -11,7 +11,7 @@ lorsqu'il cliquera sur le bouton pour sauvegarder les informations, cela devra c
 
 ## Validations génériques
 
-Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
+Nom | OK
 --- | ------------- | ---------- | -------------- 
 La US est couverte par plusieurs tests unitaires, et tous les tests passent|  
 Le taux de couverture de test de la US est de min XX %|  
