@@ -2,7 +2,7 @@
 J'ai des informations sur le cheval, je veux pourvoir les introduire dans sa fiche d'identité qui a déjà été créer dans une autres users stories via un formulaire. Ce formulaire apparaitra par le biais d'un bouton modifier et sera sauvegarder par un bouton. Ce qui permettra de modifier la DB et les informations sur le cheval dans sa fiche.
 
 # Critères d'acceptation
-Les informations doivent être modifier dans la DB et qui modifiera les informations de la fiche sur le cheval.
+Les informations doivent être modifiées dans la DB et qui modifiera les informations de la fiche sur le cheval.
 
 ## Validations fonctionnelles spécifiques à la US
 Lorsque le propriétaire du cheval cliquera sur le bouton, il est redirigé vers un formulaire.
