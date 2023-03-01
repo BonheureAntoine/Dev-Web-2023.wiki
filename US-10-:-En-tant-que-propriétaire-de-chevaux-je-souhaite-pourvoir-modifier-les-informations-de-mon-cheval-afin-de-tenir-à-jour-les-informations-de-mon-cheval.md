@@ -25,7 +25,8 @@ La documentation de la US est réalisée|
 Le bouton "modifier" sera placer sur chaque fiche de cheval
 
 ### Maquettes
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![Capture d’écran 2023-03-01 202452](https://user-images.githubusercontent.com/114523210/222244526-d4d51d26-ec35-4a91-8cf2-fb4b1955e105.png)
+![bbd](https://user-images.githubusercontent.com/114523210/222245717-e8021d5f-738d-4bed-8319-6aa54f685bdd.png)
 
 # Dépendances techniques
 ## Prérequis
