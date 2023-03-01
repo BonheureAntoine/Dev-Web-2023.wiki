@@ -10,7 +10,7 @@ Lorsque l'utilisateur sélectionne un cheval dans la liste de chevaux (voir autr
 * Hauteur (cm)
 * Echelle de prix
 * Statuts (élevage, compétition, manège, etc.)
-* Besoins médicaux
+* Besoins/antécédant médicaux
 
 Grace à ces caractéristique le propriétaire peut avoir une bonne idée du profil du cheval.
 
