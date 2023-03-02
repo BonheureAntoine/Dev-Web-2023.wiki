@@ -25,7 +25,7 @@ Frontend :
 * 
 
 Database:
-* MySQL
+* MySQL?
 
 ## Site du projet
 
