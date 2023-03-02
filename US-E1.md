@@ -1,9 +1,9 @@
-# Us E1 : En tant que cavalier je souhaite voir un planning des cours afin de savoir ceux auquels je souhaite participer.
+# Us E1 : En tant que prof je souhaite pouvoir noter si un élève est présent à un cours afin de garder un historique
 ***
 
 # Description, intérêt et objectif
 ***
-Les cavaliers pourront consulter un plannning des cours qui ont lieu au manege. Le planning reprendra les heures de chaque cours, le prof qui donne le cours, le type de cours (obstacle, dressage) ainsi que le niveau (plus au moins), le nombre d'eleve present dans le cours.
+Pour chaque cours le prof aura une liste des élèves inscrits au cours. Il pourra cocher son nom afin de le noter présent pour pouvoir 
 
 Ceci permettra aux cavaliers de s'informer a propos des cours qui l'interessent avant de faire une demande pour en rejoindre comme decrit dans la user story Ex.
 
