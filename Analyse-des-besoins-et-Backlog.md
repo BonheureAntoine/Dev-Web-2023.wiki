@@ -48,23 +48,22 @@ Cela lui permettra que son temps dans la gestion du manège et pourra se concent
 
 5. Contraintes 
 
-Le site ne doit pas être trop lourd
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+Si le site "meurt", ....
+[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]
 
 6. Alternatives existantes
 
-Il existe d'autres applications qui pour la gestion d'un manège et d'autres applications pour l'organisation des cours. Il n'y a pas un site qui permet de réunir les deux en un. Surtout pas dans le sens du client.
-
-Il existe d'autres sites web ou application pour la gestion d'un centre équestre et pour la gestion de cours mais ce sont deux entités séparées. 
+Il existe d'autres sites web ou application pour la gestion d'un centre équestre et pour la gestion de cours mais ce sont deux entités séparées. Ce qui ne convient pas à notre client. Il préfère un site spécialisé dans ses besoins et dans la manière dont il souhaite gérer son centre.
 Exemple de gestionnaire de centre équestre : [Equicty](https://www.equicty.com)
 Exemple de gestionnaire de cours: [Teachmint](https://www.teachmint.com/)
 
 7. Objectifs long terme de ce projet 
 
-Le propriétaire du centre équestre est le père de l'un des membres du groupe qui réalise le projet de ce site. Au niveau long terme, la maintenance sera effectuer par son fils.
+Le propriétaire du centre équestre est le père de l'un des membres du groupe qui réalise le projet de ce site. Au niveau long terme, la maintenance sera effectuer par son fils ce qui donne un gros avantage sur le prix de la maintenance.
 Si il est déployé pour un autre particulier, la maintenance du site pourra être réalisé par un informaticien qui a des compétences dans les technique et technologies qu'on utilise. 
 
-Il pourrait nous demander autres fonctionnalités dans plusieurs années quand il souhaitera faire une partie élevage dans son manège.
+Le projet est restreint par le temps de conception donc nous nous concentrons sur les aspects principaux que notre client juge les plus importants.
+Il pourrait nous demander autres fonctionnalités dans quelques années quand il souhaitera faire une partie élevage dans son manège.
 Il pourrait nous demander un design plus avancé de ce qu'il nous a demandé pour l'instant.
 
 # Conception de l'UI
