@@ -17,16 +17,16 @@ Créer un site web ou application qui permettrait de gérer un manège et les co
 ## Technologies choisies
 
 * Backend : 
-** NodeJS
-** Express JS
-**
+* NodeJS
+* Express JS
+*
 
 * Frontend : 
-** React
-** 
+* React
+* 
 
 * Database:
-** MySQL
+* MySQL
 
 ## Site du projet
 
