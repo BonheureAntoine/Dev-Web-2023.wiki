@@ -31,8 +31,9 @@ US 11 : En tant qu'utilisateur je souhaite pouvoir voir le calendrier des cours 
 
 [US 21: En tant que professeur je souhaite pouvoir noter un élève présent à un cours afin d'avoir un suivi de la présence aux cours.](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-21)
 
-US 22: En tant que propriétaire du manège je souhaite avoir un suivi de la présence des élèves aux cours afin de gérer le paiement.
-[Pour rappel :
+[US 22: En tant que propriétaire du manège je souhaite avoir un suivi de la présence des élèves aux cours afin de gérer le paiement.](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-22)
+
+[US 23](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-23)
  
 - La page "Analyse des besoins" du wiki reprend la liste des User Stories, sous forme "en tant que …, je souhaite… afin de…
 - Chaque titre d'US est associée à un lien vers sa description complète (sur le wiki ou le gestionnaire de tâches)
