@@ -1,4 +1,4 @@
-# US 2 : En tant que propriétaire, je souhaite modifier les caractéristiques de mes chevaux.
+# US 2 : En tant que propriétaire, je souhaite modifier les caractéristiques de mes chevaux afin d'en garder un registre à jour.
 
 Le propriétaire souhaite avoir la possibilité de stocker et d'éditer les informations concernant chaque cheval:
 
