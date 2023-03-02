@@ -29,7 +29,7 @@ US 10 : En tant que propriétaire de chevaux je souhaite pourvoir modifier les i
 
 US 11 : En tant qu'utilisateur je souhaite pouvoir voir le calendrier des cours afin de voir quel jour et a quelle heure j'ai cours ou voir a quel cours je peux participer ou pas
 
-US 21: En tant que professeur je souhaite pouvoir noter un élève présent à un cours afin d'avoir un suivi des cours.
+[US 21: En tant que professeur je souhaite pouvoir noter un élève présent à un cours afin d'avoir un suivi des cours.](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-21)
 
 US 22: En tant que propriétaire du manège je souhaite avoir un suivi de la présence des élèves aux cours afin de gérer le paiement.
 [Pour rappel :
