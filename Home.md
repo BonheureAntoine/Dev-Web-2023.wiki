@@ -25,7 +25,7 @@ Frontend :
 * 
 
 Database:
-* MySQL?
+* maria db
 
 ## Site du projet
 
