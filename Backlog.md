@@ -2,6 +2,8 @@
 
 Le propriétaire du manège souhaite avoir un accès total à la gestion de toutes les fonctionnalités du site. Il souhaite être « administrateur ». Tout comme les autres propriétaires du manège.
 
+Un professeur sera dans dans la capacité de gérer les cours, un système d'abonnement,...
+
 Il souhaite aussi que les propriétaires des chevaux aient accès pour modifier des informations de leurs chevaux
 
 Il souhaite aussi que le site soit accessible à tout le monde. Exemple : un enfant qui a cours d’équitation peut voir un calendrier avec les différents cours possible
