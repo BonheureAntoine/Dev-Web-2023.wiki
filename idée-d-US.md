@@ -1,4 +1,4 @@
-En tant que propriétaire de manège je souhaite avoir une d’ensemble du manège
+En tant que propriétaire de manège je souhaite avoir une vue d’ensemble du manège
 
 En tant que propriétaire du manège je souhaite pouvoir voir les détails de chaque cheval afin d' avoir un suivi aisé de leur situation.
 
