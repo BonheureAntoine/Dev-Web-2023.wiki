@@ -17,7 +17,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-| 26 février 23| Introduction du projet et prise de notes des besoins| A l'écoute et très bonne ambiance |
+| 26 février 23| Introduction du projet et prise de notes des besoins| |
 |              |                       |                    |
 |              |                       |                    |
 
