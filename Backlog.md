@@ -2,17 +2,20 @@
 ***
 # Liste des utilisateurs
 
-Les propriétaires du manège (managers) : Ils sont les gestionnaires du manège. Ce sont les personnes qui prennent les plus grandes décisions.
->
-* Ont un accès total à la gestion de toutes les fonctionnalités du site. 
+Les utilisateurs (tout le monde): Ce sont les personnes extérieurs au manège.
+Ils ont accès en lecture aux informations des cours, aux informations du manège, aux informations minimales sur les chevaux. 
 
-Un professeur : 
+Les cavaliers: Ce sont des élèves des professeurs. Ils sont dans le manège mais que pour les cours. Ce sont aussi des utilisateurs.
+Ils ont accès en lecture à toutes les infos des cours. Ils peuvent voir à quel cours ils participent. Ils ont les mêmes privilèges que les utilisateurs.
 
-Un professeur sera dans dans la capacité de gérer les cours, un système d'abonnement,...
+Les propriétaires de chevaux (pensionnaires): Ce sont les cavaliers qui ont un cheval/des chevaux dans le manège. Ils sont responsables de leurs chevaux.
+Ils ont accès à toutes les informations sur leur cheval/leurs chevaux. Ils ont les mêmes privilèges que les utilisateurs et que les cavaliers.
 
-Il souhaite aussi que les propriétaires des chevaux aient accès pour modifier des informations de leurs chevaux
+Les professeurs: Ils donnent cours dans le manèges. Ce ne sont pas des responsables.
+Ils ont accès à toutes la gestion des cours et des abonnements des cavaliers. Ils ont un accès privilégié aux informations des chevaux de manège. Ils ont les mêmes privilèges que les utilisateurs et que les cavaliers.
 
-Il souhaite aussi que le site soit accessible à tout le monde. Exemple : un enfant qui a cours d’équitation peut voir un calendrier avec les différents cours possible
+Les propriétaires du manège (managers): Ils sont les gestionnaires du manège. Ce sont les personnes qui prennent les plus grandes décisions.
+Ils ont un accès total à la gestion de toutes les fonctionnalités du site.
 
 # User Stories
 _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
