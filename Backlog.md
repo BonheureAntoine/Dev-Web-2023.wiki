@@ -2,19 +2,19 @@
 ***
 # Liste des utilisateurs
 
-**Les utilisateurs (tout le monde):** Ce sont les personnes extérieurs au manège.
+_**Les utilisateurs (tout le monde):**_ Ce sont les personnes extérieurs au manège.
 Ils ont accès en lecture aux informations des cours, aux informations du manège, aux informations minimales sur les chevaux. 
 
-**Les cavaliers:** Ce sont des élèves des professeurs. Ils sont dans le manège mais que pour les cours. Ce sont aussi des utilisateurs.
+_**Les cavaliers:**_ Ce sont des élèves des professeurs. Ils sont dans le manège mais que pour les cours. Ce sont aussi des utilisateurs.
 Ils ont accès en lecture à toutes les infos des cours. Ils peuvent voir à quel cours ils participent. Ils ont les mêmes privilèges que les utilisateurs.
 
-**Les propriétaires de chevaux (pensionnaires):** Ce sont les cavaliers qui ont un cheval/des chevaux dans le manège. Ils sont responsables de leurs chevaux.
+_**Les propriétaires de chevaux (pensionnaires):**_ Ce sont les cavaliers qui ont un cheval/des chevaux dans le manège. Ils sont responsables de leurs chevaux.
 Ils ont accès à toutes les informations sur leur cheval/leurs chevaux. Ils ont les mêmes privilèges que les utilisateurs et que les cavaliers.
 
-**Les professeurs:** Ils donnent cours dans le manèges. Ce ne sont pas des responsables.
+_**Les professeurs:**_ Ils donnent cours dans le manèges. Ce ne sont pas des responsables.
 Ils ont accès à toutes la gestion des cours et des abonnements des cavaliers. Ils ont un accès privilégié aux informations des chevaux de manège. Ils ont les mêmes privilèges que les utilisateurs et que les cavaliers.
 
-**Les propriétaires du manège (managers):** Ils sont les gestionnaires du manège. Ce sont les personnes qui prennent les plus grandes décisions.
+_**Les propriétaires du manège (managers):**_ Ils sont les gestionnaires du manège. Ce sont les personnes qui prennent les plus grandes décisions.
 Ils ont un accès total à la gestion de toutes les fonctionnalités du site.
 
 # User Stories
