@@ -39,5 +39,5 @@ Database:
 * [Fichier de suivi](https://ephec.sharepoint.com/:x:/s/DEVIII-ProjetWeb2023-Etudiants-G10/EYuQ7IXd4dFEuB5PI-HfyWsBMlctUkaLJ8B9aZkOTKfH1g?e=KlTnte)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ...
+* []
 
