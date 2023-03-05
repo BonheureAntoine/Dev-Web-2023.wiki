@@ -33,9 +33,14 @@ Il ne veut plus cette perte de temps. Pour pouvoir passer plus de temps avec sa 
 
 2. Description  du besoin 
 
-C’est pourquoi, Nicolas nous a demandé de créer un site web ou application qui lui permettrait de gérer son manège plus facilement. Il souhaite qu’on se concentre sur la gestion du manège et de la gestion des cours. Et pourrait nous demander autres fonctionnalités dans plusieurs années quand il souhaitera faire une partie élevage dans son manège.
-Cela lui permettra que son temps dans la gestion du manège et pourra se concentrer sur d’autres problématiques ou d’autres éléments.
+Nicolas nous a demandé de créer un site web ou une application qui lui permettra de gérer son manège plus facilement. Il souhaite qu'on se concentre sur la gestion du manège et sur la gestion des cours.
 
+La partie "Gestion du manège" s'occupe des informations sur les chevaux. Donc le recueil d'informations sur les chevaux par les biais de leurs propriétaires et d'avoir une vue d'ensemble sur le manège.
+
+La partie "Gestion des cours" s'occupe de toutes les informations sur les cours (abonnements, horaire, ...). Le client souhaite que cette partie soit automatiser. 
+
+Le client pourrait nous demander autres fonctionnalités dans plusieurs années quand il souhaitera faire une partie élevage dans son manège.
+Cela lui permettra que son temps dans la gestion du manège et pourra se concentrer sur d’autres problématiques ou d’autres éléments.
 
 3. Solution imaginée avec le client 
 
