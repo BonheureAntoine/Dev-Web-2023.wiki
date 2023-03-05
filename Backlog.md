@@ -1,6 +1,9 @@
 # Liste des utilisateurs
 
-Le propriétaire du manège souhaite avoir un accès total à la gestion de toutes les fonctionnalités du site. Il souhaite être « administrateur ». Tout comme les autres propriétaires du manège.
+Les propriétaires du manège (managers) : Ils sont les gestionnaires du manège. Ce sont les personnes qui prennent les plus grandes décisions.
+> * Ont un accès total à la gestion de toutes les fonctionnalités du site. 
+
+Un professeur : 
 
 Un professeur sera dans dans la capacité de gérer les cours, un système d'abonnement,...
 
