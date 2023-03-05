@@ -54,7 +54,9 @@ Si le site "meurt", ....
 6. Alternatives existantes
 
 Il existe d'autres sites web ou application pour la gestion d'un centre équestre et pour la gestion de cours mais ce sont deux entités séparées. Ce qui ne convient pas à notre client. Il préfère un site spécialisé dans ses besoins et dans la manière dont il souhaite gérer son centre.
+
 Exemple de gestionnaire de centre équestre : [Equicty](https://www.equicty.com)
+
 Exemple de gestionnaire de cours: [Teachmint](https://www.teachmint.com/)
 
 7. Objectifs long terme de ce projet 
