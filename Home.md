@@ -36,7 +36,7 @@ Database:
 
 * [Gestionnaire de tâches](https://www.notion.so/b136c8f5f7df42a0a1302adfe8803fe9?v=afea33f57bdb47b984ace76de48ecd6c)
 * [Gestionnaire de temps](https://url_to_fill)
-* [Fichier de suivi](https://url_to_fill)
+* [Fichier de suivi](https://ephec.sharepoint.com/:x:/s/DEVIII-ProjetWeb2023-Etudiants-G10/EYuQ7IXd4dFEuB5PI-HfyWsBMlctUkaLJ8B9aZkOTKfH1g?e=KlTnte)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...
