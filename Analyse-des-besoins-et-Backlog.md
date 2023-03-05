@@ -46,7 +46,11 @@ Cela lui permettra que son temps dans la gestion du manège et pourra se concent
 
 Nicolas nous a demandé de créer un site web ou application qui lui permettrait de gérer son manège plus facilement. Il souhaite qu’on se concentre sur la gestion du manège et de la gestion des cours. Les différentes maquettes seront présenté dans les User stories:
 * [Page d'accueil](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/)
-
+* [Calendrier]()
+* [Liste des chevaux]()
+* [Fiche d'identité du cheval]()
+* [Création de cours]()
+* [Création de cheval]()
 
 4. Objectif / valeur ajoutée du projet pour le client
 
