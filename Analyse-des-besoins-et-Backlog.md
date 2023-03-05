@@ -59,8 +59,10 @@ Voici quelques exemples.
 
 5. Contraintes 
 
-Si le site "meurt", ....
-[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]
+* Langues: Français
+* Calendriers: Le calendrier doit se voir semaine par semaine pour pouvoir voir les horaires de cours.
+* Finance sur le site: Aucun lien vers un payement. Il n'y aura pas de question d'argent sur le site. Les abonnements sont rajouté manuellement.
+* Technologies: Aucune précision, ni de demande particulière.
 
 6. Alternatives existantes
 
