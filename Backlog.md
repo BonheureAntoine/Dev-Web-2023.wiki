@@ -3,6 +3,7 @@
 # Liste des utilisateurs
 
 Les propriétaires du manège (managers) : Ils sont les gestionnaires du manège. Ce sont les personnes qui prennent les plus grandes décisions.
+>
 * Ont un accès total à la gestion de toutes les fonctionnalités du site. 
 
 Un professeur : 
