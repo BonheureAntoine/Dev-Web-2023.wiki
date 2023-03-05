@@ -19,8 +19,10 @@ Créer un site web ou application qui permettrait de gérer un manège et les co
 Backend : 
 * NodeJS
 * Express JS
+
 Frontend : 
 * React
+
 Database:
 * maria db
 
