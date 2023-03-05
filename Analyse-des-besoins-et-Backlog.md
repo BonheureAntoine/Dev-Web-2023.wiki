@@ -44,12 +44,14 @@ Cela lui permettra que son temps dans la gestion du manège et pourra se concent
 
 3. Solution imaginée avec le client 
 
-C’est pourquoi, Nicolas nous a demandé de créer un site web ou application qui lui permettrait de gérer son manège plus facilement. Il souhaite qu’on se concentre sur la gestion du manège et de la gestion des cours. 
+Nicolas nous a demandé de créer un site web ou application qui lui permettrait de gérer son manège plus facilement. Il souhaite qu’on se concentre sur la gestion du manège et de la gestion des cours. Les différentes maquettes seront présenté dans les User stories:
+* [Page d'accueil](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/)
 
 
-4. Objectif / valeur ajoutée du projet pour le client 
+4. Objectif / valeur ajoutée du projet pour le client
 
-Cela lui permettra que son temps dans la gestion du manège et pourra se concentrer sur d’autres problématiques ou d’autres éléments.
+La création de ce gestionnaire de manège apportera à notre client un gain de temps précieux. Il gagnera du temps grâce à l'automatisation de sa gestion. Il pourra tenir à jour les documents essentiels des chevaux et les sortir plus rapidement quand il en a besoin. Il devras enregistrer les personnes qui va au cours et l'abonnement sera débité automatique pour ne pas qu'il le fasse quand il pourrait faire autre chose.
+Voici quelques exemples.
 
 5. Contraintes 
 
