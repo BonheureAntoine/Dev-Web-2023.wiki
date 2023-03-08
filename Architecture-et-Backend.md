@@ -28,8 +28,8 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que c'est une technologie très utilisée sur Internet ]
 
 2. Organisation du code
+![Schema organisation du code](https://user-images.githubusercontent.com/93406828/223783643-1cd72c8c-fc94-4cc0-b313-5f879bf126c8.png)
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
 
 3. Diagramme de classes UML
 
