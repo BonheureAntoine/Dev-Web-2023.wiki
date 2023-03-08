@@ -1,4 +1,4 @@
-# US 21: En tant que professeur je souhaite pouvoir noter un élève présent à un cours afin d'avoir un suivi de la présence aux cours.
+# US 6: En tant que professeur je souhaite pouvoir noter un élève présent à un cours afin d'avoir un suivi de la présence aux cours.
 ***
 
 # Description, intérêt et objectif
