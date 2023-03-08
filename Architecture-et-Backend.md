@@ -50,7 +50,7 @@ MariaDB
 
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
+![image](https://user-images.githubusercontent.com/116933854/223767888-01172242-40c0-4dd0-a2c6-4ee60ba6fa25.png)
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 Bibliographie
