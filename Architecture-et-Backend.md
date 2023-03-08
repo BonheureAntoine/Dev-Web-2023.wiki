@@ -42,11 +42,17 @@ Exemples de ce qu'il ne faut pas faire :
 
 # Base de données 
 
-[Technologie choisie]
+MariaDB
 
 1. Justification du choix 
+
+
 
 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
+
+Bibliographie
+
+https://www.cherryservers.com/blog/how-to-install-and-start-using-mariadb-on-ubuntu-20-04
