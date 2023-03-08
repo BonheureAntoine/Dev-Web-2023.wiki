@@ -26,7 +26,7 @@ Alternatives:
 Un cadre web Python, Django suit la structure modèle vue contrôleur et fournit une variété d'outils et de bibliothèques pour aider à construire des applications web. Ce cadre est réputé pour sa vitesse et sa capacité à gérer des charges importantes. Toutefois, en comparaison avec Node.js/Express, il peut être considéré comme moins flexible et personnalisable. En outre, l'apprentissage de Django est généralement considéré comme plus difficile que celui de Node.js/Express.
 
 * Flask:
-Flask est un framework Python pour créer des applications web légères et flexibles, souvent utilisé pour créer des API RESTful et des applications de traitement de données. Node.js est généralement plus rapide que Flask en raison de son modèle de programmation asynchrone et a un écosystème de modules plus développé que Flask.En outre, l'apprentissage de Flask est généralement considéré comme plus difficile que celui de Node.js/Express.
+Flask est un framework Python pour créer des applications web légères et flexibles, souvent utilisé pour créer des API RESTful et des applications de traitement de données. Node.js est généralement plus rapide que Flask en raison de son modèle de programmation asynchrone et a un écosystème de modules plus développé que Flask. Tout comme pour Django, l'apprentissage de Flask est généralement considéré comme plus difficile que celui de Node.js/Express.
 
 2. Organisation du code
 ![Schema organisation du code](https://user-images.githubusercontent.com/93406828/223783643-1cd72c8c-fc94-4cc0-b313-5f879bf126c8.png)
