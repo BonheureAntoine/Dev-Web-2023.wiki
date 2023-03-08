@@ -80,9 +80,14 @@ Bibliographie
 https://www.cherryservers.com/blog/how-to-install-and-start-using-mariadb-on-ubuntu-20-04+
 
 [1] https://nodejs.org/en/docs/
+
 [2] https://expressjs.com/fr/
+
 [3] https://webvision360.com/blog/technologies-web-developpement/agence-node-js
+
 [4] https://www.djangoproject.com/
+
 [5] https://www.monterail.com/blog/django-vs-node.js-when-to-choose-which
+
 [6] https://flask.palletsprojects.com/en/2.2.x/
 
