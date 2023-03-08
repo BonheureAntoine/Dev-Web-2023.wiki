@@ -19,14 +19,14 @@ _[ Toute information technique utile au projet.]_
 
 1. Justification du choix 
 
-Nous avons choisit Node Js car son architecture événementielle et non bloquante de l'environnement d'exécution côté serveur permet de développer rapidement et efficacement des applications web performantes en temps réel. En utilisant le Framework Express, largement utilisé pour le développement d'applications web, il est possible de bénéficier de nombreuses fonctionnalités telles que la création de middlewares, la gestion des routes et des erreurs, ainsi que l'ajout d'extensions et de modules tiers. De plus, Express est un outil facile à maîtriser, ce qui permet de développer rapidement des applications.
+Nous avons choisit Node Js car son architecture événementielle et non bloquante de l'environnement d'exécution côté serveur permet de développer rapidement et efficacement des applications web performantes en temps réel. En utilisant le Framework Express, largement utilisé pour le développement d'applications web, il est possible de bénéficier de nombreuses fonctionnalités telles que la création de middlewares, la gestion des routes et des erreurs, ainsi que l'ajout d'extensions et de modules tiers. De plus, Express est un outil facile à maîtriser, ce qui permet de développer rapidement des applications. [1,2,3]
 
 Alternatives:
 * Django:
-Un cadre web Python, Django suit la structure modèle vue contrôleur et fournit une variété d'outils et de bibliothèques pour aider à construire des applications web. Ce cadre est réputé pour sa vitesse et sa capacité à gérer des charges importantes. Toutefois, en comparaison avec Node.js/Express, il peut être considéré comme moins flexible et personnalisable. En outre, l'apprentissage de Django est généralement considéré comme plus difficile que celui de Node.js/Express.
+Un cadre web Python, Django suit la structure modèle vue contrôleur et fournit une variété d'outils et de bibliothèques pour aider à construire des applications web. Ce cadre est réputé pour sa vitesse et sa capacité à gérer des charges importantes. Toutefois, en comparaison avec Node.js/Express, il peut être considéré comme moins flexible et personnalisable. En outre, l'apprentissage de Django est généralement considéré comme plus difficile que celui de Node.js/Express.[4,5]
 
 * Flask:
-Flask est un framework Python pour créer des applications web légères et flexibles, souvent utilisé pour créer des API RESTful et des applications de traitement de données. Node.js est généralement plus rapide que Flask en raison de son modèle de programmation asynchrone et a un écosystème de modules plus développé que Flask. Tout comme pour Django, l'apprentissage de Flask est généralement considéré comme plus difficile que celui de Node.js/Express.
+Flask est un framework Python pour créer des applications web légères et flexibles, souvent utilisé pour créer des API RESTful et des applications de traitement de données. Node.js est généralement plus rapide que Flask en raison de son modèle de programmation asynchrone et a un écosystème de modules plus développé que Flask. Tout comme pour Django, l'apprentissage de Flask est généralement considéré comme plus difficile que celui de Node.js/Express. [6]
 
 2. Organisation du code
 ![Schema organisation du code](https://user-images.githubusercontent.com/93406828/223783643-1cd72c8c-fc94-4cc0-b313-5f879bf126c8.png)
@@ -77,4 +77,12 @@ Le choix de base de donnees est des lors entre mysql et mariadb. Il y a des avan
 
 Bibliographie
 
-https://www.cherryservers.com/blog/how-to-install-and-start-using-mariadb-on-ubuntu-20-04
+https://www.cherryservers.com/blog/how-to-install-and-start-using-mariadb-on-ubuntu-20-04+
+
+[1] https://nodejs.org/en/docs/
+[2] https://expressjs.com/fr/
+[3] https://webvision360.com/blog/technologies-web-developpement/agence-node-js
+[4] https://www.djangoproject.com/
+[5] https://www.monterail.com/blog/django-vs-node.js-when-to-choose-which
+[6] https://flask.palletsprojects.com/en/2.2.x/
+
