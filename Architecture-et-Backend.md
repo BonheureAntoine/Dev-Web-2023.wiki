@@ -19,13 +19,15 @@ _[ Toute information technique utile au projet.]_
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+## 1. Justification du choix 
+Nous avons choisit Node Js car son architecture événementielle et non bloquante de l'environnement d'exécution côté serveur permet de développer rapidement et efficacement des applications web performantes en temps réel. En utilisant le Framework Express, largement utilisé pour le développement d'applications web, il est possible de bénéficier de nombreuses fonctionnalités telles que la création de middlewares, la gestion des routes et des erreurs, ainsi que l'ajout d'extensions et de modules tiers. De plus, Express est un outil facile à maîtriser, ce qui permet de développer rapidement des applications.
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+### Alternatives
+* Django:
+Un cadre web Python, Django suit la structure modèle vue contrôleur et fournit une variété d'outils et de bibliothèques pour aider à construire des applications web. Ce cadre est réputé pour sa vitesse et sa capacité à gérer des charges importantes. Toutefois, en comparaison avec Node.js/Express, il peut être considéré comme moins flexible et personnalisable. En outre, l'apprentissage de Django est généralement considéré comme plus difficile que celui de Node.js/Express.
+
+* Flask:
+Flask est un framework Python pour créer des applications web légères et flexibles, souvent utilisé pour créer des API RESTful et des applications de traitement de données. Node.js est généralement plus rapide que Flask en raison de son modèle de programmation asynchrone et a un écosystème de modules plus développé que Flask.En outre, l'apprentissage de Flask est généralement considéré comme plus difficile que celui de Node.js/Express.
 
 2. Organisation du code
 ![Schema organisation du code](https://user-images.githubusercontent.com/93406828/223783643-1cd72c8c-fc94-4cc0-b313-5f879bf126c8.png)
