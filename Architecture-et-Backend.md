@@ -15,7 +15,7 @@ _[ Toute information technique utile au projet.]_
 
 # Backend
 
-**[Node Js/Express Js]**
+**Node Js/Express Js**
 
 1. Justification du choix 
 
