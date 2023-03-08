@@ -15,14 +15,13 @@ _[ Toute information technique utile au projet.]_
 
 # Backend
 
-**[Technologie choisie]**
+**[Node Js/Express Js]**
 
 1. Justification du choix 
 
-## 1. Justification du choix 
 Nous avons choisit Node Js car son architecture événementielle et non bloquante de l'environnement d'exécution côté serveur permet de développer rapidement et efficacement des applications web performantes en temps réel. En utilisant le Framework Express, largement utilisé pour le développement d'applications web, il est possible de bénéficier de nombreuses fonctionnalités telles que la création de middlewares, la gestion des routes et des erreurs, ainsi que l'ajout d'extensions et de modules tiers. De plus, Express est un outil facile à maîtriser, ce qui permet de développer rapidement des applications.
 
-### Alternatives
+Alternatives:
 * Django:
 Un cadre web Python, Django suit la structure modèle vue contrôleur et fournit une variété d'outils et de bibliothèques pour aider à construire des applications web. Ce cadre est réputé pour sa vitesse et sa capacité à gérer des charges importantes. Toutefois, en comparaison avec Node.js/Express, il peut être considéré comme moins flexible et personnalisable. En outre, l'apprentissage de Django est généralement considéré comme plus difficile que celui de Node.js/Express.
 
@@ -39,8 +38,24 @@ Flask est un framework Python pour créer des applications web légères et flex
 [Explication textuelle du diagramme de classes]
 
 4. Fonctionnement
+Ilustration du fontionnement avec l'exemple d'une requete GET ``http://localhost:3000/api/user/``
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+Lors d'une requête, dans le fichier app.js la requête est renvoyée dans le router correspondant à l'adresse de la requete. Dans ce cas ci, le routeur qui gère les requetés user.
+
+![image](https://user-images.githubusercontent.com/93406828/223803551-f0f31899-78d8-4c7e-8d66-187fe066b953.png)
+
+
+Routeurs:
+
+Ces fichiers permettent d'avoir une vue d'ensemble sur l'ensemble des requetés et appel la fonction correspondante à la requête dans le Controller correspondant.
+
+![image](https://user-images.githubusercontent.com/93406828/223800890-4b32a964-b1fc-4243-8cae-0186e853dfab.png)
+
+Controller:
+
+Exécute la requête vers la base de données.
+
+![image](https://user-images.githubusercontent.com/93406828/223801095-d0db2be2-d018-4a98-8666-bfdcfa149091.png)
 
 # Base de données 
 
