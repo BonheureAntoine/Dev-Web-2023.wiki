@@ -38,9 +38,12 @@ Flask est un framework Python pour créer des applications web légères et flex
 [Explication textuelle du diagramme de classes]
 
 4. Fonctionnement
-Ilustration du fontionnement avec l'exemple d'une requete GET ``http://localhost:3000/api/user/``
 
-Lors d'une requête, dans le fichier app.js la requête est renvoyée dans le router correspondant à l'adresse de la requete. Dans ce cas ci, le routeur qui gère les requetés user.
+Ici nous alons ilustrer le fontionnement avec comme exemple une requete GET, ici ``http://localhost:3000/api/user/``
+
+App:
+
+Lors d'une requête, dans le fichier app.js la requête est renvoyée dans le router correspondant à l'adresse de la requête. Dans ce cas ci, le routeur qui gère les requêtes /api/user.
 
 ![image](https://user-images.githubusercontent.com/93406828/223803551-f0f31899-78d8-4c7e-8d66-187fe066b953.png)
 
