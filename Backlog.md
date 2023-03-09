@@ -22,21 +22,66 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/BonheureAntoine/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
 
-US 2 : En tant que propriétaire, je souhaite modifier les caractéristiques de mes chevaux.
+[US 10 : En tant que Visiteur du site je souhaite pouvoir voir la page d'acceuil afin de pouvoir m'informer sur le manège](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-10-:-En-tant-que-Visiteur-du-site-je-souhaite-pouvoir-voir-la-page-d'acceuil-afin-de-pouvoir-m'informer-sur-le-manège)
 
-US 3 : En tant que propriétaire du manège je souhaite pouvoir voir les détails de chaque cheval afin d' avoir un suivi aisé de leur situation.
+[US 11 : En tant que Visiteur du site je souhaite pouvoir voir le calendrier afin d'en savoir plus sur l'organisation du manège](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-11-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-le-calendrier-afin-d'en-savoir-plus-sur-l'organisation-du-manège)
 
-US 4 : En tant que propriétaire du manège je souhaite pouvoir ajouter ou modifer un suivi de soin afin d’avoir une liste de tous les soins réalisé pour un cheval.
+[US 12 : En tant que Visiteur du site je souhaite pouvoir voir la liste des chevaux afin de connaitre la composition du manège
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-12-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-la-liste-des-chevaux-afin-de-connaitre-la-composition-du-manège)
 
-US 10 : En tant que propriétaire de chevaux je souhaite pourvoir modifier les informations de mon cheval afin de tenir à jour les informations de mon cheval.
+[US 13 : En tant que Visiteur du site je souhaite pouvoir voir la fiche d'identité d'un cheval afin de connaitre ses spécificités
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-13-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-la-fiche-d'identité-d'un-cheval-afin-de-connaitre-ses-spécificités)
 
-US 11 : En tant qu'utilisateur je souhaite pouvoir voir le calendrier des cours afin de voir quel jour et a quelle heure j'ai cours ou voir a quel cours je peux participer ou pas
+[US 14 : En tant que propriétaire de cheval je souhaite pouvoir éditer la fiche de mon cheval afin de la garder à jour
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-14-:-En-tant-que-propriétaire-de-cheval-je-souhaite-pouvoir-éditer-la-fiche-de-mon-cheval-afin-de-la-garder-à-jour)
 
-[US 21: En tant que professeur je souhaite pouvoir noter un élève présent à un cours afin d'avoir un suivi de la présence aux cours.](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-21)
+[US 15 : En tant que gérant du manège je souhaite pouvoir supprimer un cheval de la liste afin de garder les informations du manège à jour
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-15-:-En-tant-que-gérant-du-manège-je-souhaite-pouvoir-supprimer-un-cheval-de-la-liste-afin-de-garder-les-informations-du-manège-à-jour)
 
-[US 22: En tant que propriétaire du manège je souhaite avoir un suivi de la présence des élèves aux cours afin de gérer le paiement.](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-22)
+[US 16 : En tant que professeur je souhaite pouvoir voir la page des cours afin de mieux monitorer mes cours
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-16-:-En-tant-que-professeur--je-souhaite-pouvoir-voir-la-page-des-cours-afin-de-mieux-monitorer-mes-cours)
 
-[US 23](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-23)
+[US 17 : En tant que professeur je souhaite pouvoir ajouter une activité afin de tenir les utilisateurs au courant des cours
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-17-:-En-tant-que-professeur-je-souhaite-pouvoir-ajouter-une-activité-afin-de-tenir-les-utilisateurs-au-courant-des-cours)
+
+[US 18 : En tant que professeur je souhaite pouvoir modifier une activité afin de tenir les utilisateurs au courant des cours
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-18-:-En-tant-que-professeur-je-souhaite-pouvoir-modifier-une-activité-afin-de-tenir-les-utilisateurs-au-courant-des-cours)
+
+[US 19 : En tant que professeur je souhaite pouvoir supprimer une activité afin de tenir les utilisateurs au courant des cours
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-19-:-En-tant-que-professeur-je-souhaite-pouvoir-supprimer-une-activité-afin-de-tenir-les-utilisateurs-au-courant-des-cours)
+
+[US 20 : En tant que professeur je souhaite pouvoir noter la présence d'un élève au cours afin d'avoir un suivi de la présence aux cours
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-20-:-En-tant-que-professeur-je-souhaite-pouvoir-noter-la-présence-d'un-élève-au-cours-afin-d'avoir-un-suivi-de-la-présence-aux-cours)
+
+[US 21 : En tant que gérant du manège je souhaite pouvoir voir la page de création d'un nouveaux cheval afin de rajouter un cheval a la liste
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-21-:-En-tant-que-gérant-du-manège-je-souhaite-pouvoir-voir-la-page-de-création-d'un-nouveaux-cheval-afin-de-rajouter-un-cheval-a-la-liste)
+
+[US 22 : En tant que gérant du manège je souhaite pouvoir gérer les abonnements de mes cavaliers afin de gérer les payements
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-22-:-En-tant-que-gérant-du-manège-je-souhaite-pouvoir-gérer-les-abonnements-de-mes-cavaliers-afin-de-gérer-les-payements)
+
+[US 23 : En tant que propriétaire de cheval je souhaite pouvoir voir la page concernant mes chevaux afin de ne voir que les informations concernant mes chevaux
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-23-:-En-tant-que-propriétaire-de-cheval--je-souhaite-pouvoir-voir-la-page-concernant-mes-chevaux-afin-de-ne-voir-que-les-informations-concernant-mes-chevaux)
+
+[US 24 : En tant que gérant du manège je souhaite pouvoir ajouter un cheval afin de garder la liste à jour
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-24-:-En-tant-que-gérant-du-manège-je-souhaite-pouvoir-ajouter-un-cheval-afin-de-garder-la-liste-à-jour)
+
+[US 25 : En tant que Visiteur du site je souhaite pouvoir voir la page de création de compte afin de pouvoir profiter des avantages des utilisateurs inscrits
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-25-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-la-page-de-création-de-compte-afin-de-pouvoir-profiter-des-avantages-des-utilisateurs-inscrits)
+
+[US 26 : En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin de profiter des avantages que mon compte m'offre
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-26-:-En-tant-qu'utilisateur-inscrit-je-souhaite-pouvoir-me-connecter-afin-de-profiter-des-avantages-que-mon-compte-m'offre)
+
+[US 27 : En tant qu'utilisateur inscrit je souhaite pouvoir voir mon compte afin de m'assurer que les informations me concernant soient correctes
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-27-:-En-tant-qu'utilisateur-inscrit-je-souhaite-pouvoir-voir-mon-compte-afin-de-m'assurer-que-les-informations-me-concernant-soient-correctes)
+
+[US 28 : En tant qu'utilisateur inscrit je souhaite pouvoir modifier mon compte afin de pouvoir garder les informations me concernant correctes
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-28-:-En-tant-qu'utilisateur-inscrit-je-souhaite-pouvoir-modifier-mon-compte-afin-de-pouvoir-garder-les-informations-me-concernant-correctes)
+
+[US 29 : En tant qu'utilisateur inscrit je souhaite pouvoir supprimer mon compte afin de m'assurer que les informations me concernant ne soit pas conservées après mon départ du manège
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-29-:-En-tant-qu'utilisateur-inscrit-je-souhaite-pouvoir-supprimer-mon-compte-afin-de-m'assurer-que-les-informations-me-concernant-ne-soit-pas-conservées-après-mon-départ-du-manège)
+
+[US 30 : En tant que gérant du manège je souhaite pouvoir voir tous les comptes afin de pouvoir monitorer les comptes
+](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-30-:-En-tant-que-gérant-du-manège-je-souhaite-pouvoir-voir-tous-les-comptes-afin-de-pouvoir-monitorer-les-comptes)
  
 - La page "Analyse des besoins" du wiki reprend la liste des User Stories, sous forme "en tant que …, je souhaite… afin de…
 - Chaque titre d'US est associée à un lien vers sa description complète (sur le wiki ou le gestionnaire de tâches)
