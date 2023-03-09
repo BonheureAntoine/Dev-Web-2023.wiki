@@ -1,4 +1,4 @@
-# US 23: En tant que propriétaire du manège je souhaite gérer les abonements de mes cavaliers afin de gérer les paiements
+# US 7: En tant que propriétaire du manège je souhaite gérer les abonements de mes cavaliers afin de gérer les paiements
 ***
 ## Description
 ***
