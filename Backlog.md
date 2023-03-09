@@ -20,7 +20,7 @@ Ils ont un accès total à la gestion de toutes les fonctionnalités du site.
 # User Stories
 _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/BonheureAntoine/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
+[US X : En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/BonheureAntoine/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
 
 [US 10 : En tant que Visiteur du site je souhaite pouvoir voir la page d'acceuil afin de pouvoir m'informer sur le manège](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-10-:-En-tant-que-Visiteur-du-site-je-souhaite-pouvoir-voir-la-page-d'acceuil-afin-de-pouvoir-m'informer-sur-le-manège)
 
