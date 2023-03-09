@@ -1,5 +1,56 @@
 # API
 
+
+*Pour /api/payments:
+
+Get: /api/payments/:userid 		Get all payments of a user 		(getUserPayments)
+
+Post: /api/payments/:userid 		Create a new payment for a user 	(createUserPayment)
+
+					body: 	-sum
+
+Put: /api/payments/:userid 		Update a payment of a user		(updateUserPayment)
+
+					body: 	-userid
+						-sum
+						-payid
+
+Delete: /api/payments/:payid 		Delete a payment			(deleteUserPayment)
+
+
+
+
+*Pour /api/user:
+
+Get /api/user/				Get all users				(getAllUsers)
+
+Get /api/user/:id			Get a user				(getInfoUser)
+
+Post /api/user/				Create a user				(createUser)
+
+					body:	-name
+						-fname
+
+Put /api/user/:id			Update the informations of a user	(updateUser)
+
+					body: 	-name
+						-fname
+						-lessCred
+
+Delete /api/user/:id			Delete a user				(deleteUser)
+
+
+
+
+
+
+
+
+
+
+
+
+
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
