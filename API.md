@@ -1,7 +1,7 @@
 # API
 
 
-*Pour /api/payments:
+* Pour /api/payments:
 
 Get: /api/payments/:userid 		Get all payments of a user 		(getUserPayments)
 
@@ -20,7 +20,7 @@ Delete: /api/payments/:payid 		Delete a payment			(deleteUserPayment)
 
 
 
-*Pour /api/user:
+* Pour /api/user:
 
 Get /api/user/				Get all users				(getAllUsers)
 
