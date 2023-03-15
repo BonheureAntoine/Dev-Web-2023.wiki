@@ -19,7 +19,7 @@ _[ Toute information technique utile au projet.]_
 
 1. Justification du choix 
 
-Nous avons choisit Node Js car son architecture événementielle et non bloquante de l'environnement d'exécution côté serveur permet de développer rapidement et efficacement des applications web performantes en temps réel. En utilisant le Framework Express, largement utilisé pour le développement d'applications web, il est possible de bénéficier de nombreuses fonctionnalités telles que la création de middlewares, la gestion des routes et des erreurs, ainsi que l'ajout d'extensions et de modules tiers. De plus, Express est un outil facile à maîtriser, ce qui permet de développer rapidement des applications. [1,2,3]
+Nous avons choisit Node JS comme technologie backend car il permet de développer rapidement et efficacement des applications web performantes en temps réel. En utilisant le Framework Express, largement utilisé pour le développement d'applications web, il est possible de bénéficier de nombreuses fonctionnalités telles que la création de middlewares, la gestion des routes et des erreurs. De plus, Express est un outil facile à maîtriser, ce qui permet de développer rapidement des applications. [1,2,3]
 
 Alternatives:
 * Django:
