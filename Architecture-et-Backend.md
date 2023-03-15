@@ -18,15 +18,14 @@ _[ Toute information technique utile au projet.]_
 **Node Js/Express Js**
 
 1. Justification du choix 
-
-Nous avons choisit Node JS comme technologie backend car il permet de développer rapidement et efficacement des applications web performantes en temps réel. En utilisant le Framework Express, largement utilisé pour le développement d'applications web, il est possible de bénéficier de nombreuses fonctionnalités telles que la création de middlewares, la gestion des routes et des erreurs. De plus, Express est un outil facile à maîtriser, ce qui permet de développer rapidement des applications. [1,2,3]
+Il est difficile de choisir une des alternative car celles ci présentent des avantages et des inconvénient et que pour la petite ampleur de notre projet elles pourraient toutes êtres justifiables. Nous avons posé le choix de Node JS et Express JS car elle est fort utilisée, simple d'utilisation et parce que nous n'avions pas beaucoup de temps pour nous décider. [1,2,3]
 
 Alternatives:
 * Django:
-Un cadre web Python, Django suit la structure modèle vue contrôleur et fournit une variété d'outils et de bibliothèques pour aider à construire des applications web. Ce cadre est réputé pour sa vitesse et sa capacité à gérer des charges importantes. Toutefois, en comparaison avec Node.js/Express, il peut être considéré comme moins flexible et personnalisable. En outre, l'apprentissage de Django est généralement considéré comme plus difficile que celui de Node.js/Express.[4,5]
+Un cadre web Python, Django propose beaucoup d'outils et rend le développement facile.[4,5]
 
 * Flask:
-Flask est un framework Python pour créer des applications web légères et flexibles, souvent utilisé pour créer des API RESTful et des applications de traitement de données. Node.js est généralement plus rapide que Flask en raison de son modèle de programmation asynchrone et a un écosystème de modules plus développé que Flask. Tout comme pour Django, l'apprentissage de Flask est généralement considéré comme plus difficile que celui de Node.js/Express. [6]
+Flask est un framework Python pour créer des applications web légères et flexibles.[6]
 
 2. Organisation du code
 ![Schema organisation du code](https://user-images.githubusercontent.com/93406828/223783643-1cd72c8c-fc94-4cc0-b313-5f879bf126c8.png)
