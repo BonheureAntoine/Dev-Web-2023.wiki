@@ -6,6 +6,7 @@
 1. Justification du choix du framework JS
 
 React parce que
+
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 3. Organisation du code
