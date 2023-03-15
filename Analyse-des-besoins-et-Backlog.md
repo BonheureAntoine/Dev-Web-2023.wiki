@@ -16,7 +16,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 
 | Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
+|-----------------------|-----------------------|--------------------|
 | 26 février 2023| Introduction du projet et prise de notes des besoins| V |
 | 12 mars 2023 | Explication du projet, Voir si le concept à bien été compris par les développeurs et explications des libertés prises  | V    |
 |              |                       |                    |
