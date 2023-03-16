@@ -22,6 +22,10 @@ Lorsque l'utilisateur encode les informations de son profil et soumet le formula
 Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
 Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.
 ]
+* Lors du clique pour changer de semaine. La page changera à la semaine précédente ou prochaine. 
+* Lors du clique sur une icone calendrier . La page affichera un petit calendrier par mois pour changer de mois.
+
+
 ## Validations génériques
 [Les critères choisis par votre équipe et applicables à toutes vos US.
 
