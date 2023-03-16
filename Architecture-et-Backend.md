@@ -18,6 +18,7 @@ _[ Toute information technique utile au projet.]_
 **Node Js/Express Js**
 
 1. Justification du choix 
+
 Il est difficile de choisir une des alternative car celles ci présentent des avantages et des inconvénient et que pour la petite ampleur de notre projet elles pourraient toutes êtres justifiables. Nous avons posé le choix de Node JS et Express JS car elle est fort utilisée, simple d'utilisation et parce que nous n'avions pas beaucoup de temps pour nous décider. [1,2,3]
 
 Alternatives:
