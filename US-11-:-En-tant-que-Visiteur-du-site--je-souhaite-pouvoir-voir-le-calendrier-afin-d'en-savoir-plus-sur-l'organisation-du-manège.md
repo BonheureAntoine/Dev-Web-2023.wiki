@@ -3,10 +3,14 @@
 Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
-[Explication détaillée de la fonctionnalité]
+Créer une page avec un calendrier sur une semaine avec les heures indiqué sur la gauche du calendrier. Les différents événements et les cours données seront affichés sur ce calendrier. Les détails de ces événements pourront être consulter par un déploiement d'un fiche (exemple sur la maquettes).
+L'intérêt de ce calendrier apportera au client une visibilité plus grande de ses événements et des cours pour les personnes qui visitent le site internet. Cette page est la deuxième page principale du site.
 
 # Critères d'acceptation
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* Un calendrier sur une semaine
+* Changer de semaine
+* Afficher les événements
+* Afficher les détails des événements
 
 ## Validations fonctionnelles spécifiques à la US
 [Par exemple :
@@ -32,10 +36,10 @@ La documentation de la US est réalisée
 ... ]
 # Apparence / Layout
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+La page sera accessible par un bouton dans la colonne de gauche nommé "CALENDRIER". La calendrier sera amener à la semaine du jour d'aujoud'hui.
 
 ### Maquettes
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![Calendrier](https://user-images.githubusercontent.com/114523210/225557225-f630e325-325a-40a4-9e11-b362b8f48d23.png)
 
 # Dépendances techniques
 ## Prérequis
