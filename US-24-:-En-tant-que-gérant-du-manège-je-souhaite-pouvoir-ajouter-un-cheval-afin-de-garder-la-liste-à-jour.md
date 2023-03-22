@@ -3,12 +3,10 @@
 Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
 
 # Description, intérêt et objectif
-[Explication détaillée de la fonctionnalité]
 Le gérant du manège souhaite pouvoir ajouter des chevaux à la liste de chevaux afin de garder la liste à jour.
-L'objectif est de créer un bouton d'ajout sur la page affichant la liste de chevaux et de rediriger l'utilisateur vers un formulaire lui permettant d'ajouter les information du cheval qu'il souhaite ajouter
+L'objectif est de créer un bouton d'ajout sur la page affichant la liste de chevaux et de rediriger l'utilisateur vers un formulaire lui permettant d'insérer les information du cheval qu'il souhaite ajouter
 
 # Critères d'acceptation
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
 * Un bouton d'ajout est présent sur la page affichant la liste de chevaux
 * Le bouton redirige l'utilisateur vers une page "ajout de cheval"
 * La page ajout de cheval possède un formulaire et et un bouton retour pour revenir à la liste de chevaux
@@ -39,7 +37,9 @@ La documentation de la US est réalisée
 Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bouton se trouve en bas à droite de la page avec un symbole "+" permettant de rediriger l'utilisateur sur la page pour ajouter une nouvelle fiche de cheval.
 
 ### Maquettes
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![image](https://user-images.githubusercontent.com/93406828/226904367-7d9f3c2e-9d2c-42a2-b6d3-921d41dfab0e.png)
+
+
 
 # Dépendances techniques
 ## Prérequis
