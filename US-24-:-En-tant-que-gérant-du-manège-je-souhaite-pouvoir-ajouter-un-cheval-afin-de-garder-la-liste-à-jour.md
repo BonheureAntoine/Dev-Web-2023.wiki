@@ -1,18 +1,39 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US.
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 Le gérant du manège souhaite pouvoir ajouter des chevaux à la liste de chevaux afin de garder la liste à jour.
-L'objectif est de créer un bouton d'ajout sur la page affichant la liste de chevaux et de rediriger l'utilisateur vers un formulaire lui permettant d'insérer les information du cheval qu'il souhaite ajouter
+L'objectif est de créer un bouton d'ajout sur la page affichant la liste de chevaux et de rediriger l'utilisateur vers un formulaire lui permettant d'insérer les information du cheval qu'il souhaite ajouter.
+
+Les informations pour chaque cheval sont:
+- Photo du cheval
+
+- Nom*
+
+- Sexe*
+
+- Date de naissance*
+
+- Race*
+
+- Eleveur(s)
+
+- Robe*
+
+- Hauteur*   (cm)
+
+- Echelle de prix 
+
+- Statuts*   (élevage, compétition, manège, etc.)
+
+- Besoins médicaux
+
+*Required
 
 # Critères d'acceptation
-* Un bouton d'ajout est présent sur la page affichant la liste de chevaux
-* Le bouton redirige l'utilisateur vers une page "ajout de cheval"
-* La page ajout de cheval possède un formulaire et et un bouton retour pour revenir à la liste de chevaux
-* Le formulaire vérifie que les valeurs encodées sont bonnes
-* Lorsque l'on envoie le formulaire, le cheval est créé et est ajouté à la base de donnée
-* Un message indique à l'utilisateur que le cheval a bien été ajouté à la base de données
+* Un bouton d'ajout est présent sur la page affichant la liste de chevaux.
+* Le bouton redirige l'utilisateur vers une page "ajout de cheval".
+* La page ajout de cheval possède un formulaire et et un bouton retour pour revenir à la liste de chevaux.
+* Le formulaire vérifie que les valeurs encodées sont bonnes.
+* Lorsque l'on envoie le formulaire, le cheval est créé et est ajouté à la base de donnée.
+* Un message indique à l'utilisateur que le cheval a bien été ajouté à la base de données.
 
 ## Validations fonctionnelles spécifiques à la US
 Lorsque l'utilisateur clique sur le bouton d'ajout de cheval présent dans la page affichant la liste de chevaux, il est redirigé vers la page d'ajout de cheval.  
@@ -37,23 +58,27 @@ La documentation de la US est réalisée
 Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bouton se trouve en bas à droite de la page avec un symbole "+" permettant de rediriger l'utilisateur sur la page pour ajouter une nouvelle fiche de cheval.
 
 ### Maquettes
-![image](https://user-images.githubusercontent.com/93406828/226917735-882bb043-31c9-4f1b-8f37-e83d19ad975b.png)
+![image](https://user-images.githubusercontent.com/93406828/226920216-10e4aa3d-b6ec-49dd-97b5-30f045e65611.png)
 
 
 
 # Dépendances techniques
 ## Prérequis
 * US12: Page de la liste des chevaux déjà créée
-* Database table chevaux et user (pour sélectionner éleveurs)
+* Database table chevaux et table user (pour sélectionner éleveurs)
 
 ## Utilisation de l'API
 Requête POST ajout de cheval 
+Requête GET liste éleveurs
 
 ## Librairies
 [Librairies nécessaires pour l'implémentation de la US]
 
 ## Impact sur la DB
-Utilisation de la DB en écriture avec POST
+Utilisation de la DB en écriture avec POST pour ajouter le cheval à la DB
+
+Utilisation de la DB en lecture GET pour avoir la liste d'éleveurs pour le champ "éleveur(s)"
+
 
 # Découpage en tâches
 * Un bouton d'ajout sur page de liste de chevaux
@@ -65,4 +90,4 @@ Utilisation de la DB en écriture avec POST
 * Message affiche à l'utilisateur que le cheval a bien été ajouté
 
 
-Estimation du temps de réalisation
+Estimation du temps de réalisation: 8h
