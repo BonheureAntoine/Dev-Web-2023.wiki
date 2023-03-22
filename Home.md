@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Euan Cockburn | Euan-LC | [Lien US] | [Lien US] 
+Euan Cockburn | Euan-LC | [US24](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-24-:-En-tant-que-gérant-du-manège-je-souhaite-pouvoir-ajouter-un-cheval-afin-de-garder-la-liste-à-jour) | [Lien US] 
 Antoine Bonheure | BonheureAntoine | [Lien US] | [Lien US] 
 Justin Hespel-Louis | JHespelLouis | [Lien US] | [Lien US] 
 Alassane Wone | AlassaneWone | [Lien US] | [Lien US] 
