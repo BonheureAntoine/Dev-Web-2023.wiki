@@ -4,21 +4,25 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 [Explication détaillée de la fonctionnalité]
+Le gérant du manège souhaite pouvoir ajouter des chevaux à la liste de chevaux afin de garder la liste à jour.
+L'objectif est de créer un bouton d'ajout sur la page affichant la liste de chevaux et de rediriger l'utilisateur vers un formulaire lui permettant d'ajouter les information du cheval qu'il souhaite ajouter
 
 # Critères d'acceptation
 [Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* Un bouton d'ajout est présent sur la page affichant la liste de chevaux
+* Le bouton redirige l'utilisateur vers une page "ajout de cheval"
+* La page ajout de cheval possède un formulaire et et un bouton retour pour revenir à la liste de chevaux
+* Le formulaire vérifie que les valeurs encodées sont bonnes
+* Lorsque l'on envoie le formulaire, le cheval est créé et est ajouté à la base de donnée
+* Un message indique à l'utilisateur que le cheval a bien été ajouté à la base de données
 
 ## Validations fonctionnelles spécifiques à la US
-[Par exemple :
+Lorsque l'utilisateur clique sur le bouton d'ajout de cheval présent dans la page affichant la liste de chevaux, il est redirigé vers la page d'ajout de cheval.  
+Lorsque l'utilisateur encode les informations du cheval et soumet le formulaire:  
+* Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB la fiche de cheval est ajouté dans la DB, l'utilisateur voit un message lui affichant que le cheval a bien été ajouté à la base de données.  
+* Si les informations ne sont pas conformes, une popup d'erreur s'affiche et invite le propriétaire à corriger les informations en mettant en rouge les informations qui ne sont pas correctes.  
 
-Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.
-
-Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire :
-
-Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.
-]
-## Validations génériques
+## Validations génériques (à voir)
 [Les critères choisis par votre équipe et applicables à toutes vos US.
 
 Par ex :
@@ -32,25 +36,32 @@ La documentation de la US est réalisée
 ... ]
 # Apparence / Layout
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bouton se trouve en bas à droite de la page avec un symbole "+" permettant de rediriger l'utilisateur sur la page pour ajouter une nouvelle fiche de cheval.
 
 ### Maquettes
 [Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
 
 # Dépendances techniques
 ## Prérequis
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+US12: 
 
 ## Utilisation de l'API
-[Liste des endpoints de l'API utilisés]
+Requête POST ajout de cheval 
 
 ## Librairies
 [Librairies nécessaires pour l'implémentation de la US]
 
 ## Impact sur la DB
-[Utilisation de la DB en lecture? En écriture? Sur quelles tables?]
+Utilisation de la DB en écriture avec POST
 
 # Découpage en tâches
-Tâche 1
-Tâche 2 ...
+* Un bouton d'ajout sur page de liste de chevaux
+* Redirection de l'utilisateur vers page d'ajout de cheval
+* Création de la page d'ajout de cheval avec un formulaire et un bouton retour
+* Vérification des valeurs encodées dans le formulaire
+* Message d'erreur si mauvais encodage des valeurs
+* Cheval est ajouté à la DB si le formulaire est bien remplis
+* Message affiche à l'utilisateur que le cheval a bien été ajouté
+
+
 Estimation du temps de réalisation
