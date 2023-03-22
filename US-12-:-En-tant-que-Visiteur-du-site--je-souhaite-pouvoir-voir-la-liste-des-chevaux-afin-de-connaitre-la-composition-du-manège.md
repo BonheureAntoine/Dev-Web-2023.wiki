@@ -56,4 +56,4 @@ Utilise la DB en lecture GET uniquement pour avoir la liste des chevaux.
 
 *créer une liste ordonnée qui se mettra à jour en fonction des information de la base de donnée.
 
-Estimation du temps de réalisation: 6h
+Estimation du temps de réalisation: 10h
