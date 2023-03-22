@@ -43,7 +43,8 @@ Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bout
 
 # Dépendances techniques
 ## Prérequis
-US12: 
+* US12: Page de la liste des chevaux déjà créée
+* Database table chevaux et user (pour sélectionner éleveurs)
 
 ## Utilisation de l'API
 Requête POST ajout de cheval 
