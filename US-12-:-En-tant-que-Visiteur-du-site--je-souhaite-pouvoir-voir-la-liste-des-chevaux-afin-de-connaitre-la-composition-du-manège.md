@@ -1,23 +1,17 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US.
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
-# Description, intérêt et objectif
-[Explication détaillée de la fonctionnalité]
+Le visiteur doit pouvoir avoir accès à une liste complète des chevaux. Cette liste sera affichée sous forme de barres d'informations succincte concernant chaque cheval comme son nom, son statuts, son propriétaire et sa robe.
 
 # Critères d'acceptation
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* La liste se réfère à la base de données pour récupérer les informations des chevaux.
+
+* cliquer sur une barre d'information d'un cheval redirige vers la page d'information du cheval.
 
 ## Validations fonctionnelles spécifiques à la US
-[Par exemple :
+Lorsque le visiteur arrive sur la page, une liste ordonnée et complète de tous les chevaux est affichée.
 
-Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.
+Si le visiteur clique sur une des ligne de la liste, il est redirigé vers la page d'information du cheval correspondant.
 
-Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire :
+la liste doit être à jour en fonction des informations conservées dans la base de données.
 
-Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.
-]
 ## Validations génériques
 [Les critères choisis par votre équipe et applicables à toutes vos US.
 
@@ -32,14 +26,17 @@ La documentation de la US est réalisée
 ... ]
 # Apparence / Layout
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Le visiteur aura accès à cette page après avoir cliqué sur le bouton "Chevaux" de la barre de navigation.
 
 ### Maquettes
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+
+<img src="https://user-images.githubusercontent.com/93404848/227055198-ab1dea65-2177-459b-bb02-64f0e61c051f.png" alt= “Listes_des_chevaux” width="800px" >
 
 # Dépendances techniques
 ## Prérequis
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* La barre de navigation doit amener à cette page.
+
+* La base de données doit contenir les informations concernant les chevaux.
 
 ## Utilisation de l'API
 [Liste des endpoints de l'API utilisés]
@@ -48,9 +45,15 @@ La documentation de la US est réalisée
 [Librairies nécessaires pour l'implémentation de la US]
 
 ## Impact sur la DB
-[Utilisation de la DB en lecture? En écriture? Sur quelles tables?]
+Utilise la DB en lecture GET uniquement pour avoir la liste des chevaux.
 
 # Découpage en tâches
-Tâche 1
-Tâche 2 ...
-Estimation du temps de réalisation
+* mettre en place la liste de chevaux dans la DB.
+
+* créer une page adéquate et une route vers cette page.
+
+* modifier la navBar pour utiliser le chemin créé et pointer vers notre page.
+
+*créer une liste ordonnée qui se mettra à jour en fonction des information de la base de donnée.
+
+Estimation du temps de réalisation: 6h
