@@ -37,7 +37,7 @@ La documentation de la US est réalisée
 Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bouton se trouve en bas à droite de la page avec un symbole "+" permettant de rediriger l'utilisateur sur la page pour ajouter une nouvelle fiche de cheval.
 
 ### Maquettes
-![image](https://user-images.githubusercontent.com/93406828/226904367-7d9f3c2e-9d2c-42a2-b6d3-921d41dfab0e.png)
+![image](https://user-images.githubusercontent.com/93406828/226917735-882bb043-31c9-4f1b-8f37-e83d19ad975b.png)
 
 
 
