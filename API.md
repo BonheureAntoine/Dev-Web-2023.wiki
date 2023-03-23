@@ -189,53 +189,6 @@ _________________________________________________
 Powered By: [postman-to-markdown](https://github.com/bautistaj/postman-to-markdown/)
 
 
-# API
-https://documenter.getpostman.com/view/26186518/2s93RL2bxc
-
-
-* Pour /api/payments:
-
-Get: /api/payments/:userid 		Get all payments of a user 		(getUserPayments)
-
-Post: /api/payments/:userid 		Create a new payment for a user 	(createUserPayment)
-
-					body: 	-sum
-
-Put: /api/payments/:userid 		Update a payment of a user		(updateUserPayment)
-
-					body: 	-userid
-						-sum
-						-payid
-
-Delete: /api/payments/:payid 		Delete a payment			(deleteUserPayment)
-
-
-
-
-* Pour /api/user:
-
-Get /api/user/				Get all users				(getAllUsers)
-
-Get /api/user/:id			Get a user				(getInfoUser)
-
-Post /api/user/				Create a user				(createUser)
-
-					body:	-name
-						-fname
-
-Put /api/user/:id			Update the informations of a user	(updateUser)
-
-					body: 	-name
-						-fname
-						-lessCred
-
-Delete /api/user/:id			Delete a user				(deleteUser)
-
-
-
-
-
-
 
 
 
