@@ -19,8 +19,6 @@ Les informations pour chaque cheval sont:
 
 - Hauteur*   (cm)
 
-- Echelle de prix 
-
 - Statuts*   (élevage, compétition, manège, etc.)
 
 - Besoins médicaux
