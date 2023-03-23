@@ -188,6 +188,7 @@ Supprime dans la base de données un payment d'un User spécifique
 _________________________________________________
 Powered By: [postman-to-markdown](https://github.com/bautistaj/postman-to-markdown/)
 
+https://documenter.getpostman.com/view/26186518/2s93RL2bxc
 
 
 
