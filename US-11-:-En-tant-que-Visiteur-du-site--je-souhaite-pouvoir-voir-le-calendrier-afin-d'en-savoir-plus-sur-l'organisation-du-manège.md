@@ -32,18 +32,22 @@ La page sera accessible par un bouton dans la colonne de gauche nommé "CALENDRI
 
 # Dépendances techniques
 ## Prérequis
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* Le noyau du sites ( ce qu'il y a autour du calendrier)
+* Implémentation de la base de données avec les tables
 
 ## Utilisation de l'API
-[Liste des endpoints de l'API utilisés]
-
+Get:
+* La listes des événements (Le nom, la date et les heures de début et de fin de l'événement)
+ 
 ## Librairies
-[Librairies nécessaires pour l'implémentation de la US]
+Pas encore décider
 
 ## Impact sur la DB
-[Utilisation de la DB en lecture? En écriture? Sur quelles tables?]
+La base de données va être sollicité en lecture seulement. Ce seront des requêtes "Get" qui seront demandées. 
 
 # Découpage en tâches
-Tâche 1
-Tâche 2 ...
-Estimation du temps de réalisation
+1. Faire le liens de la page quand on clique sur le bouton calendrier dans la barre de navigation verticale a gauche de l'écran.
+2. Faire apparaitre la semaine actuelle
+3. Faire la navigation entre les différentes semaines
+4. Faire la navigation entre les différents mois et années
+5. Faire apparaitre les événements sur le calendriers
