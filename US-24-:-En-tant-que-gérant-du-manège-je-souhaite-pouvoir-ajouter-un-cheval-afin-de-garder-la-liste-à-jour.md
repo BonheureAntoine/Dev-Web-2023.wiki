@@ -13,7 +13,7 @@ Les informations pour chaque cheval sont:
 
 - Race*
 
-- Eleveur(s)
+- Eleveur
 
 - Robe*
 
