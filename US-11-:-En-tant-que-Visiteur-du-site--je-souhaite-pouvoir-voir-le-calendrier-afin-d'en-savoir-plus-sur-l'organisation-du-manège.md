@@ -51,3 +51,5 @@ La base de données va être sollicité en lecture seulement. Ce seront des requ
 3. Faire la navigation entre les différentes semaines
 4. Faire la navigation entre les différents mois et années
 5. Faire apparaitre les événements sur le calendriers
+
+Estimation du temps de réalisation : 10h - 15h
