@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Euan Cockburn | Euan-LC | [Lien US] | [Lien US] 
+Euan Cockburn | Euan-LC | [US 22](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-22-:-en-tant-que-g%C3%A9rant-du-man%C3%A8ge-je-souhaite-pouvoir-rajouter-des-cr%C3%A9dits-de-cours-%C3%A0-un-cavalier-afin-de-g%C3%A9rer-le-paiement-des-cours.) | [Lien US] 
 Antoine Bonheure | BonheureAntoine | [US11](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-11-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-le-calendrier-afin-d'en-savoir-plus-sur-l'organisation-du-man%C3%A8ge) | [Lien US] 
 Justin Hespel Louis | JHespelLouis | [US24](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-24-:-En-tant-que-gérant-du-manège-je-souhaite-pouvoir-ajouter-un-cheval-afin-de-garder-la-liste-à-jour) | [Lien US] 
 Alassane Wone | AlassaneWone | [US12](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-12-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-la-liste-des-chevaux-afin-de-connaitre-la-composition-du-manège) | [Lien US] 
