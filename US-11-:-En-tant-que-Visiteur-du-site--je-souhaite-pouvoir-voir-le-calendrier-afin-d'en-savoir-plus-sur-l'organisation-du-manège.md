@@ -53,3 +53,8 @@ La base de données va être sollicité en lecture seulement. Ce seront des requ
 5. Faire apparaitre les événements sur le calendriers
 
 Estimation du temps de réalisation : 10h - 15h
+
+#Bibliographie
+- https://github.com/jquense/react-big-calendar
+- https://www.npmjs.com/package/react-big-calendar
+- https://jquense.github.io/react-big-calendar/examples/?path=/story/about-big-calendar--page
