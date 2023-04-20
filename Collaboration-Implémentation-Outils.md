@@ -12,15 +12,19 @@ _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comme
 
 _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
-## Gestionnaire de tâches
+## [Gestionnaire de tâches](https://www.notion.so/b136c8f5f7df42a0a1302adfe8803fe9?v=afea33f57bdb47b984ace76de48ecd6c)
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
-## Gestionnaire de temps
+## [Gestionnaire de temps](https://app.clockify.me/dashboard)
 
 ## Outils de communication et de partage
 
 ## Outils de développement
+
+### Bonheure Antoine
+- VSCode
+- Webstorm
 
 _[IDE, extensions, test, etc...]_
 
