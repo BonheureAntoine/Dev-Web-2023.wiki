@@ -28,32 +28,17 @@ Nous avons décidé de suivre les conseils de M. Van Dormael et organiser de la 
 
 * À décrire
 
-Décrire dans le wiki nos US, nos méthodes, ...
-
 * À implémenter 
-
-Implémenter dans le code ce qui a été décrit.
 
 * Tâches techniques
 
-Tâches plus spécifique.
-
 * Doing 
-
-En cours de progression.
 
 * À review
 
-Tâche finie ou non qui à besoin d'une review.
-
 * À tester
 
-Tâches finies qui doivent avoir des testes.
-
 * Done
-
-Tâche finie et déjà review.
-
 
 ## [Gestionnaire de temps](https://app.clockify.me/dashboard)
 
