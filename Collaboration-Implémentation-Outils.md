@@ -53,10 +53,17 @@ Nous utilisons principalement discord autant pour communiquer que pour se partag
 ### Bonheure Antoine
 - VSCode
 - Webstorm
+- Postman
 
 ### Wone Alassane
 - Webstrom
 - Copilot
+
+### Hespel Louis Justin
+- Webstorm
+- Postman
+- Copilot
+- HeidiSQL
 
 _[IDE, extensions, test, etc...]_
 
