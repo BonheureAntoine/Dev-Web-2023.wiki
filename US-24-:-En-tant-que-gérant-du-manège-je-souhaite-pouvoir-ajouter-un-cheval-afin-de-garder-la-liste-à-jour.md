@@ -66,6 +66,14 @@ Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bout
 * Database table chevaux et table user (pour sélectionner éleveurs)
 
 ## Utilisation de l'API
+Requetes GET:  
+* /api/horse/breed  Permet de récupérer la liste des races de chevaux     
+* /api/horse/breeder  Permet de récupérer la liste des éleveurs de chevaux  
+* /api/horse/coat  Permet de récupérer la liste des Robes de chevaux    
+
+Requete Post:  
+* /api/horse/addHorse  Permet d'ajouter un cheval à la DB   
+
 Requête POST ajout de cheval 
 Requête GET liste éleveurs
 
