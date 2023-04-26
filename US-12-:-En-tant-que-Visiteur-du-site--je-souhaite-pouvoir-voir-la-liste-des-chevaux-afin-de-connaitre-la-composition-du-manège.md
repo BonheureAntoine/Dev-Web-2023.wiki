@@ -1,29 +1,17 @@
-Le visiteur doit pouvoir avoir accès à une liste complète des chevaux. Cette liste sera affichée sous forme de barres d'informations succincte concernant chaque cheval comme son nom, son statuts, son propriétaire et sa robe.
+Le visiteur doit pouvoir avoir accès à une liste complète des chevaux. Cette liste sera affichée sous forme de petites fiches d'informations succincte concernant chaque cheval comme son nom, son statuts et son propriétaire.
 
 # Critères d'acceptation
 * La liste se réfère à la base de données pour récupérer les informations des chevaux.
 
-* cliquer sur une barre d'information d'un cheval redirige vers la page d'information du cheval.
+* cliquer sur une fiche d'information d'un cheval redirige vers la page d'information du cheval.
 
 ## Validations fonctionnelles spécifiques à la US
 Lorsque le visiteur arrive sur la page, une liste ordonnée et complète de tous les chevaux est affichée.
 
-Si le visiteur clique sur une des ligne de la liste, il est redirigé vers la page d'information du cheval correspondant.
+Si le visiteur clique sur une des fiches de la liste, il est redirigé vers la page d'information du cheval correspondant.
 
 la liste doit être à jour en fonction des informations conservées dans la base de données.
 
-## Validations génériques
-[Les critères choisis par votre équipe et applicables à toutes vos US.
-
-Par ex :
-
-La US est couverte par plusieurs tests unitaires, et tous les tests passent
-Le taux de couverture de test de la US est de min XX %
-Le client a testé lui-même la US et l'a validée
-Au moins un autre développeur a fait une "review de code"
-Le code de la US est déployé sur la branche production
-La documentation de la US est réalisée
-... ]
 # Apparence / Layout
 ## Emplacement
 Le visiteur aura accès à cette page après avoir cliqué sur le bouton "Chevaux" de la barre de navigation.
@@ -39,10 +27,10 @@ Le visiteur aura accès à cette page après avoir cliqué sur le bouton "Chevau
 * La base de données doit contenir les informations concernant les chevaux.
 
 ## Utilisation de l'API
-[Liste des endpoints de l'API utilisés]
 
-## Librairies
-[Librairies nécessaires pour l'implémentation de la US]
+Une requete GET:
+
+/api/horse/getall Permet de récupérer une liste de chevaux
 
 ## Impact sur la DB
 Utilise la DB en lecture GET uniquement pour avoir la liste des chevaux.
