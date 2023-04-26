@@ -62,3 +62,6 @@ Estimation du temps de réalisation : 10h - 15h
 - https://github.com/jquense/react-big-calendar
 - https://www.npmjs.com/package/react-big-calendar
 - https://jquense.github.io/react-big-calendar/examples/?path=/story/about-big-calendar--page
+
+# Liens
+[Vérification et validation de la US](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G10/_layouts/15/doc2.aspx?action=edit&sourcedoc=%7Bb7f01b2f-16b2-4ac0-92f8-c04539362e69%7D&wdOrigin=TEAMS-ELECTRON.teamsSdk.openFilePreview&wdExp=TEAMS-CONTROL&web=1)
