@@ -40,7 +40,7 @@ Le groupe utilise Clockify pour gérer son temps et le diviser en différentes c
 
 ## Outils de communication et de partage
 
-Nous utilisons principalement discord autant pour communiquer que pour se partager des fichiers.
+Nous utilisons principalement discord autant pour communiquer que pour le partage de fichiers.
 
 ## Outils de développement
 
