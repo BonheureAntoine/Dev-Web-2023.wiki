@@ -67,9 +67,11 @@ Requete Post:
 [Librairies nécessaires pour l'implémentation de la US]
 
 ## Impact sur la DB
+Utilisation de la DB en lecture GET pour avoir la liste d'éleveurs de races et de robe.
+
 Utilisation de la DB en écriture avec POST pour ajouter le cheval à la DB
 
-Utilisation de la DB en lecture GET pour avoir la liste d'éleveurs pour le champ "éleveur(s)"
+
 
 
 # Découpage en tâches
