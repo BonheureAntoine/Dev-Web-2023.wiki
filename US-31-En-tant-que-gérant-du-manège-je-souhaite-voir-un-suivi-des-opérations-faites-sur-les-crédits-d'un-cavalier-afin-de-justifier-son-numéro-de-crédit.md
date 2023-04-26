@@ -4,7 +4,7 @@ Il y aura sur la page de gestion des crédits d'un cavalier une table dans laque
 
 Cette page ne sera accessible qu'aux utilisateur de type gerant.
 
-Cette user story dépend de la us 22 dans la mesure ou il n'y aura pas d'opération a suivre sans elle.
+Cette user story dépend de la us 22 dans la mesure ou il n'y aura pas d'opération a suivre sans elle et qu'elle s'afiche sur la meme page.
 
 ## Maquette
 
@@ -12,11 +12,13 @@ Cette user story dépend de la us 22 dans la mesure ou il n'y aura pas d'opérat
 
 ## Acces
 
-Le suivi des operatoins faite sur les credits sera afficher sur la page de gestion des credits d'un utilisateur. 
+Le suivi des operations faite sur les credits sera afficher sur la page de gestion des credits d'un utilisateur. Cette page la sera accessible depuis une liste des utilisateurs.
 
 ## Critères d'acceptation
 
-Un utilisateur gérant ajoute des crédits à un cavalier. Il clique sur le bouton de rafraichissement du suivi. L'opération s'affiche dans le cadre de suivi.
+Un utilisateur gerant se connecte sur la page de gestion de credit d'un utilisateur qui as fait des reservations de cours. Ces operations sont afficher dans la table de suivi.
+
+Un utilisateur gérant sur la page de gestion des credits ajoute des crédits à un cavalier. L'opération s'affiche dans le cadre de suivi.
 
 ## Étapes
 
@@ -34,9 +36,12 @@ Création zone d'affichage
 
 ### API
 
-Le suivis sera fetch avec l'API /User/logs.
+Le suivis sera fetch avec l'API /User/logs/:id.
 
 ### Impact sur la DB
 
-Au chargement ainsi que l'hors du rafraichissemt de la zone suivi il y aura un appel a une procédure dans la base de données qui fait de la lecture pour
-renvoyer le suivi pour un cavalier x.
+Au chargement ainsi que l'hors du rafraichissemt de la zone suivi il y aura un appel a une procédure dans la base de données qui fait de la lecture pour renvoyer le suivi pour un cavalier x.
+
+### Temp estime
+
+6 heures de travail
