@@ -18,7 +18,7 @@ Le visiteur aura accès à cette page après avoir cliqué sur le bouton "Chevau
 
 ### Maquettes
 
-<img src="https://user-images.githubusercontent.com/93404848/227055198-ab1dea65-2177-459b-bb02-64f0e61c051f.png" alt= “Listes_des_chevaux” width="800px" >
+<img src="(https://user-images.githubusercontent.com/93404848/234642697-dded85cd-1989-4600-8e40-47af0632204e.png" alt= “Listes_des_chevaux” width="800px" >
 
 # Dépendances techniques
 ## Prérequis
