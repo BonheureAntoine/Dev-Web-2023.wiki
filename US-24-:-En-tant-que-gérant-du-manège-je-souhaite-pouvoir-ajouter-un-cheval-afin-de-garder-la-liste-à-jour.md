@@ -39,18 +39,7 @@ Lorsque l'utilisateur encode les informations du cheval et soumet le formulaire:
 * Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB la fiche de cheval est ajouté dans la DB, l'utilisateur voit un message lui affichant que le cheval a bien été ajouté à la base de données.  
 * Si les informations ne sont pas conformes, une popup d'erreur s'affiche et invite le propriétaire à corriger les informations en mettant en rouge les informations qui ne sont pas correctes.  
 
-## Validations génériques (à voir)
-[Les critères choisis par votre équipe et applicables à toutes vos US.
 
-Par ex :
-
-La US est couverte par plusieurs tests unitaires, et tous les tests passent
-Le taux de couverture de test de la US est de min XX %
-Le client a testé lui-même la US et l'a validée
-Au moins un autre développeur a fait une "review de code"
-Le code de la US est déployé sur la branche production
-La documentation de la US est réalisée
-... ]
 # Apparence / Layout
 ## Emplacement
 Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bouton se trouve en bas à droite de la page avec un symbole "+" permettant de rediriger l'utilisateur sur la page pour ajouter une nouvelle fiche de cheval.
