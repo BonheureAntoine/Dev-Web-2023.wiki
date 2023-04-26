@@ -74,9 +74,6 @@ Requetes GET:
 Requete Post:  
 * /api/horse/addHorse  Permet d'ajouter un cheval à la DB   
 
-Requête POST ajout de cheval 
-Requête GET liste éleveurs
-
 ## Librairies
 [Librairies nécessaires pour l'implémentation de la US]
 
