@@ -48,18 +48,20 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 3. Bilan
 
-## US perso étudiant 3 [nom étud. 3]
+## US perso étudiant 3 Euan Cockburn
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+* [lien vers la description de la US](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-31-En-tant-que-g%C3%A9rant-du-man%C3%A8ge-je-souhaite-voir-un-suivi-des-op%C3%A9rations-faites-sur-les-cr%C3%A9dits-d'un-cavalier-afin-de-justifier-son-num%C3%A9ro-de-cr%C3%A9dit)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G10/Documents%20partages/L10%20-%20Man%C3%A8ge/vid%C3%A9os/G10_Validation-US31_Euan_Cockburn-Suivi_des_operations_faites_sur_les%20cr%C3%A9dits_d_un_cavalier.xlsx?d=w8677a74828e443f2ae351fac57b27dc2&csf=1&web=1&e=nkj2uW)
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
+* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G10/Documents%20partages/L10%20-%20Man%C3%A8ge/vid%C3%A9os/[G10_Video-US31_Euan-Cockburn_SuiviCreditCours.mkv](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G10/Documents%20partages/L10%20-%20Man%C3%A8ge/vid%C3%A9os/G10_Video-US31_Euan-Cockburn_SuiviCreditCours.mkv?csf=1&web=1&e=xHsglr)?csf=1&web=1&e=xHsglr)
 
 ### 3. Bilan
+
+N'ayant pas encore fait de test unitaire la qualite de ce qui a ete realiser est difficile a definir. Au niveau esthetique il manque du travail pour une UX plus ergonomique. La procedure sql n'est pas tres rechercher dans le sens ou ormis les foreign key il n'y a pas de validation des donnees cela est peut etre un risque notamment au niveau des operations realiser.
 
 ## US perso étudiant 4 [nom étud. 4]
 
