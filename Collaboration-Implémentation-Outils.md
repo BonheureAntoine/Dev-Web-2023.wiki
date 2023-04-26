@@ -1,20 +1,14 @@
 # Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
-
-Chaque membre du groupe tient les autres au courant au jour le jour soit en se voyant ou alors sur discord. Des réunions sont quand même organisée quand il est nécessaire comme par exemple pour organiser de grosses US ou des périodes de pause.
+Chaque membre du groupe tient les autres au courant au jour le jour soit en se voyant ou alors par message/appel sur discord. Des réunions sont quand même organisée lorsqu'il est nécessaire comme par exemple pour organiser de grosses US ou des périodes de pause.
 
 # Ambiance dans le groupe 
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
-
-L'ambiance dans le groupe est bonne même si il y a une tendance à repousser les deadlines au dernier moment.
+L'ambiance et la communications dans le groupe est bonne même si il y a une tendance, pour certains, à repousser les deadlines au dernier moment.
 
 # Outils utilisés
 
 ## [Git](https://github.com/BonheureAntoine/Dev-Web-2023/wiki) 
-
-_[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
 
 Git sert de documentation à notre projet et de centre de regroupement des codes et fichiers.
 
@@ -42,7 +36,7 @@ Nous avons décidé de suivre les conseils de M. Van Dormael et organiser de la 
 
 ## [Gestionnaire de temps](https://app.clockify.me/dashboard)
 
-Le groupe utilise clockify pour gérer son temps et le diviser en différentes catégories comme les temps de développement, d'apprentissage,de coaching, de rédaction du wiki ou de réunion.
+Le groupe utilise Clockify pour gérer son temps et le diviser en différentes catégories comme les temps de développement, d'apprentissage,de coaching, de rédaction du wiki ou de réunion.
 
 ## Outils de communication et de partage
 
@@ -70,13 +64,9 @@ Nous utilisons principalement discord autant pour communiquer que pour se partag
 - Postman
 - Dbeaver
 
-_[IDE, extensions, test, etc...]_
-
 ## Autres outils
 
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
-
-AWS RDS a ete utiliser pour heberger dans le cloud une base de donnees. Ceci le rend accessible a tous les membres de l'equipe dans le meme etat sans devoir recreer ou modifier des bases de donnees local a chaque nouveaute.
+AWS RDS a ete utilisé pour heberger dans le cloud une base de données. Ceci le rend accessible a tous les membres de l'equipe dans le même état sans devoir recréer ou modifier des bases de données locale à chaque nouveauté.
 
 # Qualité du code
 
