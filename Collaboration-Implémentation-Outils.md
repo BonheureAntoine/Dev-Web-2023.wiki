@@ -65,12 +65,18 @@ Nous utilisons principalement discord autant pour communiquer que pour se partag
 - Copilot
 - HeidiSQL
 
+### Cockburn Euan
+- Webstorm
+- Postman
+- Dbeaver
+
 _[IDE, extensions, test, etc...]_
 
 ## Autres outils
 
 _[Quels autres outils ont été utilisés?  Pourquoi?]_
 
+AWS RDS a ete utiliser pour heberger dans le cloud une base de donnees. Ceci le rend accessible a tous les membres de l'equipe dans le meme etat sans devoir recreer ou modifier des bases de donnees local a chaque nouveaute.
 
 # Qualité du code
 
