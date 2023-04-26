@@ -35,11 +35,11 @@ Cette vidéo doit contenir :
 
 _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]_
 
-## US perso étudiant 2 [nom étud. 2]
+## US perso étudiant 2 [Hespel Louis Justin]
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
+* [lien vers la description de la US](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-24-:-En-tant-que-g%C3%A9rant-du-man%C3%A8ge-je-souhaite-pouvoir-ajouter-un-cheval-afin-de-garder-la-liste-%C3%A0-jour)
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill)
 
 ### 2. Présentation de la US individuelle
