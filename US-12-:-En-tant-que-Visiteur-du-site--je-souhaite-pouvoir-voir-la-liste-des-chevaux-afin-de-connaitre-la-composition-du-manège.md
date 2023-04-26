@@ -30,7 +30,7 @@ Le visiteur aura accès à cette page après avoir cliqué sur le bouton "Chevau
 
 Une requete GET:
 
-/api/horse/getall Permet de récupérer une liste de chevaux
+/api/horse/getHorses Permet de récupérer une liste de chevaux avec leur nom, status, photo et genre.
 
 ## Impact sur la DB
 Utilise la DB en lecture GET uniquement pour avoir la liste des chevaux.
