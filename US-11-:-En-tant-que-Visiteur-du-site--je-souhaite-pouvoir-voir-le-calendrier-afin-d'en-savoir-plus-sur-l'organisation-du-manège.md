@@ -40,7 +40,8 @@ Get:
 * La listes des événements (Le nom, la date et les heures de début et de fin de l'événement)
  
 ## Librairies
-Pas encore décider
+* react-big-calendar : 1.6.9
+* react-calendar : 4.2.1
 
 ## Impact sur la DB
 La base de données va être sollicité en lecture seulement. Ce seront des requêtes "Get" qui seront demandées. 
