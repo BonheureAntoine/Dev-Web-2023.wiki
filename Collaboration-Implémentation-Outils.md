@@ -63,7 +63,7 @@ Nous utilisons principalement discord autant pour communiquer que pour se partag
 - Webstorm
 - Postman
 - Copilot
-- HeidiSQL
+- Dbeaver
 
 ### Cockburn Euan
 - Webstorm
