@@ -83,6 +83,8 @@ _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 [US 30 : En tant que gérant du manège je souhaite pouvoir voir tous les comptes afin de pouvoir monitorer les comptes
 ](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-30-:-En-tant-que-gérant-du-manège-je-souhaite-pouvoir-voir-tous-les-comptes-afin-de-pouvoir-monitorer-les-comptes)
  
+[US 31 : En tant que gérant du manège je souhaite voir un suivi des opérations faites sur les crédits d'un cavalier afin de justifier son numéro de crédit](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-31-En-tant-que-g%C3%A9rant-du-man%C3%A8ge-je-souhaite-voir-un-suivi-des-op%C3%A9rations-faites-sur-les-cr%C3%A9dits-d'un-cavalier-afin-de-justifier-son-num%C3%A9ro-de-cr%C3%A9dit)
+
 - La page "Analyse des besoins" du wiki reprend la liste des User Stories, sous forme "en tant que …, je souhaite… afin de…
 - Chaque titre d'US est associée à un lien vers sa description complète (sur le wiki ou le gestionnaire de tâches)
 - Le nom de l'auteur de l'US est clairement indiqué dans le backlog
