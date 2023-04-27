@@ -63,8 +63,6 @@ Requetes GET:
 Requete Post:  
 * /api/horse/addHorse  Permet d'ajouter un cheval à la DB   
 
-## Librairies
-[Librairies nécessaires pour l'implémentation de la US]
 
 ## Impact sur la DB
 Utilisation de la DB en lecture GET pour avoir la liste d'éleveurs de races et de robe.
