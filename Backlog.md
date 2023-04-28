@@ -18,7 +18,7 @@ _**Les propriétaires du manège (managers):**_ Ils sont les gestionnaires du ma
 Ils ont un accès total à la gestion de toutes les fonctionnalités du site.
 
 # User Stories
-_[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
+[Ordre des US et vue d'ensemble](https://docs.google.com/spreadsheets/d/1E7xzknDXcf0l1xWIHYBXeezMADowYL7QCB5E9-HZcYE/edit?usp=sharing)
 
 [US X : En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/BonheureAntoine/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
 
