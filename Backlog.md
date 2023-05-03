@@ -24,7 +24,7 @@ Ils ont un accès total à la gestion de toutes les fonctionnalités du site.
 
 [US 1 : En tant que Visiteur du site je souhaite pouvoir voir la page d'acceuil afin de pouvoir m'informer sur le manège](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-10-:-En-tant-que-Visiteur-du-site-je-souhaite-pouvoir-voir-la-page-d'acceuil-afin-de-pouvoir-m'informer-sur-le-manège)
 
-[US 2 : En tant que Visiteur du site je souhaite pouvoir voir le calendrier afin d'en savoir plus sur l'organisation du manège](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-2-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-le-calendrier-afin-d'en-savoir-plus-sur-l'organisation-du-manège)
+[US 2 : En tant que Visiteur du site je souhaite pouvoir voir le calendrier afin d'en savoir plus sur l'organisation du manège](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-2-(Bonheure-Antoine)-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-le-calendrier-afin-d'en-savoir-plus-sur-l'organisation-du-man%C3%A8ge)
 
 [US 12 : En tant que Visiteur du site je souhaite pouvoir voir la liste des chevaux afin de connaitre la composition du manège
 ](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-12-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-la-liste-des-chevaux-afin-de-connaitre-la-composition-du-manège)
