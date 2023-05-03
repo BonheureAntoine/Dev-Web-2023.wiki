@@ -1,18 +1,11 @@
 # Bilan des implémentations individuelles d'US
 
-## US perso étudiant 1 [nom étud. 1]
+## US perso étudiant 1: US 3 En tant que Visiteur du site je souhaite pouvoir voir le calendrier afin d'en savoir plus sur l'organisation du manège [Bonheure Antoine]
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
-
-_[Pour rappel : L'étudiant a individuellement analysé et rédigé une User story intéressante (non triviale) qui nécessite du backend et du frontend (non liée à la gestion de compte/inscription/connexion) et le wiki indique clairement quelle est sa US. ]_
-
-[Pour chaque étudiant : 
-- mettre le lien vers sa US personnelle
-- mettre le lien vers le fichier de checklist déposé sur Teams, rempli par un autre étudiant qui a vérifié et validé la bonne rédaction complète de la US)]
-
+* [lien vers la description de la US](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-2-(Bonheure-Antoine)-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-le-calendrier-afin-d'en-savoir-plus-sur-l'organisation-du-man%C3%A8ge)
+* [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G10/Documents%20partages/L10%20-%20Man%C3%A8ge/vid%C3%A9os/[G10_Validation_US2_Antoine-Bonheure_CalendrierEvenement.xlsx](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G10/Documents%20partages/L10%20-%20Man%C3%A8ge/vid%C3%A9os/G10_Validation_US2_Antoine-Bonheure_CalendrierEvenement.xlsx?d=wb7f01b2f16b24ac092f8c04539362e69&csf=1&web=1&e=uzSu4D)?d=wb7f01b2f16b24ac092f8c04539362e69&csf=1&web=1&e=uzSu4D)
 
 ### 2. Présentation de la US individuelle
 
