@@ -26,7 +26,13 @@ Cette vidéo doit contenir :
 
 ### 3. Bilan
 
-_[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]_
+La qualité du code est court et efficace. 
+
+J'ai pris beaucoup de temps à comprendre le module et à choisir les différentes propriétés que je devais utilisé. Au final, j'ai réussi a avoir un code court et compréhensible. Ce qui m'a permit de réduire mon code à moins de 200 lignes (outre le design (css)). 
+
+Ma plus grande difficulté a été de différencier un événements d'un autre mais au final j'ai su le faire avec une propriété du module.
+
+Les points d'améliorations à apporter serai sur le css et sur le json apporter depuis la base de données. Je prend toutes les événements dans la base de données. Par exemple, il serait possible de prendre que les événements à partir d'un certain moment ( à partir de l'année passée mais pas les événements avant celle-ci).
 
 ## US perso étudiant 2 [Hespel Louis Justin]
 
