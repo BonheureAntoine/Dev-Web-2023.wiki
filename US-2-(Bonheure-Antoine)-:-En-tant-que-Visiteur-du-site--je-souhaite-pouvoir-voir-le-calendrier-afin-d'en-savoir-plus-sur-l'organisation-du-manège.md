@@ -17,7 +17,7 @@ L'intérêt de ce calendrier apportera au client une visibilité plus grande de 
 Critères de validations génériques| Validation
 --|--
 La US est couverte par plusieurs tests unitaires, et tous les tests passent| NON
-Le taux de couverture de test de la US est de min| 0 %
+Le taux de couverture de test de la US est de min| 10 %
 Le client a testé lui-même la US et l'a validée| 50 % de la US
 Au moins un autre développeur a fait une "review de code"| Une vérification par démonstration et vu du code
 Le code de la US est déployé sur la branche production| 50%
