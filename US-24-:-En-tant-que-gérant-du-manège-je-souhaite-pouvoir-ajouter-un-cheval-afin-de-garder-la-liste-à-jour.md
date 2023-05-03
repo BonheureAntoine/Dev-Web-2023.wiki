@@ -61,12 +61,10 @@ Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bout
 * US12: Page de la liste des chevaux déjà créée
 * Database table chevaux et table user (pour sélectionner éleveurs/robes/races)
 
-## Utilisation de l'API
+## Utilisation de l'APIn
 Requetes GET:  
-* /api/horse/breed  Permet de récupérer la liste des races de chevaux     
-* /api/horse/breeder  Permet de récupérer la liste des éleveurs de chevaux  
-* /api/horse/coat  Permet de récupérer la liste des Robes de chevaux    
-
+* /api/horse/options  Permet de récupérer la liste des races, éleveurs et robes de chevaux     
+ 
 Requete Post:  
 * /api/horse/addHorse  Permet d'ajouter un cheval à la DB   
 
