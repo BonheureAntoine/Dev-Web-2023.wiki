@@ -35,7 +35,7 @@ Les informations pour chaque cheval sont:
 * Robe: type int (id de la robe)
 * Hauteur: type int plus petit que 400
 * Statut: type string faisant partie de la liste (élevage, compétition, manège, autre)
-* Commentaire: type sting de 0 à 500.000 caractères
+* Commentaire: type string de 0 à 500.000 caractères
 
 Note: Cette US ne comprends pas le stockage des images dans la base de données. Voir US26 pour le stockage des images dans la base de données.
 
@@ -59,13 +59,13 @@ Lorsque le propriétaire se trouve sur la page listant tout les chevaux, un bout
 # Dépendances techniques
 ## Prérequis
 * US12: Page de la liste des chevaux déjà créée
-* Database table chevaux et table user (pour sélectionner éleveurs/robes/races)
+* DataBase table chevaux et table user (pour sélectionner éleveurs/robes/races)
 
 ## Utilisation de l'APIn
-Requetes GET:  
+Requète GET:  
 * /api/horse/options  Permet de récupérer la liste des races, éleveurs et robes de chevaux     
  
-Requete Post:  
+Requète Post:  
 * /api/horse/addHorse  Permet d'ajouter un cheval à la DB   
 
 
