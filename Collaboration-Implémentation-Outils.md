@@ -48,6 +48,7 @@ Nous utilisons principalement discord autant pour communiquer que pour le partag
 - VSCode
 - Webstorm
 - Postman
+- Dbeaver
 
 ### Wone Alassane
 - Webstrom
