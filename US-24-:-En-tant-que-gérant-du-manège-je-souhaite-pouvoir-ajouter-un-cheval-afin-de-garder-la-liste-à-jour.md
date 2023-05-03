@@ -33,6 +33,19 @@ Les informations pour chaque cheval sont:
 * Lorsque l'on envoie le formulaire, le cheval est créé et est ajouté à la base de donnée.
 * Un message indique à l'utilisateur que le cheval a bien été ajouté à la base de données.
 
+## Valeurs attendues pour les champs du formulaire:
+* Photo du cheval: type File
+* Nom: type string 1 à 100 caractères
+* Sexe: type string "male" ou "female"
+* Date de naissance: type string format date
+* Race: type int (id de la race)
+* Eleveur: type int (id de l'eleveur) - Si pas précisé mis à null
+* Robe: type int (id de la robe)
+* Hauteur: type int
+* Statut: type string faisant partie de la liste (élevage, compétition, manège, autre)
+* Commentaire: type sting de 0 à 500.000 caractères
+
+
 ## Validations fonctionnelles spécifiques à la US
 Lorsque l'utilisateur clique sur le bouton d'ajout de cheval présent dans la page affichant la liste de chevaux, il est redirigé vers la page d'ajout de cheval.  
 Lorsque l'utilisateur encode les informations du cheval et soumet le formulaire:  
