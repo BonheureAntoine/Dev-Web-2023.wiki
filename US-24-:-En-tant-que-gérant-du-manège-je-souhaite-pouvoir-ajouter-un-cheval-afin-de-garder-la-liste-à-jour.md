@@ -2,6 +2,8 @@
 Le gérant du manège souhaite pouvoir ajouter des chevaux à la liste de chevaux afin de garder la liste à jour.
 L'objectif est de créer un bouton d'ajout sur la page affichant la liste de chevaux et de rediriger l'utilisateur vers un formulaire lui permettant d'insérer les information du cheval qu'il souhaite ajouter.
 
+Cette US est importante pour le client car il a besoin de pouvoir ajouter des chevaux à la base de données pour ajouter les chevaux qui arrivent à son manège et pour pouvoir par la suite ajouter ces cheveux à des évènements. 
+
 Les informations pour chaque cheval sont:
 * Photo du cheval
 * Nom*
