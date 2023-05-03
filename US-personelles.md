@@ -1,6 +1,6 @@
 # Bilan des implémentations individuelles d'US
 
-## US perso étudiant 1: US 3 En tant que Visiteur du site je souhaite pouvoir voir le calendrier afin d'en savoir plus sur l'organisation du manège [Bonheure Antoine]
+## US perso étudiant 1: US 2 En tant que Visiteur du site je souhaite pouvoir voir le calendrier afin d'en savoir plus sur l'organisation du manège [Bonheure Antoine]
 
 ### 1. Analyse de la US individuelle
 
