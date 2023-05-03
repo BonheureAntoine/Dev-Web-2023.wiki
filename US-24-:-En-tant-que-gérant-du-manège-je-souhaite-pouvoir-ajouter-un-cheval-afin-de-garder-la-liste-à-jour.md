@@ -37,7 +37,7 @@ Les informations pour chaque cheval sont:
 * Statut: type string faisant partie de la liste (élevage, compétition, manège, autre)
 * Commentaire: type sting de 0 à 500.000 caractères
 
-Note: Cette US ne comprends pas le stockage des images dans la base de données, il s'agit pour cela de l'US 26
+Note: Cette US ne comprends pas le stockage des images dans la base de données. Voir US26 pour le stockage des images dans la base de données.
 
 
 ## Validations fonctionnelles spécifiques à la US
