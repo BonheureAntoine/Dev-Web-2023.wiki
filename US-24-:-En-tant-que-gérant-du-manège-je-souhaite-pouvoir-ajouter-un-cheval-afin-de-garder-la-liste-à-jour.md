@@ -3,26 +3,16 @@ Le gérant du manège souhaite pouvoir ajouter des chevaux à la liste de chevau
 L'objectif est de créer un bouton d'ajout sur la page affichant la liste de chevaux et de rediriger l'utilisateur vers un formulaire lui permettant d'insérer les information du cheval qu'il souhaite ajouter.
 
 Les informations pour chaque cheval sont:
-- Photo du cheval
-
-- Nom*
-
-- Sexe*
-
-- Date de naissance*
-
-- Race*
-
-- Eleveur
-
-- Robe*
-
-- Hauteur*   (cm)
-
-- Statut*   (élevage, compétition, manège, etc.)
-
-- Besoins médicaux
-
+* Photo du cheval
+* Nom*
+* Sexe*
+* Date de naissance*
+* Race*
+* Eleveur
+* Robe*
+* Hauteur*   (cm)
+* Statut*   (élevage, compétition, manège, etc.)
+* Besoins médicaux  
 *Required
 
 # Critères d'acceptation
@@ -34,23 +24,25 @@ Les informations pour chaque cheval sont:
 * Un message indique à l'utilisateur que le cheval a bien été ajouté à la base de données.
 
 ## Valeurs attendues pour les champs du formulaire:
-* Photo du cheval: type File
+* Photo du cheval: type File (renvoie à la base de donnée le nom de l'image dans une string < 500 caractères)
 * Nom: type string 1 à 100 caractères
 * Sexe: type string "male" ou "female"
 * Date de naissance: type string format date
 * Race: type int (id de la race)
 * Eleveur: type int (id de l'eleveur) - Si pas précisé mis à null
 * Robe: type int (id de la robe)
-* Hauteur: type int
+* Hauteur: type int plus petit que 400
 * Statut: type string faisant partie de la liste (élevage, compétition, manège, autre)
 * Commentaire: type sting de 0 à 500.000 caractères
+
+Note: Cette US ne comprends pas le stockage des images dans la base de données, il s'agit pour cela de l'US 26
 
 
 ## Validations fonctionnelles spécifiques à la US
 Lorsque l'utilisateur clique sur le bouton d'ajout de cheval présent dans la page affichant la liste de chevaux, il est redirigé vers la page d'ajout de cheval.  
 Lorsque l'utilisateur encode les informations du cheval et soumet le formulaire:  
 * Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB la fiche de cheval est ajouté dans la DB, l'utilisateur voit un message lui affichant que le cheval a bien été ajouté à la base de données.  
-* Si les informations ne sont pas conformes, une popup d'erreur s'affiche et invite le propriétaire à corriger les informations en mettant en rouge les informations qui ne sont pas correctes.  
+* Si les informations ne sont pas conformes, une popup d'erreur s'affiche et invite le propriétaire à corriger les informations en mettant en rouge les informations qui ne sont pas correctes.   
 
 
 # Apparence / Layout
