@@ -32,6 +32,8 @@ Flask est un framework Python pour créer des applications web légères et flex
 
 ![Schema organisation du code](https://user-images.githubusercontent.com/93406828/223783643-1cd72c8c-fc94-4cc0-b313-5f879bf126c8.png)
 
+L'organisation du code viens de l'IDE webstorm.
+
 
 3. Diagramme de classes UML
 
