@@ -33,7 +33,7 @@ Les informations pour chaque cheval sont:
 * Race: type int (id de la race)
 * Eleveur: type int (id de l'eleveur) - Si pas précisé mis à null
 * Robe: type int (id de la robe)
-* Hauteur: type int plus petit que 400
+* Hauteur: type int plus petit que 300
 * Statut: type string faisant partie de la liste (élevage, compétition, manège, autre)
 * Commentaire: type string de 0 à 500.000 caractères
 
