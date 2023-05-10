@@ -38,7 +38,7 @@ Les points d'améliorations à apporter serai sur le css et sur le json apporter
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-24-:-En-tant-que-g%C3%A9rant-du-man%C3%A8ge-je-souhaite-pouvoir-ajouter-un-cheval-afin-de-garder-la-liste-%C3%A0-jour)
+* [lien vers la description de la US](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-15-:-En-tant-que-g%C3%A9rant-du-man%C3%A8ge-je-souhaite-pouvoir-ajouter-un-cheval-afin-de-garder-la-liste-%C3%A0-jour)
 * [lien vers le document excel de checklist sur Teams](https://ephec.sharepoint.com/:x:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G10/_layouts/15/Doc.aspx?sourcedoc=%7B99F16E9D-6590-4654-9D4B-B89F41089781%7D&file=G10_Validation_US24_Justin_Hespel_Louis_FormulaireAjoutCheval.xlsx&action=default&mobileredirect=true)
 
 ### 2. Présentation de la US individuelle
