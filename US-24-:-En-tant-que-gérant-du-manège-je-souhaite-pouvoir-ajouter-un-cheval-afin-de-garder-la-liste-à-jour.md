@@ -26,7 +26,7 @@ Les informations pour chaque cheval sont:
 * Un message indique à l'utilisateur que le cheval a bien été ajouté à la base de données.
 
 ## Valeurs attendues pour les champs du formulaire:
-* Photo du cheval: type File - Si pas précisé mis à null (renvoie à la base de donnée le nom de l'image dans une string < 500) caractères)
+* Photo du cheval: type File - Si pas précisé mis à null (renvoie à la base de donnée le nom de l'image dans une string < 500 caractères)
 * Nom: type string 1 à 100 caractères
 * Sexe: type string "male" ou "female"
 * Date de naissance: type string format date
