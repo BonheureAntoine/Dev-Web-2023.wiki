@@ -1,12 +1,26 @@
 # Déploiement
 ## Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
-Vercel
+### solutions possibles
 
-Nous avons donc choisi Vercel comme serveur d'hébergement car il est très simple d’utilisation, implémentable via notre repository Git et qu’il est compatible en frontend et en backend avec notre infrastructure (même si cet hébergeur est plus basé sur le frontend).
+#### Kamatera:
 
-Vercel possède une version gratuite suffisamment complète pour notre utilisation (La fonctionnalité Git,  un HTTPS/SSL automatique, …).
+Kamatera est un fournisseur de plateforme de services cloud, fournissant des produits d'infrastructure cloud de niveau entreprise aux organisations de tous types. L'infrastructure se paye en fonction des service que l'on utilise.
+
+#### AWS: 
+
+Amazon Web Services fournit des plates-formes de cloud computing et des API aux particuliers, aux entreprises et aux gouvernements, sur une base de paiement à l'utilisation.
+
+
+#### Vercel:
+
+Vercel est une plateforme cloud gratuite. Les déploiements de Vercel sont gérés via des référentiels Git. La sécurité est intégrée.
+
+Des versions payantes sont disponible mais n'offre pas d'avantage pour des infrastructures plus petites.
+
+### Présentation du choix
+
+Nous avons donc choisi Vercel comme serveur d'hébergement car il est très simple d’utilisation, implémentable via notre repository Git, qu’il est compatible en frontend et en backend avec notre infrastructure (même si cet hébergeur est plus basé sur le frontend) et possède une version gratuite suffisamment complète pour notre utilisation (La fonctionnalité Git,  un HTTPS/SSL automatique, …).
 
 
 ## Technique de déploiement
