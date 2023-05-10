@@ -7,7 +7,7 @@ Vercel
 
 ## Technique de déploiement
 
-### 1. On sélectionne un repo Git et on installe l'api sur le repo
+### 1. On sélectionne un repository Git
 
 ![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/c714dc9a-ee75-49bc-9603-02bf7cf5a8bf)
 
