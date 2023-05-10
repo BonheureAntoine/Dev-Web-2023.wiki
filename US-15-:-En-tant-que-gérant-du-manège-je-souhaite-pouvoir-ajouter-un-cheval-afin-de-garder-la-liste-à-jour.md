@@ -29,7 +29,7 @@ Les informations pour chaque cheval sont:
 * Photo du cheval: type File - Si pas précisé mis à null (renvoie à la base de donnée le nom de l'image dans une string < 500 caractères)
 * Nom: type string 1 à 100 caractères
 * Sexe: type string "male" ou "female"
-* Date de naissance: type string format date
+* Date de naissance: type string format date (date passée)
 * Race: type int (id de la race)
 * Eleveur: type int (id de l'eleveur) - Si pas précisé mis à null
 * Robe: type int (id de la robe)
@@ -37,8 +37,9 @@ Les informations pour chaque cheval sont:
 * Statut: type string faisant partie de la liste (élevage, compétition, manège, autre)
 * Commentaire: type string de 0 à 500.000 caractères
 
-Note: Cette US ne comprends pas le stockage des images dans la base de données. Voir US26 pour le stockage des images dans la base de données.
+Lorsqu'une donnée invalide est envoyée comme une date de naissance dans le futur le backend renvoie les erreurs et le frontend les affiche a l'user pour qu'il puisse voir quelles informations sont incorrectes et pourquoi elles sont incorrectes.
 
+Note: Cette US ne comprends pas le stockage des images dans la base de données. Voir US26 pour le stockage des images dans la base de données.
 
 ## Validations fonctionnelles spécifiques à la US
 Lorsque l'utilisateur clique sur le bouton d'ajout de cheval présent dans la page affichant la liste de chevaux, il est redirigé vers la page d'ajout de cheval.  
