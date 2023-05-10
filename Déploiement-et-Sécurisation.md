@@ -41,7 +41,7 @@ Vercel
 
 Vercel vas automatiquement redeploy à chaque push sur le main du git  
 
-Il y a une page on l'on voit tout les déploiement:   
+Il y a une page on l'on voit tout les déploiement. Il leur attribue une url unique à chaque mais le dernier déploiement peut être appelé avec une url personnalisée.   
 ![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/fee85511-0aaa-491f-9b2c-502ad9fcc6e9)
 
 
