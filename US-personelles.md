@@ -43,7 +43,7 @@ Les points d'améliorations à apporter serai sur le css et sur le json apporter
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/sites/DEVIII-ProjetWeb2023-Etudiants-G10/_layouts/15/stream.aspx?id=%2Fsites%2FDEVIII%2DProjetWeb2023%2DEtudiants%2DG10%2FDocuments%20partages%2FL10%20%2D%20Man%C3%A8ge%2Fvid%C3%A9os%2FG10%5FVideo%2DUS24%5FJustin%2DHespelLouis%5FFormulaireAjoutCheval%2Emkv)
+* [lien vers la vidéo de présentation sur Teams](https://ephec.sharepoint.com/sites/DEVIII-ProjetWeb2023-Etudiants-G10/_layouts/15/stream.aspx?id=%2Fsites%2FDEVIII%2DProjetWeb2023%2DEtudiants%2DG10%2FDocuments%20partages%2FL10%20%2D%20Man%C3%A8ge%2Fvid%C3%A9os%2FG10%5FVideo%2DUS15%5FJustin%2DHespelLouis%5FFormulaireAjoutCheval%2Emkv)
 
 ### 3. Bilan
 
