@@ -17,7 +17,7 @@ Vercel
 
 ## Déploiement du Frontend:
 
-### 3. Pour le Backend nous choisissons la root directory du Backend
+### 3. Pour le Frontend nous choisissons la root directory du Frontend
 
 ![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/cb1825b7-4409-441c-9060-c3c21e133a1f)
 
