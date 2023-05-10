@@ -62,25 +62,29 @@ Lignes 25 à 75, fonction dataVerification [lien du fichier](https://github.com/
 /api/horse/options:   
 
 Je vérifie que j'ai bien un statut 200 et que je reçoit bien un array Json
-``pm.test("Request is successful with a status code of 200", function () {
+```
+pm.test("Request is successful with a status code of 200", function () {
   pm.response.to.have.status(200);
 });
 
 pm.test("Check that it returns an array", function () {
   var jsonData = pm.response.json();
   pm.expect(jsonData).to.be.an("array");
-});``
+});
+```
 
 /api/horse/addHorse:
 Je vérifie que j'obtiens bien un statut 200 et que je reçoit bien en Json l'entier 200
 
-``pm.test("Request is successful with a status code of 200", function () {
+```
+pm.test("Request is successful with a status code of 200", function () {
   pm.response.to.have.status(200);
 });
 
 pm.test("Réponse JSON est 200", function () {
     pm.response.to.have.jsonBody(200);
-});``
+});
+```
 
 
 
