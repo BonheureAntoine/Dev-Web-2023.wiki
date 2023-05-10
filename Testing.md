@@ -37,7 +37,13 @@ _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
-## Etudiant 2
+## Etudiant 2 [Justin Hespel Louis]
+
+Bilan tests: Pour la réalisation de mon US j'ai mis en place des tests pour vérifier les champs de mon formulaire avant de faire la requête POST à la base de données.
+
+Lien vers le code de test: Lignes 25 à 75, fonction dataVerification [lien du fichier](https://github.com/BonheureAntoine/Dev-Web-2023/blob/main/backend/controllers/cl_horse.js#L25-L75)
+
+
 
 ## Etudiant 3
 
