@@ -2,10 +2,49 @@
 ## Choix du serveur d'hébergement
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Vercel
+
 
 ## Technique de déploiement
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+### 1. On sélectionne un repo Git et on installe l'api sur le repo
+
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/c714dc9a-ee75-49bc-9603-02bf7cf5a8bf)
+
+### 2. Une fois le repo sélectionné on arrive sur la page de configuration de projet
+
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/0b3b9c71-9527-4ad4-9224-a460a5edcac0)
+
+## Déploiement du Frontend:
+
+### 3. Pour le Backend nous choisissons la root directory du Backend
+
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/cb1825b7-4409-441c-9060-c3c21e133a1f)
+
+### 4. Déployer  
+
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/5b2740e3-a12e-45ee-99fd-34d97543bc5d)
+
+
+## Déploiement du Backend:
+
+### 3. Pour le Backend nous choisissons la root directory du Backend
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/879f7ffd-0c9c-433a-857a-eeef58eb2d0c)
+
+### 4. Il faut rajouter nos variables d'environnement pour que le backend puisse se connecter à la Database  
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/9d8a6e3b-25af-40d6-9540-4c94722fca57)
+
+### 5. Déployer   
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/5b2740e3-a12e-45ee-99fd-34d97543bc5d)
+
+## Mise a jour du Déploiement:
+
+Vercel vas automatiquement redeploy à chaque push sur le main du git  
+
+Il y a une page on l'on voit tout les déploiement:   
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/fee85511-0aaa-491f-9b2c-502ad9fcc6e9)
+
+
 
 # Sécurisation 
 ## Analyse de la sécurité
