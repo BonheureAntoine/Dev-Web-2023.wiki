@@ -69,23 +69,40 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 ### Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+* Code Source:
+
+1. Certains éléments dans le code source doivent rester confidentiel tel que les codes d'accès de la base de données.
+
+2. Le code source en tant que tel doit rester intègre.
+
+* Base de Données
+
+
 
 ### Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+* Code Source :
 
-Classez ces menaces en fonction du risque.]
+1. Leak d'information compromettante pour la base de données avec les accès dans le code.
+
+2. Faille de sécurité dans librairie importer. Le risque est petit pour les librairies importantes à la sécurité tel que le sdk d'auth0 qui est utiliser par une grande communité professionel.
+
+3. Modification du code source par un tier parti malfaisant pour introduire une backdoor par exemple.
+
+* Base de Données :
+
+1. Menaces interne: les personnes qui ont accès à la base de données peuvent être malveillante et peuvent apporter des riques que sécurité. Elles peuvent se faire avoir par un système de fishing.
+
+2. Vulnérabilité de la base de données, via le logiciel de gestion de la base de données par un piratage à la force brute. Via des sgbd open-sources, les risques de vulnérabilité accroient et ceci peut données des portes ouvertes au piratage.
+
+3. Vunérabilité au niveau des requêtes envoyés à la base de données, appelé " Attaques par injection SQL".
+
+4. Attaques par DDos est utilisé pour bloqué toutes les demandes par l'envoi de requêtes pour que la base de données ne reponde plus au client qui demande une seule requête.
+
 
 ### Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+
 
 ### Suivi de la sécurisation
 
@@ -99,11 +116,11 @@ Classez ces menaces en fonction du risque.]
 
 ### Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+Respect de la RGPD.
 
 ### Mise en oeuvre de ces contraintes
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+Il y a des US pour la modification ainsi que la supression de toutes les informations personnelles relative au cavalier. L'hors de la supression des informations par rapport a un cavalier nous ne voulons pas perdre d'information utile tel que le suivi des sorties d'un cheval ou les abonnements. Au lieu d'effacer toute cette donnée nous les anonymisons en remplacent toute référence a l'utilisateur par un 'null'
 
 ## Bilan de la sécurisation
 
