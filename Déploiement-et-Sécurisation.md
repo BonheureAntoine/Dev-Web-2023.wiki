@@ -77,6 +77,13 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 * Base de Données
 
+1. Les informations personnelles par rapport au cavalier doivent rester condifentielle.
+
+2. Certaines informations relative au chevaux doivent rester confidentiel.
+
+3. L'intégriter des informations stocker dans la base de données.
+
+4. L'application ne fonctionnerait plus sans accès à la base de données alors elle doit rester disponible.
 
 
 ### Risques
@@ -102,6 +109,11 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 ### Contre-mesures
 
+* Code Source
+
+1. Les informations sensibles tel que les accès a la db sont stocker dans un fichier d'environnement qui n'est pas présent dans le référentiel de code.
+
+2. Le référentiel peut être passer en privé afin d'en limiter l'accès aux membres de l'équipe.
 
 
 ### Suivi de la sécurisation
@@ -116,16 +128,22 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 ### Contraintes légales
 
-Respect de la RGPD.
+Dans le cadre de notre projet nous stockons des informations personnelles relative au cavalier. Ces informations comprennent leur prénom, nom de famille, informations de contact et adresse.
+Nous devons donc respecter les régulations mise en place par l'union européenne par rapport au stocke d'informations personnelles. (RGPD)
 
 ### Mise en oeuvre de ces contraintes
 
-Il y a des US pour la modification ainsi que la supression de toutes les informations personnelles relative au cavalier. L'hors de la supression des informations par rapport a un cavalier nous ne voulons pas perdre d'information utile tel que le suivi des sorties d'un cheval ou les abonnements. Au lieu d'effacer toute cette donnée nous les anonymisons en remplacent toute référence a l'utilisateur par un 'null'
+Il y a des US pour la modification ainsi que la supression de toutes les informations personnelles relative au cavalier. L'hors de la supression des informations par rapport a un cavalier nous ne voulons pas perdre d'information utile tel que le suivi des sorties d'un cheval ou les abonnements. Au lieu d'effacer toute cette donnée nous les anonymisons en remplacent toute référence a l'utilisateur par un 'null'.
 
 ## Bilan de la sécurisation
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
 
+## Sources :
+
+https://www.capgemini.com/fr-fr/perspectives/blog/le-code-source-un-vecteur-de-risque-sous-estime/
+https://www.ibm.com/fr-fr/topics/database-security
+https://www.maxicours.com/se/cours/les-donnees-a-caractere-personnel-et-les-contraintes-d-utilisation/
 
 
 
