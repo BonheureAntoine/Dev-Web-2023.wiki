@@ -8,9 +8,10 @@ L'intérêt de ce calendrier apportera au client une visibilité plus grande de 
 * Afficher les événements avec des informations basiques
 
 ## Validations fonctionnelles spécifiques à la US
-* Lors du clique pour changer de semaine. La page changera à la semaine précédente ou prochaine. 
-* Lors du clique sur une icone calendrier . La page affichera un petit calendrier par mois pour changer de mois.
-* Lors du clique dans la navigation, les événements sont chargées.
+* Lors du clique du bouton "Calendrier" dans la bar de navigation, on arrive sur le calendrier qui se présente sur une semaine. Les événements sont chargés lors du clique.
+* Il y a différents boutons en haut à droit pour changer la vue (Mois, semaine, jour et agenda). Chaque bouton arrive à un affichage différent du calendrier.
+* Il y a différents boutons en haut à gauche du calendrier, pour changer de date. En fonction de la vue, la date change. Exemple de de mois en mois, de semaine en semaine, de jour en jour. Ce qui donne une mobilité au calendrier.
+
 
 
 ## Validations génériques
