@@ -18,7 +18,7 @@ Critères de validations génériques| Validation
 --|--
 La US est couverte par plusieurs tests unitaires, et tous les tests passent| NON
 Le taux de couverture de test de la US est de min| 10 %
-Le client a testé lui-même la US et l'a validée| 50 % de la US
+Le client a testé lui-même la US et l'a validée| 100 % de la US
 Au moins un autre développeur a fait une "review de code"| Une vérification par démonstration et vu du code
 Le code de la US est déployé sur la branche production| 50%
 La documentation de la US est réalisée| OUI
