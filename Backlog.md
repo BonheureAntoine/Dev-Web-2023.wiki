@@ -29,15 +29,15 @@ US4 | En tant que Visiteur du site je souhaite naviguer dans les diferentes page
 US5 | En tant que proprietaire du manege je souhaite avoir de l'authentification afin de gerer l'acces au differente partie du site
 US6 | En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin de profiter des avantages que mon compte m'offre
 US7 | En tant que Visiteur du site je souhaite pouvoir créer un compte afin de pouvoir profiter des avantages des utilisateurs inscrits
-US8 | En tant que gerant je souhaite pouvoir modifier le niveau d'acces d'un utilisateur
-US9 | En tant que professeur je souhaite pouvoir voir la page des cours afin de mieux monitorer mes cours
-US10 | En tant que professeur je souhaite pouvoir ajouter une activité afin de tenir les utilisateurs au courant des cours
-US11 | En tant que gérant du manège je souhaite pouvoir faire des operations sur les abonnements de mes cavaliers afin de gérer les payements
-US12 | En tant que professeur je souhaite pouvoir noter la présence d'un élève au cours afin d'avoir un suivi de la présence aux cours
-US13 | En tant que professeur je souhaite pouvoir inscrire des cavaliers a un cours afin de pouvoir gerer leur presence
-US14 | En tant que gérant du manège je souhaite pouvoir ajouter un cheval afin de garder la liste à jour
-US15 | En tant que proprietaire du manege je souhaite avoir une case d'information sur la page d'acceuil afin de tenir a jour la page d'acceuil
-US16 | En tant que gérant du manège je souhaite pouvoir voir tous les comptes afin de pouvoir monitorer les comptes
+US8 | En tant que gérant du manège je souhaite pouvoir voir tous les comptes afin de pouvoir monitorer les comptes
+US9 | En tant que gerant je souhaite pouvoir modifier le niveau d'acces d'un utilisateur
+US10 | En tant que professeur je souhaite pouvoir voir la page des cours afin de mieux monitorer mes cours
+US11 | En tant que professeur je souhaite pouvoir ajouter une activité afin de tenir les utilisateurs au courant des cours
+US12 | En tant que gérant du manège je souhaite pouvoir faire des operations sur les abonnements de mes cavaliers afin de gérer les payements
+US13 | En tant que professeur je souhaite pouvoir noter la présence d'un élève au cours afin d'avoir un suivi de la présence aux cours
+US14 | En tant que professeur je souhaite pouvoir inscrire des cavaliers a un cours afin de pouvoir gerer leur presence
+US15 | En tant que gérant du manège je souhaite pouvoir ajouter un cheval afin de garder la liste à jour
+US16 | En tant que proprietaire du manege je souhaite avoir une case d'information sur la page d'acceuil afin de tenir a jour la page d'acceuil
 US17 | En tant que gerant du manege je souhaite pouvoir modifier un compte afin de mettre ses informations a jour
 US18 | En tant que Visiteur du site je souhaite pouvoir voir la fiche d'identité basique d'un cheval afin de connaitre ses spécificités
 US19 | En tant que que propriétaire/gérant du site je souhaite pouvoir voir la fiche d'identité complète d'un cheval afin de connaitre ses spécificités
@@ -54,6 +54,7 @@ US29 | En tant qu'utilisateur inscrit je souhaite pouvoir modifier mon compte af
 US30 | En tant qu'utilisateur inscrit je souhaite pouvoir supprimer mon compte afin de m'assurer que les informations me concernant ne soit pas conservées après mon depart du manege
 US31 | En tant que gerant du manege je souhaite pouvoir modifier les commentaires de suivi des operations faites sur les abonnements afin de corriger des erreurs
 US32 | En tant que gerant du manege je souhaite pouvoir supprimer une operation faite sur un abonnement afin de rectifier une fausse operation
+
 
 
 
