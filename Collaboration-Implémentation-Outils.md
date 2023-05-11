@@ -14,7 +14,7 @@ L'ambiance et la communications dans le groupe est bonne même si il y a une ten
 
 Le groupe utilise Github desktop et Gitkraken.
 
-Github est un site ou tout les membres du groupes ont accès. C'est sur ce site que le groupe écrit toute sa documentation et dépose les différents fichiers qu'il veut partager. On utilise git pour toutes manipulations de fichier entre nos fichiers locals et mis en ligne sur github.
+Github est un site ou tout les membres du groupes ont accès. C'est sur ce site que le groupe écrit toute sa documentation et dépose les différents fichiers qu'il veut partager. On utilise git ou Github Desktop pour toutes manipulations de fichier entre nos fichiers locals et mis en ligne sur github.
 
 Chaque user stories à une branche où la personne qui la fait à un espace de travail et peu faire des commits sur cette branche.
 
