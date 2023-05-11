@@ -10,9 +10,26 @@ L'ambiance et la communications dans le groupe est bonne même si il y a une ten
 
 ## [Git](https://github.com/BonheureAntoine/Dev-Web-2023/wiki) 
 
-Git sert de documentation à notre projet et de centre de regroupement des codes et fichiers.
+### Utilisations
 
 Le groupe utilise Github desktop et Gitkraken.
+
+Github est un site ou tout les membres du groupes ont accès. C'est sur ce site que le groupe écrit toute sa documentation et dépose les différents fichiers qu'il veut partager. On utilise git pour toutes manipulations de fichier entre nos fichiers locals et mis en ligne sur github.
+
+Chaque user stories à une branche où la personne qui la fait à un espace de travail et peu faire des commits sur cette branche.
+
+Lors que la user storie est fini, la personne en question fait une pull request de sa branche.
+
+Celle-ci devrait être vérifier par une ou plusieurs personne. Enfin une personne accepte la pull request et merge la branche dans la branche principal (main). 
+
+Cela arrive que nous faisons un commit directement sur la branche main pour rectifier des problèmes directs.
+
+### Difficultés
+
+* Le nom des commits ne sont pas biens écrites
+* Les demandes de pull request attendent et personnes ne les vérifie ce qui amène à la non correction des autres.
+* Les pull requests ne sont pas vérifié correctement.
+* Certains beugs arrivent sur la branche principal même avec une vérification.
 
 ## [Gestionnaire de tâches](https://www.notion.so/b136c8f5f7df42a0a1302adfe8803fe9?v=afea33f57bdb47b984ace76de48ecd6c)
 
