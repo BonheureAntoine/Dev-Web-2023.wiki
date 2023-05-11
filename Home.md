@@ -28,7 +28,7 @@ Database:
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://equimanagement.vercel.app)
 
 
 ## Liens vers les outils
