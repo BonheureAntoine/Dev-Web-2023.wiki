@@ -1,9 +1,9 @@
 # Description, intérêt et objectif
 
-Le gérant du manège aura accès à une page qui lui sera réserver. Sur cette page il y aura une liste de cavalier avec pour chaque leur id dans la base de données, leur nom, leur prénom et leur montant de crédit de cours. En cliquant sur un des cavaliers le gérant vera une vue plus détaillèe du cavalier et pourra modifier le nombre de crédit de cours du cavalier. Il verra aussi un suivi des modifications faites au crédit (chaque modification faites par le gérant ainsi que les déductions faites a chaque fois que le cavalier participe a un cours. (voir US x)
+Avec la US 8 il y aura une liste de cavalier avec pour chaque leur id dans la base de données, leur nom, leur prénom et leur montant de crédit de cours. En cliquant sur un des cavaliers le gérant vera une vue plus détaillèe du cavalier et pourra modifier le nombre de crédit de cours du cavalier. Il verra aussi un suivi des modifications faites au crédit (chaque modification faites par le gérant ainsi que les déductions faites a chaque fois que le cavalier participe a un cours. (voir US 27)
 
 # Critères d'acceptation
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+
 
 ## Validations fonctionnelles spécifiques à la US
 
