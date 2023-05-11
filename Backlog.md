@@ -20,11 +20,11 @@ Ils ont un accès total à la gestion de toutes les fonctionnalités du site.
 # User Stories
 [Ordre des US et vue d'ensemble](https://docs.google.com/spreadsheets/d/1E7xzknDXcf0l1xWIHYBXeezMADowYL7QCB5E9-HZcYE/edit?usp=sharing)
 
-N° | Titres
----- | --
-US1 | En tant que Visiteur du site je souhaite pouvoir voir la page d'acceuil afin de pouvoir m'informer sur le manège
-US2 | En tant que Visiteur du site je souhaite pouvoir voir le calendrier afin d'en savoir plus sur l'organisation du manège
-US3 | En tant que Visiteur du site je souhaite pouvoir voir la liste des chevaux afin de connaitre la composition du manège
+N° | Titres | Auteurs
+---- | -- | --
+[US1](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-1-:-En-tant-que-Visiteur-du-site-je-souhaite-pouvoir-voir-la-page-d'acceuil-afin-de-pouvoir-m'informer-sur-le-man%C3%A8ge)| En tant que Visiteur du site je souhaite pouvoir voir la page d'acceuil afin de pouvoir m'informer sur le manège | Bonheure Antoine
+US2 | En tant que Visiteur du site je souhaite pouvoir voir le calendrier afin d'en savoir plus sur l'organisation du manège | Bonheure Antoine
+US3 | En tant que Visiteur du site je souhaite pouvoir voir la liste des chevaux afin de connaitre la composition du manège | Wone Alassane
 US4 | En tant que Visiteur du site je souhaite naviguer dans les diferentes pages du site pour voir les diferentes informations
 US5 | En tant que proprietaire du manege je souhaite avoir de l'authentification afin de gerer l'acces au differente partie du site
 US6 | En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin de profiter des avantages que mon compte m'offre
