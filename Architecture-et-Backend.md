@@ -19,7 +19,7 @@ _[ Toute information technique utile au projet.]_
 
 1. Justification du choix 
 
-Il est difficile de choisir une des alternative car celles ci présentent des avantages et des inconvénient et que pour la petite ampleur de notre projet elles pourraient toutes êtres justifiables. Nous avons posé le choix de Node JS et Express JS ce sont des technologies très utilisées, simple d'utilisation et parce que nous n'avions pas beaucoup de temps pour choisir les technologies pour le projet. [1,2,3]
+Il est difficile de choisir une des alternative car celles ci présentent des avantages et des inconvénient et que pour la petite ampleur de notre projet elles pourraient toutes êtres justifiables. Nous avons posé le choix de Node JS et Express JS car ce sont des technologies très utilisées, simple d'utilisation et parce que nous n'avions pas beaucoup de temps pour choisir les technologies pour le projet. [1,2,3]
 
 Alternatives:
 * Django:
@@ -30,7 +30,20 @@ Flask est un framework Python pour créer des applications web légères et flex
 
 2. Organisation du code
 
-![Schema organisation du code](https://user-images.githubusercontent.com/93406828/223783643-1cd72c8c-fc94-4cc0-b313-5f879bf126c8.png)
+```
+Dev-Web-2023/backend/
+                    ├── 📂controllers
+                    |    ├── 📜cl_abonnements.js
+                    |    ├── 📜cl_evenement.js
+                    |    └── 📜cl_horse.js
+                    ├── 📂routes
+                    |    ├── 📜r_abonnements.js
+                    |    ├── 📜r_evenement.js
+                    |    └── 📜r_horse.js                                      
+                    ├── 📜app.js
+                    ├── 📜db.js
+                    └── 📜server.js
+```
 
 L'organisation du code viens de l'IDE webstorm.
 
