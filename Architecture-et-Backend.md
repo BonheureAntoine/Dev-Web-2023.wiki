@@ -19,14 +19,15 @@ _[ Toute information technique utile au projet.]_
 
 1. Justification du choix 
 
-Il est difficile de choisir une des alternative car celles ci présentent des avantages et des inconvénient et que pour la petite ampleur de notre projet elles pourraient toutes êtres justifiables. Nous avons posé le choix de Node JS et Express JS car ce sont des technologies très utilisées, simple d'utilisation et parce que nous n'avions pas beaucoup de temps pour choisir les technologies pour le projet. [1,2,3]
+Nous avons choisi d'utiliser Node.js et Express.js pour notre projet, car ces technologies offrent de nombreux avantages pour le développement rapide et efficace d'applications web performantes en temps réel. Grâce à Express, qui est un framework largement adopté dans le développement web, nous pouvons tirer parti de nombreuses fonctionnalités telles que la création de middlewares, la gestion des routes et des erreurs. De plus, Express est relativement facile à maîtriser, ce qui nous a permis de développer rapidement notre application. 
+Bien que nous reconnaissions qu'il existe d'autres alternatives viables, comme Django et Flask, nous avons dû prendre une décision rapidement pour notre projet en raison de contraintes de temps. Pour l'échelle et la portée actuelles de notre projet, nous estimons que Node.js et Express.js sont des choix adaptés.
 
 Alternatives:
 * Django:
-Un cadre web Python, Django propose beaucoup d'outils et rend le développement facile.[4,5]
+Django est un framework web Python complet et convivial. Il propose de nombreuses fonctionnalités intégrées qui facilitent le développement d'applications web. Django suit une approche de conception "batteries incluses" et offre des fonctionnalités prêtes à l'emploi telles que l'authentification utilisateur, la gestion des bases de données et la création de formulaires. Il utilise le modèle de conception MVC pour organiser le code de manière claire et maintenable.
 
 * Flask:
-Flask est un framework Python pour créer des applications web légères et flexibles.[6]
+Flask est un framework web léger en Python. Contrairement à Django, il adopte une approche plus minimaliste. Flask offre une grande liberté aux développeurs, leur permettant de choisir les fonctionnalités et les extensions spécifiques dont ils ont besoin pour leur application. Il est apprécié pour sa simplicité et sa flexibilité, ce qui le rend adapté aux petites applications ou aux prototypes.
 
 2. Organisation du code
 
