@@ -46,7 +46,7 @@ Dev-Web-2023/backend/
                     └── 📜server.js
 ```
 
-L'organisation du code viens de l'IDE webstorm.
+Pour la structure des fichiers nous nous sommes basés sur le tutoriel OpenClassroom que nous avons utilisés afin d'apprendre le nodejs/expressjs
 
 
 3. Diagramme de classes UML
