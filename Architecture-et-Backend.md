@@ -46,7 +46,7 @@ Dev-Web-2023/backend/
                     └── 📜server.js
 ```
 
-Pour la structure des fichiers nous nous sommes basés sur le tutoriel OpenClassroom que nous avons utilisés afin d'apprendre le nodejs/expressjs
+Pour la structure des fichiers nous nous sommes basés sur la formation OpenClassroom[7] que nous avons utilisés afin d'apprendre le nodejs/expressjs
 
 
 3. Diagramme de classes UML
@@ -108,3 +108,4 @@ Bibliographie
 
 https://www.cherryservers.com/blog/how-to-install-and-start-using-mariadb-on-ubuntu-20-04+
 
+[7]https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb
