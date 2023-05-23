@@ -1,17 +1,10 @@
 # Architecture 
 
-_[Schéma représentant l'architecture de l'application Web]_
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/116933854/b8204b69-920f-428e-990f-d9f172d53999)
 
-_[Explication textuelle du schéma]_
+L'application web equimanagement est une application de type "single page application". Elle tire toute ses informations depuis un backend tournant dans l'environnement nodejs qui puisent ses données dans une base de données mariadb. Les comptes utilisateurs sont gérer par Auth0 qui permet aussi de gérer l'accès a certaine partie de l'application ainsi que de protéger certaine route de l'API.
 
-_[ Toute information technique utile au projet.]_
-
-[ Pour rappel :
-
-- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 
-- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent. 
-- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.  
-]
+Pour un scénario type ou par exemple le gérant du manège souhaite ajouter un cheval dans la base de données il se connecte tout d'abord a son compte, ce qui fait appel au service auth0. Cela lui donne dans un premier temps accès a la section d'ajout de cheval. Ensuite une fois qu'il remplit le formulaire elle est soumise au backend grace a une requete a l'API, cette requete est accompagnée d'une jwt pour l'authentifier. Nous utilisons dans le frontend des requete de type promesse ce qui renvoi donc une promesse de réponse l'hors de l'appel. Le frontend attend que cette promesse soit remplie. Une fois arriver au backend la requete est traitée, pour le formulaire cela entend une vérification de la validitée des informations transmises par rapport a des critères défini
 
 # Backend
 
