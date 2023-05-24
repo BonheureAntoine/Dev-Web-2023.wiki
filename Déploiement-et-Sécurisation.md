@@ -187,46 +187,46 @@ Je n'ai pas pus faire de pentest avec des outils en ligne, ils n'autorisaient pa
 
 ### Contraintes légales
 
-Dans le cadre de ce projet, il y a des contraintes légales à respecter:
+Dans le cadre de ce projet, il y a des contraintes légales à respecter :
 
-1. La lois de la protection de données:
+1. La loi de la protection de données :
 
-Les sites web collectent souvent des informations personnelles des utilisateurs, telles que les noms des utilisateurs, leurs adresses mails, ... Il est essentiel de respecter les conformités des lois nationnales et régionnales sur la protection des données. Le RGPD (règlement général sur la protection des données) dans l'Union européenne est un très bon exemple. 
+Les sites web collectent souvent des informations personnelles des utilisateurs, telles que les noms des utilisateurs, leurs adresses mails, etc. Il est essentiel de respecter les conformités des lois nationales et régionales sur la protection des données. Le RGPD (règlement général sur la protection des données) dans l'Union européenne est un très bon exemple. 
 
-2. Droit d'auteur et propriété intellectuelle:
+2. Droit d'auteur et propriété intellectuelle :
 
-Il est important de respecter, lors de la création du site web, les droits d'auteur et la propriété intellectuelle. Pour toutes images, vidéos ou tout éléments protégé par des droits d'auteur, il faut avoir les droits ou les licences pour pouvoir les utilisés.
+Il est important de respecter, lors de la création du site web, les droits d'auteur et la propriété intellectuelle. Pour toutes images, vidéos ou tous éléments protégés par des droits d'auteur, il faut avoir les droits ou les licences pour pouvoir les utiliser.
 
-3. Droit des marques: 
+3. Droit des marques : 
 
-Les droits sur les noms des marques ou sur les logos sont très prises à confusions avec d'autres marques. Donc le logos et le nom du sites doit être vérifié pour ne par être pris par quelqu'un d'autres.
+Les droits sur les noms des marques ou sur les logos sont très pris à confusions avec d'autres marques. Donc le logos et le nom du site doit être vérifié pour ne par être pris par quelqu'un d'autres.
 
 
 ### Mise en oeuvre de ces contraintes
 
-La mise en place des différentes contraintes légales:
+La mise en place des différentes contraintes légales :
 
-1. La lois sur la protection des données:
+1. La loi sur la protection des données:
 
-Auth0 informe et indique aux utilisateurs que cette application récolte des données et il demande leur consentement et met en place des mesure de sécurité.
+Auth0 informe et indique aux utilisateurs que cette application récolte des données et il demande leur consentement et met en place des mesures de sécurité.
 
 2. Droit d'auteur et propriété intellectuelle:
 
 Nous avons utilisé des éléments qui sont libres de droits donc qui n'ont aucun besoins d'être justifié par des droits ou licences.
 
-Seulement, les photos données par notre client sont des photos vérifiés. Ce qui signifie qu'il a les droits sur ces photos ou que ce sont des photos prises par lui même.
+Seulement, les photos données par notre client sont des photos vérifiées. Ce qui signifie qu'il a les droits sur ces photos ou que ce sont des photos prises par lui-même.
 
 3. Droit des marques:
 
-Le nom et le logo de notre site web est bien sur protégé par notre client qui aura au préalable vérifier ce droits. Dans un soucis de neutralité vis à vis des autres marques, nous avons vérifié que le nom et le logo ne soit pas utilisé par d'autres personnes.
+Le nom et le logo de notre site web est bien sûr protégé par notre client qui aura au préalable vérifier ces droits. Dans un souci de neutralité vis à vis des autres marques, nous avons vérifié que le nom et le logo ne soient pas utilisés par d'autres personnes.
 
-Le nom étant `Le haras d'Hairiamont` est un nom super précis qui ne sort pas de null part vu que le nom vient de la rue du propriétaire.
+Le nom étant `Le haras d'Hairiamont` est un nom super précis qui ne sort pas de nulle part vu que le nom vient de la rue du propriétaire.
 
 Le logo est un logo dessiné par un artiste "Mathilde Bonheure". 
 
 ## Bilan de la sécurisation
 
-Nous pensont que la mise en place de la sécurisation est suffisante. Nous utilisont Auth0 pour l'authentification des utilisateurs de la plateforme. Sur Vercel nous avons une protection DDOS et un site avec un certificat ssl signé. 
+Nous pensons que la mise en place de la sécurisation est suffisante. Nous utilisons Auth0 pour l'authentification des utilisateurs de la plateforme. Sur Vercel, nous avons une protection DDOS et un site avec un certificat ssl signé. 
 
 ## Sources :
 
