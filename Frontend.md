@@ -18,7 +18,7 @@ Notre avis c'est porté sur React car ce framework est adapté à de petites éq
 
 3. Organisation du code
 
-![file organisation](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93404848/f4c17f0c-6761-4a12-a6ae-e218b610043d)
+![file organisation](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93404848/f8ecd34a-6666-454b-ad63-06c1d8b469a5)
 
 L'organisation du code est fait en deux parties. Nous développons en jsx et par conséquence avons deux fichier, le fichier src dans lequel nous écrivons en jsx et le fichier public dans lequel le préprocesseur de code vient mettre la version traduite du code. Dans le fichier src il y aura un sous-fichier pour chaque route.
 
