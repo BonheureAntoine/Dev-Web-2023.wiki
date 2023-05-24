@@ -91,6 +91,8 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 2. La réputation du site doit être maintenue
 
+3. Certaines parties du site ne doivent être accessible qu'à des utilisateurs privilégier.
+
 ### Menaces
 
 * Code Source:
@@ -119,6 +121,7 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 3. Phishing/spoofing au niveau du site
 
+4. Leak de compte/mdp privilégier
 
 ### Contre-mesures
 
@@ -128,14 +131,15 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 2. Le référentiel peut être passer en privé afin d'en limiter l'accès aux membres de l'équipe.
 
+* Site
+
+1. La sécurité au niveau de l'infrastructure hébergeant le site est prise en charge par l'hébergeur qui utilise entre autre https pour empêcher le spoofing.
+
+2. La gestion des comptes utilisateurs est faite avec Auth0 qui ont une très bonne [réputation ](https://www.capterra.fr/reviews/154900/auth0) ainsi que beaucoup d'expérience.
 
 ### Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
-
-## Validation de la sécurité
-
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+Le gérant du manège utiliserais le site de façon hebdomadaire et serait donc en mesure de vérifier l'intégrité du site.
 
 ## Cadre légal
 
@@ -150,7 +154,7 @@ Il y a des US pour la modification ainsi que la supression de toutes les informa
 
 ## Bilan de la sécurisation
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+
 
 ## Sources :
 
