@@ -47,6 +47,9 @@ Les points d'améliorations à apporter serai sur le css et sur le json apporter
 
 ### 3. Bilan
 
+Mon US perso fonctionne bien comme affichée dans sa description sur le wiki. Cette US perso m'as permis d'apprendre à faire le lien entre backend et frontend. Elle m'as permis d'apprendre certaines spécificités de React et de Node/Express. 
+Je n'ai pas réussi implémenter beaucoup de test malgré le fait que j'ai passé beaucoup de temps dessus. Je me suis confronté à beaucoup de problèmes.
+
 ## US perso étudiant 3 Euan Cockburn
 
 ### 1. Analyse de la US individuelle
@@ -60,7 +63,7 @@ Les points d'améliorations à apporter serai sur le css et sur le json apporter
 
 ### 3. Bilan
 
-N'ayant pas encore fait de test unitaire la qualite de ce qui a ete realiser est difficile a definir. Au niveau esthetique il manque du travail pour une UX plus ergonomique. La procedure sql n'est pas tres rechercher dans le sens ou ormis les foreign key il n'y a pas de validation des donnees cela est peut etre un risque notamment au niveau des operations realiser.
+N'ayant pas encore fait de test unitaire la qualité de ce qui a été realisé est difficile à definir. Au niveau esthetique il manque du travail pour une UX plus ergonomique. La procedure sql n'est pas tres rechercher dans le sens ou ormis les foreign key il n'y a pas de validation des donnees cela est peut etre un risque notamment au niveau des operations realiser.
 
 ## US perso étudiant 4 [nom étud. 4]
 
