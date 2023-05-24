@@ -187,17 +187,46 @@ Je n'ai pas pus faire de pentest avec des outils en ligne, ils n'autorisaient pa
 
 ### Contraintes légales
 
-Dans le cadre de notre projet nous stockons des informations personnelles relative au cavalier. Ces informations comprennent leur prénom, nom de famille, informations de contact et adresse.
-Nous devons donc respecter les régulations mise en place par l'union européenne par rapport au stocke d'informations personnelles. (RGPD)
+Dans le cadre de ce projet, il y a des contraintes légales à respecter:
+
+1. La lois de la protection de données:
+
+Les sites web collectent souvent des informations personnelles des utilisateurs, telles que les noms des utilisateurs, leurs adresses mails, ... Il est essentiel de respecter les conformités des lois nationnales et régionnales sur la protection des données. Le RGPD (règlement général sur la protection des données) dans l'Union européenne est un très bon exemple. 
+
+2. Droit d'auteur et propriété intellectuelle:
+
+Il est important de respecter, lors de la création du site web, les droits d'auteur et la propriété intellectuelle. Pour toutes images, vidéos ou tout éléments protégé par des droits d'auteur, il faut avoir les droits ou les licences pour pouvoir les utilisés.
+
+3. Droit des marques: 
+
+Les droits sur les noms des marques ou sur les logos sont très prises à confusions avec d'autres marques. Donc le logos et le nom du sites doit être vérifié pour ne par être pris par quelqu'un d'autres.
+
 
 ### Mise en oeuvre de ces contraintes
 
-Il y a des US pour la modification ainsi que la supression de toutes les informations personnelles relative au cavalier. L'hors de la supression des informations par rapport a un cavalier nous ne voulons pas perdre d'information utile tel que le suivi des sorties d'un cheval ou les abonnements. Au lieu d'effacer toute cette donnée nous les anonymisons en remplacent toute référence a l'utilisateur par un 'null'.
+La mise en place des différentes contraintes légales:
+
+1. La lois sur la protection des données:
+
+Auth0 informe et indique aux utilisateurs que cette application récolte des données et il demande leur consentement et met en place des mesure de sécurité.
+
+2. Droit d'auteur et propriété intellectuelle:
+
+Nous avons utilisé des éléments qui sont libres de droits donc qui n'ont aucun besoins d'être justifié par des droits ou licences.
+
+Seulement, les photos données par notre client sont des photos vérifiés. Ce qui signifie qu'il a les droits sur ces photos ou que ce sont des photos prises par lui même.
+
+3. Droit des marques:
+
+Le nom et le logo de notre site web est bien sur protégé par notre client qui aura au préalable vérifier ce droits. Dans un soucis de neutralité vis à vis des autres marques, nous avons vérifié que le nom et le logo ne soit pas utilisé par d'autres personnes.
+
+Le nom étant `Le haras d'Hairiamont` est un nom super précis qui ne sort pas de null part vu que le nom vient de la rue du propriétaire.
+
+Le logo est un logo dessiné par un artiste "Mathilde Bonheure". 
 
 ## Bilan de la sécurisation
 
 Nous pensont que la mise en place de la sécurisation est suffisante. Nous utilisont Auth0 pour l'authentification des utilisateurs de la plateforme. Sur Vercel nous avons une protection DDOS et un site avec un certificat ssl signé. 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
 
 ## Sources :
 
