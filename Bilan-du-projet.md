@@ -72,7 +72,7 @@ Le gestionnaire de tâche aurait pu être exploiter plus judicieusement dans une
 | Coaching      |      16H   | ...        |  14 h  |
 | Réunion       |      12H    | ...        | ....    |  
 | Test          |      5h    |  ...       | ... |
-| **Total**     |   **125h** |**130h**    |    |
+| **Total**     |   **..H** |**130h**    |    |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
