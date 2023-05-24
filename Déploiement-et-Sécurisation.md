@@ -167,10 +167,15 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 * Page principale
 La page principale on peux voir notre frontend et notre backend. On a des tabs au dessus pour le monitoring et l'usage de la machine.
+![Screenshot_10](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/8dc31ceb-0cca-4427-93cd-3cf0cef2585f)
 
 
 * Sur la page d'un des "project"
 La page de gestion du projet on a les tabs pour le monitorer comme les logs par exemple.
+![Screenshot_11](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/48cbda68-6e84-430e-8643-cf2eb377aee1)
+
+Page Logs:
+![Screenshot_12](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/cdd15bf6-ea5e-44bb-8b4d-3660f1557a29)
 
 
 ## Validation de la sécurité
