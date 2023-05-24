@@ -174,7 +174,7 @@ La page principale on peux voir notre frontend et notre backend. On a des tabs a
 La page de gestion du projet on a les tabs pour le monitorer comme les logs par exemple.
 ![Screenshot_11](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/48cbda68-6e84-430e-8643-cf2eb377aee1)
 
-Page Logs:
+* Page Logs:
 ![Screenshot_12](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/cdd15bf6-ea5e-44bb-8b4d-3660f1557a29)
 
 
