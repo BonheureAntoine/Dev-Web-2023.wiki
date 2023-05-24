@@ -40,11 +40,9 @@ _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisé
 ## Etudiant 2 [Justin Hespel Louis]
 
 #### Bilan tests:   
-
+J'ai mis en place de multiples tests des requêtes api que j'utilise pour mon US perso. Ils testent que tout les messages d'erreur sont bien conformes par rapport à la mauvaise valeur envoyée. Je n'ai malheureusement pas eu le temps de mettre en place des tests de mon frontend, j'ai essayé d'en mettre en place mais je me suis confronté à beaucoup de problèmes et j'ai perdu beaucoup de temps pour au final n'avoir aucun résultat.
 
 #### Lien vers le code de test:   
-
-#### Tests API
 
 
 | Test                                                                               | Valeur invalide testée    | Code Status Attendu | Error attendue (si test erreur)                                                                                                               | 
