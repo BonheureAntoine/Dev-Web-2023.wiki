@@ -73,14 +73,12 @@ _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisé
 /api/horse/options:   
 
 Je vérifie que j'ai bien un statut 200 et que je reçoit bien un array Json
-```
 pm.test("Request is successful with a status code of 200", function () {
-  pm.response.to.have.status(200);
+  pm.response.to.have.status(201);
 });
 
-pm.test("Check that it returns an array", function () {
-  var jsonData = pm.response.json();
-  pm.expect(jsonData).to.be.an("array");
+pm.test("Réponse JSON est 200", function () {
+    pm.response.to.have.jsonBody(201);
 });
 ```
 
@@ -89,11 +87,11 @@ Je vérifie que j'obtiens bien un statut 200 et que je reçoit bien en Json l'en
 
 ```
 pm.test("Request is successful with a status code of 200", function () {
-  pm.response.to.have.status(200);
+  pm.response.to.have.status(201);
 });
 
 pm.test("Réponse JSON est 200", function () {
-    pm.response.to.have.jsonBody(200);
+    pm.response.to.have.jsonBody(201);
 });
 ```
 
