@@ -40,6 +40,7 @@ Il aurait été plus judicieux de suivre une structure de travail agile avec des
 ## Bilan de l'utilisation de Git
 
 La structure des branches était bonne. Il manquait cependant de l'organisation au niveau de la validation de ces branches, les pulls request restant souvent longtemps en attente de validation.
+
 La fréquence et la nommenclature des commits laissait à désirer dû a un manque d'expérience dans l'utilisation de git. Ces commits aurait du reprendre a chaque fois une fonctionalité ou une étape.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
@@ -79,8 +80,3 @@ _[Explications de l'évolution éventuelle des choix de conception au cours du p
 ## Bugs résiduels / dette technique
 
 _[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
-
-
-# Bilans individuels
-
-_[Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours, ou bien via un formulaire à venir.]_
