@@ -34,6 +34,7 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 ## Bilan de l'organisation du groupe
 
 Le groupe était organiser avec une hiérarchie plate, il n'y avait pas de leader. Les décisions ont donc été prises par concertation du groupe et selon les besoins du client.
+Aucune organisation particulière n'a été choisie mais nous nous somme concerté au jour le jour, quand nous avions besoin d'aide ou d'informations. Nous avons fréquemment discuté via discord ou à l'école et, car cette méthode semblait convenir à tous, nous nous somme dit que c'était la méthode la plus adaptée.
 
 Il aurait été plus judicieux de suivre une structure de travail agile avec des sprints pour une meilleure répartitions des tâches. Nous aurions pu mettre en place des sprints hebdomadaire avec a chaque fois un chef de sprint. Cela nous aurait permis d'avancer plus efficacement.
 
