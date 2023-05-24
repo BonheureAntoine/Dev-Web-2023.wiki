@@ -71,6 +71,7 @@ J'ai mis en place de multiples tests des requêtes api que j'utilise pour mon US
 /api/horse/options:   
 
 Je vérifie que j'ai bien un statut 200 et que je reçoit bien un array Json
+```
 pm.test("Request is successful with a status code of 200", function () {
   pm.response.to.have.status(201);
 });
