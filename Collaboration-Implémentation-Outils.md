@@ -87,5 +87,13 @@ Nous utilisons principalement discord autant pour communiquer que pour le partag
 AWS RDS a ete utilisé pour heberger dans le cloud une base de données. Ceci le rend accessible a tous les membres de l'equipe dans le même état sans devoir recréer ou modifier des bases de données locale à chaque nouveauté.
 
 # Qualité du code
+## Général
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+Les noms des fonctions sont écrits en Anglais et en camelcase.
+
+## Backend
+- Les Routes :
+Les fichiers js contenant les routes sont nommer "r_<nom de la route>.js".
+
+- Les controlleurs :
+Les fichiers js contenant les controlleurs pour chaque routes sont nommer "cl_<nom de la route>.js"
