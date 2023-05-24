@@ -25,7 +25,7 @@ N° | Titres | Auteurs
 [US1](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-1-:-En-tant-que-Visiteur-du-site-je-souhaite-pouvoir-voir-la-page-d'acceuil-afin-de-pouvoir-m'informer-sur-le-man%C3%A8ge)| En tant que Visiteur du site je souhaite pouvoir voir la page d'acceuil afin de pouvoir m'informer sur le manège | Bonheure Antoine
 [US2](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-2-(Bonheure-Antoine)-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-le-calendrier-afin-d'en-savoir-plus-sur-l'organisation-du-man%C3%A8ge) | En tant que Visiteur du site je souhaite pouvoir voir le calendrier afin d'en savoir plus sur l'organisation du manège | Bonheure Antoine
 [US3](https://github.com/BonheureAntoine/Dev-Web-2023/wiki/US-3-:-En-tant-que-Visiteur-du-site--je-souhaite-pouvoir-voir-la-liste-des-chevaux-afin-de-connaitre-la-composition-du-man%C3%A8ge) | En tant que Visiteur du site je souhaite pouvoir voir la liste des chevaux afin de connaitre la composition du manège | Wone Alassane
-[US4]() | En tant que Visiteur du site je souhaite naviguer dans les diferentes pages du site pour voir les diferentes informations| Cockburn Euan
+[US4]() | En tant que Visiteur du site je souhaite naviguer dans les diferentes pages du site pour voir les diferentes informations| Bonheure Antoine
 [US5]() | En tant que proprietaire du manege je souhaite avoir de l'authentification afin de gerer l'acces au differente partie du site| Cockburn Euan
 [US6]() | En tant qu'utilisateur inscrit je souhaite pouvoir me connecter afin de profiter des avantages que mon compte m'offre| Cockburn Euan
 [US7]() | En tant que Visiteur du site je souhaite pouvoir créer un compte afin de pouvoir profiter des avantages des utilisateurs inscrits| Cockburn Euan
