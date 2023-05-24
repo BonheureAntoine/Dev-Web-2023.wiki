@@ -75,7 +75,7 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 2. Le code source en tant que tel doit rester intègre.
 
-* Base de Données
+* Base de Données:
 
 1. Les informations personnelles par rapport au cavalier doivent rester condifentielle.
 
@@ -85,10 +85,15 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 4. L'application ne fonctionnerait plus sans accès à la base de données alors elle doit rester disponible.
 
+* Site:
 
-### Risques
+1. Le site doit rester disponible
 
-* Code Source :
+2. La réputation du site doit être maintenue
+
+### Menaces
+
+* Code Source:
 
 1. Leak d'information compromettante pour la base de données avec les accès dans le code.
 
@@ -96,7 +101,7 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 3. Modification du code source par un tier parti malfaisant pour introduire une backdoor par exemple.
 
-* Base de Données :
+* Base de Données:
 
 1. Menaces interne: les personnes qui ont accès à la base de données peuvent être malveillante et peuvent apporter des riques que sécurité. Elles peuvent se faire avoir par un système de fishing.
 
@@ -105,6 +110,14 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 3. Vunérabilité au niveau des requêtes envoyés à la base de données, appelé " Attaques par injection SQL".
 
 4. Attaques par DDos est utilisé pour bloqué toutes les demandes par l'envoi de requêtes pour que la base de données ne reponde plus au client qui demande une seule requête.
+
+* Site:
+
+1. Attaque par DDos au niveau du serveur hébergant le site
+
+2. Indisponibilité  du site du à la maintenance des serveurs
+
+3. Phishing/spoofing au niveau du site
 
 
 ### Contre-mesures
