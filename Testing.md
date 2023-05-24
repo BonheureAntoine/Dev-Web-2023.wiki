@@ -40,23 +40,34 @@ _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisé
 ## Etudiant 2 [Justin Hespel Louis]
 
 #### Bilan tests:   
-Pour la réalisation de mon US j'ai mis en place des tests pour vérifier les champs de mon formulaire avant de faire la requête POST à la base de données. J'ai aussi mis des test mineurs dans Postman pour vérifier que je reçoit bien les informations qu'il me faut lors de mes requetes
+
 
 #### Lien vers le code de test:   
-Lignes 25 à 75, fonction dataVerification [lien du fichier](https://github.com/BonheureAntoine/Dev-Web-2023/blob/main/backend/controllers/cl_horse.js#L25-L75)
 
-| Data               | Tests                                                                           |
-|--------------------|---------------------------------------------------------------------------------| 
-| Photo du cheval    | == null ou == string < 500 caractères                                           |
-| Nom                | == string 1 à 100 caractères                                                    |
-| Sexe               | == string "male" ou "female"                                                    |
-| Date de naissance  | == string format date et == date dans le passée                                 |
-| Race               | == int                                                                          |
-| Eleveur            | == int ou == null                                                               |
-| Robe               | == int                                                                          |
-| Hauteur            | == int < 300                                                                    |
-| Statut             | == string faisant partie de la liste <br> (élevage, compétition, manège, autre) |
-| Commentaire        | == string de 0 à 500.000 caractères                                             |
+#### Tests API
+
+
+| Test                                                                               | Valeur invalide testée    | Code Status Attendu | Error attendue (si test erreur)                                                                                                               | 
+|------------------------------------------------------------------------------------|---------------------------|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
+| Test de la récupération des options                                                |                           | 200                 | -                                                                                                                                             |
+| Test de l'ajout d'un cheval valide                                                 |                           | 201                 | -                                                                                                                                             |
+| Test de l'ajout d'un cheval - Photo invalide (format)                              | photo: 185                | 422                 | `{"errors":[{"field":"photo","message":"Le format de la photo est invalide"}]}`                                                               |
+| Test de l'ajout d'un cheval - Photo invalide (taille)                              | photo: "Lorem ips..."     | 422                 | `{"errors":[{"field":"photo","message":"Photo invalide: Le nom du fichier ne peut pas dépasser 500 caractères"}]}`                            |
+| Test de l'ajout d'un cheval - Date de naissance invalide (structure date invalide) | birthdate: "30-02-2023"   | 422                 | `{"errors":[{"field":"birthdate","message":"Le format de la date est invalide"}]}`                                                            |
+| Test de l'ajout d'un cheval - Date de naissance invalide (futur)                   | birthdate: "2023-09-24"   | 422                 | `{"errors":[{"field":"birthdate","message":"Date invalide: La date de naissance du cheval ne peut pas être dans le futur"}]}`                 |
+| Test de l'ajout d'un cheval - Date de naissance invalide (format invalide)         | birthdate: 125            | 422                 | `{"errors":[{"field":"birthdate","message":"Le format de la date est invalide"}]}`                                                            |
+| Test de l'ajout d'un cheval - Nom invalide length < 1                              | hname: ""                 | 422                 | `{"errors":[{"field":"hname","message":"Nom invalide: Le nom du cheval doit contenir entre 1 et 100 caractères"}]}`                           |
+| Test de l'ajout d'un cheval - Nom invalide (format invalide)                       | hname: 5                  | 422                 | `{"errors":[{"field":"hname","message":"Le format du nom est invalide"}]}`                                                                    |
+| Test de l'ajout d'un cheval - Taille invalide (format invalide)                    | height: "abc"             | 422                 | `{"errors":[{"field":"hname","message":Le format de la taille est invalide'}]}`                                                               |
+| Test de l'ajout d'un cheval - Taille invalide > 300cm                              | height: 600               | 422                 | `{"errors":[{"field":"height","message":"Taille invalide: La taille du cheval ne peut pas dépasser 300 cm ou être négative"}]}` |
+| Test de l'ajout d'un cheval - Taille invalide <= 0cm                               | height: -1                | 422                 | `{"errors":[{"field":"height","message":"Taille invalide: La taille du cheval ne peut pas dépasser 300 cm ou être négative"}]}` |
+| Test de l'ajout d'un cheval - Commentaire invalide (format invalide)               | comment: 12345            | 422                 | `{"errors":[{"field":"comment","message":"Le format du commentaire est invalide"}]}`                                                          |
+| Test de l'ajout d'un cheval - Race invalide                                        | breed: "abc"              | 422                 | `{"errors":[{"field":"breed","message":"Le format de la race est invalide"}]}`                                                                |
+| Test de l'ajout d'un cheval - Coat invalide                                        | coat: "abc"               | 422                 | `{"errors":[{"field":"coat","message":"Le format de la robe est invalide"}]}`                                                                 |
+| Test de l'ajout d'un cheval - Éleveur invalide                                     | breeder: "John Doe"       | 422                 | `{"errors":[{"field":"breeder","message":"Le format de l'éleveur est invalide"}]}`                                                            |
+| Test de l'ajout d'un cheval - Format de statut invalide                            | statut: "unknown"         | 422                 | `{"errors":[{"field":"statut","message":"La valeur/format du statut est invalide"}]}`                                                         |
+| Test de l'ajout d'un cheval - Format de sexe invalide                              | gender: "unknown"         | 422                 | `{"errors":[{"field":"gender","message":"La valeur/format du sexe est invalide"}]}`                                                           |
+
 
 #### Tests Postman
 /api/horse/options:   
