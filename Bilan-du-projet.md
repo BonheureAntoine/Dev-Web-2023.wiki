@@ -125,6 +125,7 @@ La réalisations d'autres user stories est possible si nous n'avions pas eu à n
 
 Je suis content de ce qu'on a réussi a mettre en place pour notre projet malgré la partie du projet que nous n'avons pas eu le temps de faire. 
 Tout comme Antoine je trouve que nous avons perdu beaucoup de temps sur la rédaction du Wiki (que ce soit en dev ou en admin). 
+Je suis quand même content de toutes les choses que ce projet m'as apporté et appris, que ce soit en React ou Node ou même utiliser certains outils comme postman.
 
 ## Wone Alassane
 
