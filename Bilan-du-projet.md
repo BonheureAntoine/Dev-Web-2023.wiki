@@ -20,7 +20,15 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Global 
 
-## Etudiant 1
+## Bonheure Antoine
+
+Je suis globalement content de ce qu'on a réalisé mais triste que le projet ne soit pas arrivé au bout. Mais avec les autres cours, la réalisation a bien été crescendo. 
+
+Personnellement je trouve que le wiki a été beaucoup trop important. La réaction qui est un élément où on a passé beaucoup d'heures mais n'a pas une grande importance sur le résultat final de notre app web.
+
+Je trouve que l'utilisation d'une librairie pour le calendrier est une grande difficulté. Les propriétés était dur à comprendre. Je suis le seul à avoir utilisé une librairies.
+
+La réalisations d'autres user stories est possible si nous n'avions pas eu à nous concentrer sur la rédaction du wiki GitHub.
 
 ## Etudiant 2
 
@@ -42,7 +50,7 @@ Il aurait été plus judicieux de suivre une structure de travail agile avec des
 
 La structure des branches était bonne. Il manquait cependant de l'organisation au niveau de la validation de ces branches, les pulls request restant souvent longtemps en attente de validation.
 
-La fréquence et la nommenclature des commits laissait à désirer dû a un manque d'expérience dans l'utilisation de git. Ces commits aurait du reprendre a chaque fois une fonctionalité ou une étape.
+La fréquence et la nomenclature des commits laissait à désirer dû a un manque d'expérience dans l'utilisation de git. Ces commits aurait du reprendre a chaque fois une fonctionnalité ou une étape.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
@@ -54,14 +62,16 @@ Le gestionnaire de tâche aurait pu être exploiter plus judicieusement dans une
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Euan Cockburn | 
+| Type de tâche | Bonheure Antoine | Etudiant 2 | Euan Cockburn | 
 |---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |  10 h  |
-| Rédaction US  |      15h   | 10 h       |   5 h |
-| Implem US     |      50h   | 20 h       |  25 h  |
-| Tâche techn.  |      3h    | 30 h       |  15 h  |
-| Wiki          |      10h   | 5h         |    |
-| Coaching      |      ...   | ...        |  14 h  |
+| Apprentissage |      18h   | 35 h       |  10 h  |
+| Rédaction US  |      5h   | 10 h       |   5 h |
+| Implem US     |      33h   | 20 h       |  25 h  |
+| Tâche techn.  |      5h    | 30 h       |  15 h  |
+| Wiki          |      15h   | 5h         |    |
+| Coaching      |      16H   | ...        |  14 h  |
+| Réunion       |      12H    | ...        | ....    |  
+| Test          |      5h    |  ...       | ... |
 | **Total**     |   **125h** |**130h**    |    |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
@@ -72,7 +82,29 @@ _[Et pour information : combien de US et de TT avez-vous implémentées ? Combie
 
 ## Historique des fonctionnalités
 
-_[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]_
+Coaching 4 : 
+- La structure du site est réalisé pour une vue d'ensemble mais dois être encore modifié pour les autres users storie
+
+Coaching 8 : 
+
+- Le Calendrier complet avec l'affichage des différents événements.
+- La navigation entre les différentes pages
+- La liste des cheveaux avec les images des cheveaux et des détails
+- La création d'un cheval pour introduire dans la liste des chevaux
+- Le suivi des opérations fait sur les crédits d'un cavalier
+
+Coaching 9:
+
+- Authentification des personnes qui vont sur le site et leur permissions 
+- Pouvoir se connecter pour s'identifier
+- Pour créer un compte
+- Pouvoir monitorer les permissions et les personnes qui vont sur le sites
+- La page d'accueil ( elle n'est pas encore finalisé)
+
+Coaching 10: 
+
+- Le test effectués par chacun
+
 
 ## Historique de conception
 
