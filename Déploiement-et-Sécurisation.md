@@ -1,26 +1,40 @@
 # Déploiement
+## Choix du type d'hébergement
+### Type d'hébergement
+* **Hébergement partagé:**   
+Les hébergements partagés permettent un déploiement abordable et facile à mettre en place et convient généralement aux sites web de petite à moyenne taille avec un trafic modéré. Nous pouvons citer comme exemple Heroku, Hostinger ou Vercel.
+
+* **Serveur dédié ou VPS:**  
+Les serveurs dédiés ou serveur privé virtuel (VPS) permettent un contrôle complet et une personnalisation avancées, mais nécessitent une configuration et une maintenance plus compliquée. 
+Nous pouvons citer comme exemple: AWS, Google Compute Engine et Microsoft Azure.
+
+* **Plateformes d'hébergement cloud**:   
+Les plateformes d'hébergement cloud permettent une évolutivité et une flexibilité supérieures, adaptées aux applications nécessitant une mise à l'échelle rapide et des fonctionnalités avancées. Nous pouvons citer comme exemple: AWS Elastic Beanstalk, La Google Cloud Platform et Microsoft Azure. Neanmoins, la plupart des Platformes cloud requièrent un Certain niveau de connaissance dans le domaine et ont un coût non négligeable.
+
 ## Choix du serveur d'hébergement
 
 ### solutions possibles
 
-#### Kamatera:
+#### Heroku (backend):
+Heroku un hébergeur fournissant un type d'hébergement partagé et permet donc un déploiement abordable et facile à mettre en place. Il permet de lier un repository git pour se mettre à jour. Il reste malheureusement payant et ne permet de faire que du backend.
 
-Kamatera est un fournisseur de plateforme de services cloud, fournissant des produits d'infrastructure cloud de niveau entreprise aux organisations de tous types. L'infrastructure se paye en fonction des service que l'on utilise.
+#### AWS Elastic Beanstalk
+AWS Elastic Beanstalk est plateforme d'hébergement cloud qui se concentre sur la mise en place de grosse infrastructure web, esperant acceuillir beacoup de trafic. Ce service est payant et destiné aux entreprises.
+
+#### Microsoft Azure
+Microsoft Azure est un hebergeur cloud mais fournis aussi un hébergement VPS. Ce service reste compliqué à utiliser et propose beacoup de fonctionnalités (suffisamment pour se sentir perdu si on a pas trop de connaissance de la plateforme)mais l'infrastructure se paye en fonction des service que l'on utilise et à donc un certain coût clairement non négligeable sur le loong terme.
+
+#### Vercel
+Vercel est une plateforme d'hébergement spécialisée dans l'hébergement de sites web statiques et d'applications web front-end. Cependant, elle ne se limite pas seulement au front-end.  Contrairement à d'autres hébergeurs, Vercel se concentre sur la simplicité et la performance, les déploiements sont gérés via des référentiels Git.Elle offre une infrastructure cloud optimisée qui permet un déploiement facile et rapide de sites web. Il existe une version gratuite de Vercel et des versions payantes sont disponible mais n'offre pas d'avantage pour des infrastructures plus petites.
+
+#### Kamatera:
+Kamatera est un fournisseur de plateforme de services cloud, fournissant des produits d'infrastructure cloud de niveau entreprise aux organisations de tous types. L'infrastructure se paye en fonction des service que l'on utilise et à donc un certain coût clairement non négligeable sur le loong terme.
 
 #### AWS: 
-
 Amazon Web Services fournit des plates-formes de cloud computing et des API aux particuliers, aux entreprises et aux gouvernements, sur une base de paiement à l'utilisation.
 
-
-#### Vercel:
-
-Vercel est une plateforme cloud gratuite. Les déploiements de Vercel sont gérés via des référentiels Git. La sécurité est intégrée.
-
-Des versions payantes sont disponible mais n'offre pas d'avantage pour des infrastructures plus petites.
-
 ### Présentation du choix
-
-Nous avons donc choisi Vercel comme serveur d'hébergement car il est très simple d’utilisation, implémentable via notre repository Git, qu’il est compatible en frontend et en backend avec notre infrastructure (même si cet hébergeur est plus basé sur le frontend) et possède une version gratuite suffisamment complète pour notre utilisation (La fonctionnalité Git,  un HTTPS/SSL automatique, …).
+Nous avons donc choisi Vercel comme serveur d'hébergement car il est très simple d’utilisation, implémentable via notre repository Git, mettant le site à jour en fonction de notre branche _main_, qu’il est compatible en frontend et en backend avec notre infrastructure (même si cet hébergeur est plus basé sur le frontend) et possède une version gratuite suffisamment complète pour notre utilisation (La fonctionnalité Git,  un HTTPS/SSL automatique, …).
 
 
 ## Technique de déploiement
@@ -75,7 +89,7 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 2. Le code source en tant que tel doit rester intègre.
 
-* Base de Données:
+* Base de Données
 
 1. Les informations personnelles par rapport au cavalier doivent rester condifentielle.
 
@@ -95,7 +109,7 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 ### Menaces
 
-* Code Source:
+* Code Source :
 
 1. Leak d'information compromettante pour la base de données avec les accès dans le code.
 
@@ -103,7 +117,7 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 3. Modification du code source par un tier parti malfaisant pour introduire une backdoor par exemple.
 
-* Base de Données:
+* Base de Données :
 
 1. Menaces interne: les personnes qui ont accès à la base de données peuvent être malveillante et peuvent apporter des riques que sécurité. Elles peuvent se faire avoir par un système de fishing.
 
@@ -112,6 +126,12 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 3. Vunérabilité au niveau des requêtes envoyés à la base de données, appelé " Attaques par injection SQL".
 
 4. Attaques par DDos est utilisé pour bloqué toutes les demandes par l'envoi de requêtes pour que la base de données ne reponde plus au client qui demande une seule requête.
+
+* Hébergement :
+
+1. Accès non autorisé
+
+2. Attaques DDoS
 
 * Site:
 
@@ -131,15 +151,32 @@ Il y a une page on l'on voit tout les déploiement. Il leur attribue une url uni
 
 2. Le référentiel peut être passer en privé afin d'en limiter l'accès aux membres de l'équipe.
 
+* Hébergement :
+
+1. Mise en place de mots de passe forts et de double authentification
+
+2. Solution anti DDoS déjà mis en place automatiquement chez l'hébergeur
+
+3. La sécurité au niveau de l'infrastructure hébergeant le site est prise en charge par l'hébergeur qui utilise entre autre https pour empêcher le spoofing.
+
 * Site
-
-1. La sécurité au niveau de l'infrastructure hébergeant le site est prise en charge par l'hébergeur qui utilise entre autre https pour empêcher le spoofing.
-
-2. La gestion des comptes utilisateurs est faite avec Auth0 qui ont une très bonne [réputation ](https://www.capterra.fr/reviews/154900/auth0) ainsi que beaucoup d'expérience.
+1. La gestion des comptes utilisateurs est faite avec Auth0 qui ont une très bonne [réputation ](https://www.capterra.fr/reviews/154900/auth0) ainsi que beaucoup d'expérience.
 
 ### Suivi de la sécurisation
+#### Vercel
 
-Le gérant du manège utiliserais le site de façon hebdomadaire et serait donc en mesure de vérifier l'intégrité du site.
+* Page principale
+La page principale on peux voir notre frontend et notre backend. On a des tabs au dessus pour le monitoring et l'usage de la machine.
+
+
+* Sur la page d'un des "project"
+La page de gestion du projet on a les tabs pour le monitorer comme les logs par exemple.
+
+
+## Validation de la sécurité
+
+Je n'ai pas pus faire de pentest avec des outils en ligne, ils n'autorisaient pas de faire un pentest sur un domaine ne m'appartennant pas.
+
 
 ## Cadre légal
 
@@ -154,60 +191,11 @@ Il y a des US pour la modification ainsi que la supression de toutes les informa
 
 ## Bilan de la sécurisation
 
-
+Nous pensont que la mise en place de la sécurisation est suffisante. Nous utilisont Auth0 pour l'authentification des utilisateurs de la plateforme. Sur Vercel nous avons une protection DDOS et un site avec un certificat ssl signé. 
+[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
 
 ## Sources :
 
 https://www.capgemini.com/fr-fr/perspectives/blog/le-code-source-un-vecteur-de-risque-sous-estime/
 https://www.ibm.com/fr-fr/topics/database-security
 https://www.maxicours.com/se/cours/les-donnees-a-caractere-personnel-et-les-contraintes-d-utilisation/
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
