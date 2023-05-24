@@ -8,6 +8,8 @@ La phase de conception à été précipitée du au fait que nous avons eu du mal
 
 Lors de l'implémentation du projet nous nous sommes concentrer au début sur des US persos en vue de les faires validées au lieu de nous concentrer sur ce qui apporterais le plus de valeur au client. Cela nous as empêcher d'avoir un produit plus utile/fini a donner au client.
 
+La phase de testing nous a poser problèmes, nous avons pu mettre en place des tests techniques avec postmans mais très peu de tests unitaire.
+
 Le client est intéresser par ce qu'il a vu du projet et souhaiterais avoir un produit fini. Nous pensons aussi qu'un produit fini lui apporterais une grande aide dans la gestion de son manège.
 
 Il y a pas mal de US qui restent à décrire et à implémenter. Il reste à implémenter la gestion des cavaliers, des comptes privilégiers, des inscriptions au cours, etc.
@@ -38,6 +40,7 @@ Il aurait été plus judicieux de suivre une structure de travail agile avec des
 ## Bilan de l'utilisation de Git
 
 La structure des branches était bonne. Il manquait cependant de l'organisation au niveau de la validation de ces branches, les pulls request restant souvent longtemps en attente de validation.
+La fréquence et la nommenclature des commits laissait à désirer dû a un manque d'expérience dans l'utilisation de git. Ces commits aurait du reprendre a chaque fois une fonctionalité ou une étape.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
