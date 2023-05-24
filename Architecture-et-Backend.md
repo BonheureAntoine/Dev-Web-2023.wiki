@@ -82,8 +82,13 @@ Le choix de base de donnees est des lors entre mysql et mariadb. Il y a des avan
 
 2. Diagrammes
 
+Diagramme conceptuel fait tôt dans la réalisation du projet
+
 ![image](https://user-images.githubusercontent.com/116933854/223767888-01172242-40c0-4dd0-a2c6-4ee60ba6fa25.png)
 
+Diagramme Relationnel actuel
+
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/116933854/f3438d3a-f41b-457d-a73f-74fa51834850)
 
 Bibliographie
 
