@@ -26,6 +26,20 @@ Dev-Web-2023/backend/
 
 Pour l'api nous utilisons un système de routes contrôleurs.
 
+/api pour aller vers l'api
+/nom_du_contrôleur
+/nom_de_la_requete
+
+App.js renvoie les requêtes vers les routes
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/77994c26-5533-409e-9d9d-14fb0c802728)
+
+Exemple de route
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/4bf9f51c-1efe-4d42-b309-c1c8146f6358)
+
+Exemple de Contrôleur:
+![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93406828/d6fad242-4233-42bf-8fda-57d2cb5a3dc5)
+
+
 
 
 
