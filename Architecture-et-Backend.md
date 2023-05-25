@@ -28,17 +28,18 @@ Flask est un framework web léger en Python. Contrairement à Django, il adopte 
 Dev-Web-2023/backend/
                     ├── 📂controllers
                     |    ├── 📜cl_abonnements.js
+                    |    ├── 📜cl_acceuil.js
                     |    ├── 📜cl_evenement.js
                     |    └── 📜cl_horse.js
                     ├── 📂routes
                     |    ├── 📜r_abonnements.js
+                    |    ├── 📜r_acceuil.js
                     |    ├── 📜r_evenement.js
                     |    └── 📜r_horse.js                                      
                     ├── 📜app.js
                     ├── 📜db.js
                     └── 📜server.js
 ```
-
 Pour la structure des fichiers nous nous sommes basés sur la formation OpenClassroom[7] que nous avons utilisés afin d'apprendre le nodejs/expressjs
 
 
