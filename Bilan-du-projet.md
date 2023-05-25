@@ -43,10 +43,10 @@ Le gestionnaire de tâche aurait pu être exploité plus judicieusement dans une
 | Rédaction US  |      5h     | 5h            |   5 h   | 3h
 | Implem US     |      33h    | 28h           |  25 h   | 15h
 | Tâche techn.  |      5h     | 10h           |  15 h   | 4h30
-| Wiki          |      15h    | 11h           |         | 12h30
+| Wiki          |      15h    | 11h           |         | 12h
 | Coaching      |      16h    | 16h           |  14 h   | 11h
 | Réunion       |      12h    | 10h           | ....    |  6h
-| Test          |      5h     |  13h30        | ...     | 0h
+| Test          |      5h     |  13h30        | ...     | 0h30
 | **Total**     |   **109h**  |**102h30**     |         | **57h**
 
 
