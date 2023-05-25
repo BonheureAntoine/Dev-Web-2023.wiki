@@ -93,7 +93,7 @@ Les noms des fonctions sont écrits en Anglais et en camelcase.
 
 ## Backend
 - Les Routes :
-Les fichiers js contenant les routes sont nommer "r__nom de la route_.js".
+Les fichiers js contenant les routes sont nommer "r_ _nom de la route_ .js".
 
 - Les controlleurs :
-Les fichiers js contenant les controlleurs pour chaque routes sont nommer "cl__nom de la route_.js"
+Les fichiers js contenant les controlleurs pour chaque routes sont nommer "cl_ _nom de la route_ .js"
