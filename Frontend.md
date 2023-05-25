@@ -29,8 +29,6 @@ Cette structure viens de la commande npx create-react-app qui cree un debut de p
 
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
-
 ![homepage](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93404848/4e32fd45-53d1-43a1-8424-44019f6b0f8d)
 
 _Page d'accueil_
