@@ -27,7 +27,9 @@ Dev-Web-2023/backend/
 Pour l'api nous utilisons un système de routes contrôleurs.
 
 /api pour aller vers l'api
+
 /nom_du_contrôleur
+
 /nom_de_la_requete
 
 App.js renvoie les requêtes vers les routes
