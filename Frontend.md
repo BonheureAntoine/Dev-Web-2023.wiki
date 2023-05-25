@@ -41,10 +41,6 @@ _Calendrier des activités_
 
 _Liste des chevaux du manège_
 
-![image](https://github.com/BonheureAntoine/Dev-Web-2023/assets/93404848/d278f29e-1ec5-4a73-b601-03a4e94a5334)
-
-_Page d'authentification des utilisateurs_
-
 5.  Fonctionnement
 
 Le frontend se base principalement sur le routage vers les fichiers js pour update le site avec les bons éléments.
