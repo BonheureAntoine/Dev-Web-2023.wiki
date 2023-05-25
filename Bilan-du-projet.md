@@ -43,11 +43,11 @@ Le gestionnaire de tâche aurait pu être exploité plus judicieusement dans une
 | Rédaction US  |      5h     | 5h            |   5 h   | 3h
 | Implem US     |      33h    | 28h           |  25 h   | 15h
 | Tâche techn.  |      5h     | 10h           |  15 h   | 4h30
-| Wiki          |      15h    | 11h           |         | 12h
+| Wiki          |      15h    | 11h           |  11h      | 12h
 | Coaching      |      16h    | 16h           |  14 h   | 11h
-| Réunion       |      12h    | 10h           | ....    |  6h
-| Test          |      5h     |  13h30        | ...     | 0h30
-| **Total**     |   **109h**  |**102h30**     |         | **57h**
+| Réunion       |      12h    | 10h           |  10h    |  6h
+| Test          |      5h     |  13h30        |  4h    | 0h30
+| **Total**     |   **109h**  |**102h30**     |  89h   | **57h**
 
 
 Au vu du nombre d'US restants et si le temps moyen de travail individuel (100h) avait été atteint par tous les membres du groupe, le projet n'aurait pas été fini.
@@ -128,3 +128,11 @@ je dirais que le wiki a presque pris la plus grosse partie de mon temps et je ne
 
 Point positif (+) :
 avoir ce genre d'expérience est un réel plus pour mon futur, car ça me permet de me faire une idée de ce qui peut m'attendre dans mon potentiel futur métier.
+
+## Cockburn Euan
+
+J'aurais aimer avoir atteint un niveau de finition plus loin pour le projet.
+
+J'aurais voulu avoir une structure de travail plus agile avec des sprints.
+
+Je suis en accord avec Antoine sur l'importance démesurée des coachings et du wiki. J'ai l'impression que cela nous à empêcher de nous concentrer vraiment sur le développement du projet parce que l'on était trop focus sur remplir les critères pour le coaching.
