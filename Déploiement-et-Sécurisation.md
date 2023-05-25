@@ -202,23 +202,23 @@ Il est important de respecter, lors de la création du site web, les droits d'au
 Les droits sur les noms des marques ou sur les logos sont très pris à confusions avec d'autres marques. Donc le logos et le nom du site doit être vérifié pour ne par être pris par quelqu'un d'autres.
 
 
-### Mise en oeuvre de ces contraintes
+### Mise en œuvre de ces contraintes
 
 La mise en place des différentes contraintes légales :
 
-1. La loi sur la protection des données:
+1. La loi sur la protection des données :
 
 Auth0 informe et indique aux utilisateurs que cette application récolte des données et il demande leur consentement et met en place des mesures de sécurité.
 
-2. Droit d'auteur et propriété intellectuelle:
+2. Droit d'auteur et propriété intellectuelle :
 
 Nous avons utilisé des éléments qui sont libres de droits donc qui n'ont aucun besoins d'être justifié par des droits ou licences.
 
 Seulement, les photos données par notre client sont des photos vérifiées. Ce qui signifie qu'il a les droits sur ces photos ou que ce sont des photos prises par lui-même.
 
-3. Droit des marques:
+3. Droit des marques :
 
-Le nom et le logo de notre site web est bien sûr protégé par notre client qui aura au préalable vérifier ces droits. Dans un souci de neutralité vis à vis des autres marques, nous avons vérifié que le nom et le logo ne soient pas utilisés par d'autres personnes.
+Le nom et le logo de notre site web est bien sûr protégé par notre client qui aura au préalable vérifier ces droits. Dans un souci de neutralité vis-à-vis des autres marques, nous avons vérifié que le nom et le logo ne soient pas utilisés par d'autres personnes.
 
 Le nom étant `Le haras d'Hairiamont` est un nom super précis qui ne sort pas de nulle part vu que le nom vient de la rue du propriétaire.
 
