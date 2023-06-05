@@ -54,11 +54,11 @@ Au vu du nombre d'US restants et si le temps moyen de travail individuel (100h) 
 
 Alassane Wone a été le membre le moins actif sur ce projet, mais les membres du groupe ont essayé de répartir le travail équitablement (voir Notion) et de toucher à toutes les parties du travail.
 
-Nombre de commits fait: 130
+Nombre de commits fait: 132
 
 Nombre de US faites: 6
 
-Nombre de TT réalisées: 5
+Nombre de TT réalisées: 6
 
 # Bilan global de la réalisation
 
