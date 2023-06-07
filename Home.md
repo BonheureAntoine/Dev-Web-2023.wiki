@@ -37,6 +37,6 @@ Database:
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://ephec.sharepoint.com/:x:/s/DEVIII-ProjetWeb2023-Etudiants-G10/EYuQ7IXd4dFEuB5PI-HfyWsBMlctUkaLJ8B9aZkOTKfH1g?e=KlTnte)
 * [Documentation de l'API](https://url_to_fill)
-* [Vidéo de présentation du projet final](https://url_to_fill)
+* [Vidéo de présentation du projet final](https://ephec.sharepoint.com/:v:/r/sites/DEVIII-ProjetWeb2023-Etudiants-G10/Documents%20partages/L10%20-%20Man%C3%A8ge/vid%C3%A9os/Vid%C3%A9o%20de%20pr%C3%A9sentation%20-%20%20Equimanagement.mp4?csf=1&web=1&e=945QbY)
 * []
 
