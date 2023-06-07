@@ -56,7 +56,7 @@ Alassane Wone a été le membre le moins actif sur ce projet, mais les membres d
 
 Nombre de commits fait: 132
 
-Nombre de US faites: 6
+Nombre de US faites: 10
 
 Nombre de TT réalisées: 6
 
